@@ -1,0 +1,52 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/S1203/VehParts/BVM_S1203_MG_Mount_M249.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{6A840E7100000801}" {
+     ContextName "door_rear"
+     EntryPositionInfo PointInfo "{6A840E7100000802}" {
+      Offset 0 -1.156 1.1028
+     }
+     ExitTeleportPositionInfo PointInfo "{6A840E7100000803}" {
+      Offset 0 -1.156 1.1028
+     }
+     FakeDoor 1
+    }
+   }
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086CC2CFDD3A05A}" {
+      ParentContextList {
+       "door_rear" "default"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56664FF79DDB}" {
+      ParentContextList {
+       "door_rear_int"
+      }
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{61089D59F48D7BD2}" {
+       ParentContextList {
+        "door_rear" "default"
+       }
+      }
+     }
+     SkipCharacterDoorAnimationsFromSeat 1
+     SeatType 4
+     DoorInfoList {
+      2
+     }
+     UIInfo SCR_ActionUIInfo "{6A840E7100000201}" {
+      Name "M249 (rear)"
+     }
+    }
+   }
+  }
+  SCR_TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsHoriz -35 35
+   LimitsVert -8 8
+  }
+ }
+}

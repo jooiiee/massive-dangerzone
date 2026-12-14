@@ -1,0 +1,5 @@
+MatPBRBasic {
+ Color 0.16 0.12 0.08 1
+ BCRMap "{CF89BBD2398AE81A}Assets/_SharedData/Fabric/ST_Fabric_RoughAligned01_1m_BCR.edds"
+ NMOMap "{F7510040E0FDBA84}Assets/_SharedData/Fabric/ST_Fabric_RoughAligned01_1m_NMO.edds"
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{BB79E064DB90723E}"
+ components {
+  MeshObject "{D722CA6AEB97EE31}" {
+   Object "{D29C3ADD27E3E71A}Assets/Items/Equipment/Radios/Radio_ANPRC77/Radio_ANPRC77_01_item.xob"
+  }
+  Hierarchy "{F6F3C30961284E2A}" {
+  }
+ }
+}

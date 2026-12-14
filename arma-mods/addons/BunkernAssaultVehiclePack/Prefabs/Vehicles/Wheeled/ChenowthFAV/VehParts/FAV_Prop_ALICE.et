@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{0751FD8B13A84865}"
+ components {
+  MeshObject "{CC77731559B05BAC}" {
+   Object "{B982CAE1F85001D0}Assets/Items/Equipment/Backpacks/Backpack_ALICE_Medium/Backpack_ALICE_Medium_item.xob"
+  }
+  Hierarchy "{93722CA8D68867CD}" {
+  }
+ }
+}

@@ -1,0 +1,45 @@
+Vehicle : "{D03C0F6044DB5208}Prefabs/Vehicles/Helicopters/UH1H/UH1H_base.et" {
+ ID "6A897C001851F1AD"
+ components {
+  TDPFR_GroundFixComponent "{7D9F000000000001}" {
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo fastropeR {
+     Offset 1.342 -3.9077 2.05
+     Prefab "{5D3A8E61C04F92B7}Prefabs/Props/TDPFR/TDPFR_Fastrope_Dauphin_R.et"
+    }
+    RegisteringComponentSlotInfo fastropeL {
+     Offset -1.344 -3.9087 2.053
+     Prefab "{5D3A8E61C04F92B8}Prefabs/Props/TDPFR/TDPFR_Fastrope_Dauphin_L.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "{668D74EEABA86885}" {
+     Position PointInfo "{668D74EEA7197E31}" {
+      Offset -0.85 0.05 3.4
+     }
+    }
+    UserActionContext "{668D74EE9416719B}" {
+     Position PointInfo "{668D74EE941671C1}" {
+      Offset 0.85 0.05 3.4
+     }
+    }
+    UserActionContext "{668F40346829E055}" {
+     Position PointInfo "{668F40346771DEC0}" {
+      Offset -0.105 0.165 3.95
+     }
+    }
+   }
+   additionalActions {
+    ICR_DeployRopes "{668F40347C0589BB}" {
+     ParentContextList {
+      "fastropel" "fastroper"
+     }
+    }
+   }
+  }
+ }
+}

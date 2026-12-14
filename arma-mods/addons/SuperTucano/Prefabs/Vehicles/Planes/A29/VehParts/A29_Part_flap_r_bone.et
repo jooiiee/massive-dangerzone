@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "AE6C2B673D727227"
+ components {
+  MeshObject "{A35D68958411DB1B}" {
+   Object "{77A0D4E9C9979985}Assets/Vehicles/Planes/A29/A29_Part_flap_r_bone.xob"
+  }
+  Hierarchy "{7EA740D925C21DA8}" {
+  }
+ }
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{546C6861284E05A8}"
+ components {
+  MeshObject "{4906FC914BA8D887}" {
+   Object "{D102BDA59521A0AB}Assets/Weapons/Magazines/M2/Magazine_100rnd_M2_Item.xob"
+  }
+  Hierarchy "{1B62A0191A559595}" {
+  }
+ }
+}

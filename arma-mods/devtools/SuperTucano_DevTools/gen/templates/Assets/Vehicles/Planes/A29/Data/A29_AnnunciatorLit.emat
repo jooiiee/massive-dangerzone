@@ -1,0 +1,7 @@
+MatPBRBasic {
+ Cull none
+ Emissive 1 1 1 1
+ EmissiveLV 2
+ EmissiveMap "{{ref:Assets/Vehicles/Planes/A29/Data/A29_AnnunciatorLit_BCR.edds}}"
+ BCRMap "{{ref:Assets/Vehicles/Planes/A29/Data/A29_AnnunciatorLit_BCR.edds}}"
+}

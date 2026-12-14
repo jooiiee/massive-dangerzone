@@ -1,0 +1,8 @@
+MatPBRBasic {
+ Cull none
+ Sort translucent
+ BlendMode AlphaBlend
+ ZBias 2
+ OpacityMap "{D2E6FFA3B7D1287C}Assets/Vehicles/Planes/A29/Data/A29_PropBlur_A.edds"
+ BCRMap "{C1A9025BEFD629B1}Assets/Vehicles/Planes/A29/Data/A29_PropBlur_BCR.edds"
+}

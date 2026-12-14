@@ -1,0 +1,279 @@
+MetaFileClass {
+ Name "{F9A6004F86CDD6BA}Assets/Vehicles/Planes/A29/A29.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A9AB0C988100A19}" {
+     SourceMaterial "A29_Body"
+     AssignedMaterial "{67381E42310925E4}Assets/Vehicles/Planes/A29/Data/A29_Body.emat"
+    }
+    MaterialAssignClass "{6A9AB0C9881009E5}" {
+     SourceMaterial "A29_Cockpit"
+     AssignedMaterial "{6CC7EE468006CCAB}Assets/Vehicles/Planes/A29/Data/A29_Cockpit.emat"
+    }
+    MaterialAssignClass "{6A9AB0C988100992}" {
+     SourceMaterial "A29_Panels"
+     AssignedMaterial "{7D9615412BA88927}Assets/Vehicles/Planes/A29/Data/A29_Panels.emat"
+    }
+    MaterialAssignClass "{6A9AB0C988100982}" {
+     SourceMaterial "A29_Dash"
+     AssignedMaterial "{34F007E7EB5E6445}Assets/Vehicles/Planes/A29/Data/A29_Dash.emat"
+    }
+    MaterialAssignClass "{6A9AB0C9881009B2}" {
+     SourceMaterial "A29_Dark"
+     AssignedMaterial "{ADD4BE39A185A946}Assets/Vehicles/Planes/A29/Data/A29_Dark.emat"
+    }
+    MaterialAssignClass "{6A9AB0C9881009A2}" {
+     SourceMaterial "A29_Glass"
+     AssignedMaterial "{D678249D4450629B}Assets/Vehicles/Planes/A29/Data/A29_Glass.emat"
+    }
+    MaterialAssignClass "{6A9AB0C988100955}" {
+     SourceMaterial "A29_Compass"
+     AssignedMaterial "{7A3CA5A8DF71B30D}Assets/Vehicles/Planes/A29/Data/A29_Compass.emat"
+    }
+    MaterialAssignClass "{6A9AB0C988100945}" {
+     SourceMaterial "A29_ADI"
+     AssignedMaterial "{3672A6122D83117F}Assets/Vehicles/Planes/A29/Data/A29_ADI.emat"
+    }
+    MaterialAssignClass "{6A9AB0C988100973}" {
+     SourceMaterial "A29_ASI"
+     AssignedMaterial "{43683504F357B0DC}Assets/Vehicles/Planes/A29/Data/A29_ASI.emat"
+    }
+    MaterialAssignClass "{6A9AB0C98810096D}" {
+     SourceMaterial "A29_Annunciator"
+     AssignedMaterial "{98A58E585869E41A}Assets/Vehicles/Planes/A29/Data/A29_Annunciator.emat"
+    }
+   }
+   MeshParams {
+    MeshParam bodyshell {
+    }
+    MeshParam chassis {
+    }
+    MeshParam door_dside_f {
+    }
+    MeshParam tail {
+    }
+    MeshParam windscreen {
+    }
+    MeshParam windscreen_r {
+    }
+    MeshParam wing_l {
+    }
+    MeshParam "wing_l.002" {
+    }
+    MeshParam wing_r {
+    }
+    MeshParam "wing_r.002" {
+    }
+    MeshParam aileron_l_bone_anchor {
+    }
+    MeshParam aileron_r_bone_anchor {
+    }
+    MeshParam airbrake_bone_anchor {
+    }
+    MeshParam elevator_l_bone_anchor {
+    }
+    MeshParam elevator_r_bone_anchor {
+    }
+    MeshParam gear_main_l_anchor {
+    }
+    MeshParam gear_main_r_anchor {
+    }
+    MeshParam gear_nose_anchor {
+    }
+    MeshParam prop_anchor {
+    }
+    MeshParam rudder_bone_anchor {
+    }
+    MeshParam stick_anchor {
+    }
+    MeshParam wheel_main_l_anchor {
+    }
+    MeshParam wheel_main_r_anchor {
+    }
+    MeshParam wheel_nose_anchor {
+    }
+    MeshParam compass_anchor {
+    }
+    MeshParam compass_lubber {
+    }
+    MeshParam flap_l_bone_anchor {
+    }
+    MeshParam flap_r_bone_anchor {
+    }
+    MeshParam gear_door_nose_anchor {
+    }
+    MeshParam compass_rear_anchor {
+    }
+    MeshParam compass_rear_lubber {
+    }
+    MeshParam adi_anchor {
+    }
+    MeshParam adi_plate {
+    }
+    MeshParam adi_symbol {
+    }
+    MeshParam ann_backplate {
+    }
+    MeshParam ann_unlit_1 {
+    }
+    MeshParam ann_unlit_10 {
+    }
+    MeshParam ann_unlit_2 {
+    }
+    MeshParam ann_unlit_3 {
+    }
+    MeshParam ann_unlit_4 {
+    }
+    MeshParam ann_unlit_5 {
+    }
+    MeshParam ann_unlit_6 {
+    }
+    MeshParam ann_unlit_7 {
+    }
+    MeshParam ann_unlit_8 {
+    }
+    MeshParam ann_unlit_9 {
+    }
+    MeshParam asi_anchor {
+    }
+    MeshParam asi_dial {
+    }
+    MeshParam tq_label_cover {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_canopy {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{979682359EDD197C}Common/Materials/Game/Glass/glass_4mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_cockpit {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_engine {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_fuselage_rear {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_stab_l {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_stab_r {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_tail_fin {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_wing_l_inner {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_wing_l_outer {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_wing_r_inner {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_wing_r_outer {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_wingwalk_l {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_wingwalk_r {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{BC12BF6AC97F2458}Common/Materials/Game/Metal/metal_2mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A9161DF8C44EFA7}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A9161DF8C44EDAC}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A9161DF8C44ED25}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A9161DF8C44EC8C}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A9161DF8C44EC17}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A9161DF8C44EBF7}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

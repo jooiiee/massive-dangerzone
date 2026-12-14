@@ -1,0 +1,76 @@
+GenericEntity {
+ ID "534B000000000300"
+ components {
+  MeshObject "{534B000000000330}" {
+   Object "{997DEB72A9C99A0E}Assets/Weapons/Ammo/Bullets/145x114/Case_145x114.xob"
+   Materials {
+    MaterialAssignClass "{534B000000000331}" {
+     SourceMaterial "14_5x114"
+     AssignedMaterial "{8FBC3A6E946F056E}Common/Materials/Default_Transparent.emat"
+    }
+   }
+  }
+  SCR_DamageManagerComponent "{534B000000000332}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone AmmoStorage {
+     HZDefault 1
+     IgnoreExplosions 1
+     BaseDamageMultiplier 0
+     m_pDestructionHandler SCR_DestructionBaseHandler "{534B000000000333}" {
+     }
+    }
+   }
+  }
+  RplComponent "{534B000000000334}" {
+  }
+  Hierarchy "{534B000000000335}" {
+  }
+ }
+ Flags 0x2 0x1
+ {
+  $grp GenericEntity : "{196CD8A8C17D6041}Prefabs/Vehicles/Wheeled/BTR70/VehParts/Magazines/VehPart_Magazine_PKMT.et" {
+   {
+    ID "534B000000000311"
+    coords 0.17 0.687989 -1.17123
+    angles 0 0 90
+   }
+   {
+    ID "534B000000000312"
+    coords 0.33 0.687989 -1.17123
+    angles 0 0 90
+   }
+   {
+    ID "534B000000000313"
+    coords 0.49 0.687989 -1.17123
+    angles 0 0 90
+   }
+   {
+    ID "534B000000000314"
+    coords 0.33 0.847989 -1.17123
+    angles 0 0 90
+   }
+  }
+  $grp GenericEntity : "{9CEA10E8ABCFA5C3}Prefabs/Vehicles/Wheeled/BTR70/VehParts/Magazines/VehPart_Magazine_KVPT.et" {
+   {
+    ID "534B000000000301"
+    coords -0.47 0.677989 -1.15123
+    angles 0 90 0
+   }
+   {
+    ID "534B000000000302"
+    coords -0.47 0.817989 -1.15123
+    angles 0 90 0
+   }
+   {
+    ID "534B000000000303"
+    coords -0.18 0.677989 -1.15123
+    angles 0 90 0
+   }
+   {
+    ID "534B000000000304"
+    coords -0.18 0.817989 -1.15123
+    angles 0 90 0
+   }
+  }
+ }
+}

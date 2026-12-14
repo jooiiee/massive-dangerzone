@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{330D346B5E7BC2EE}Prefabs/Weapons/HeavyWeapons/FAV_HGL_Mk19_Pintle.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

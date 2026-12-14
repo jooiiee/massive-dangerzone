@@ -1,0 +1,195 @@
+MetaFileClass {
+ Name "{4E412007A742C04A}Assets/Vehicles/Wheeled/ChenowthFAV/ChenowthFAV.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A9EA9C18FB5ADB6}" {
+     SourceMaterial "FAV_Body"
+     AssignedMaterial "{3F5C264C0614DE77}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Body.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB58482}" {
+     SourceMaterial "FAV_EngineMetal"
+     AssignedMaterial "{A9E776EA5C2DF059}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_EngineMetal.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB584A0}" {
+     SourceMaterial "FAV_Frame"
+     AssignedMaterial "{AFA0F75CC8350F71}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Frame.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB5845E}" {
+     SourceMaterial "FAV_Light"
+     AssignedMaterial "{81E59463F3B681B0}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Light.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB5844F}" {
+     SourceMaterial "FAV_Mesh"
+     AssignedMaterial "{C78A04DFE179706E}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Mesh.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB58464}" {
+     SourceMaterial "FAV_SeatBride"
+     AssignedMaterial "{69D5B0D8A4E067F6}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_SeatBride.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB58411}" {
+     SourceMaterial "FAV_SeatFrame"
+     AssignedMaterial "{D4AA6D93AFFF45A7}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_SeatFrame.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB58401}" {
+     SourceMaterial "FAV_Steel"
+     AssignedMaterial "{43B1A66F7B201EEF}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Steel.emat"
+    }
+    MaterialAssignClass "{6A9EA9C18FB5843F}" {
+     SourceMaterial "FAV_Tyre"
+     AssignedMaterial "{A42500839C8257ED}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Tyre.emat"
+    }
+   }
+   MeshParams {
+    MeshParam body {
+    }
+    MeshParam v_rot_L01_anchor {
+    }
+    MeshParam v_rot_R01_anchor {
+    }
+    MeshParam v_susp_L01_anchor {
+    }
+    MeshParam v_susp_L02_anchor {
+    }
+    MeshParam v_susp_R01_anchor {
+    }
+    MeshParam v_susp_R02_anchor {
+    }
+    MeshParam v_wheel_L01_anchor {
+    }
+    MeshParam v_wheel_L02_anchor {
+    }
+    MeshParam v_wheel_R01_anchor {
+    }
+    MeshParam v_wheel_R02_anchor {
+    }
+    MeshParam sk_steering_wheel_anchor {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_bumper {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_FG_Battery {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_FG_Engine {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_FG_Fueltank {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_FG_Gearbox {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_floor {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_gunbar {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_nose {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_rear {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_roof {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_side_l {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_side_r {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A94F0D0F9CD3246}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A94F0D0F9CD30BE}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A94F0D0F9CD3031}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A94F0D0F9CD3F92}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A94F0D0F9CD3F42}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A94F0D0F9CD3F37}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

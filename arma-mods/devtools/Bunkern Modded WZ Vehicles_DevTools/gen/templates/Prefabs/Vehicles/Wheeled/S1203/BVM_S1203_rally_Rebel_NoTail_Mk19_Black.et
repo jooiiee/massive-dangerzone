@@ -1,0 +1,21 @@
+Vehicle : "{{ref:Prefabs/Vehicles/Wheeled/S1203/BVM_S1203_rally_Rebel_NoTail_Mk19.et}}" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6A840E7100000601}" {
+     AssignedMaterial "{{ref:Assets/Vehicles/Wheeled/S1203/Data/BVM_S1203Body_Black.emat}}"
+    }
+    MaterialAssignClass "{6A840E7100000602}" {
+     AssignedMaterial "{{ref:Assets/Vehicles/Wheeled/S1203/Data/BVM_S1203Body_Black_int.emat}}"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "S1203 Rally Rebel No-Tail Mk19 (Black)"
+    m_Image "{5560DE6039D70DDB}UI/Textures/EditorPreviews/Vehicles/Wheeled/BVM_S1203NoTailMk19Black_UI.edds"
+   }
+  }
+ }
+}

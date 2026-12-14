@@ -1,0 +1,80 @@
+Turret : "{F25C0F4785FD27F9}Prefabs/Vehicles/Wheeled/UAZ469/VehParts/WeapMounts/UAZ469_weapon_mount_6T5_base.et" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   DoorInfoList {
+    CompartmentDoorReference "{647098CB38083D01}" {
+     AnimDoorIndex 1
+    }
+    CompartmentDoorReference "{647098CEE152C0D4}" {
+     AnimDoorIndex 1
+    }
+   }
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086CC2CFDD3A05A}" {
+      ParentContextList {
+       "door_r01" "default"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56664FF79DDB}" {
+      ParentContextList {
+       "door_r01_int"
+      }
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{61089D59F48D7BD2}" {
+       ParentContextList {
+        "door_r01" "default"
+       }
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      PivotID ""
+      Offset 0.001 -0.4733 -0.7546
+     }
+     SeatType 1
+     SkipCharacterDoorAnimationsFromSeat 0
+     CharactersCanFallOutOnFlip 0
+     DoorInfoList {
+      0
+     }
+     UIInfo SCR_ActionUIInfo "{6A840E7100000201}" {
+      Name "M249"
+     }
+     m_DefaultOccupantData SCR_DefaultOccupantData "{5EA68282D1F94D39}" {
+      m_sDefaultOccupantPrefab "{84B40583F4D1B7A3}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Rifleman.et"
+     }
+    }
+   }
+  }
+  SCR_TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsHoriz -45 80
+   LimitsVert -8 12
+  }
+  TurretComponent "{609096442AD20C22}" {
+   components {
+    SightsComponent "{609A9358BB1FBBF7}" {
+     SightsPosition PointInfo "{609A9358BA451E13}" {
+      PivotID "v_mount_pitch"
+      Offset 0 0.1285 -0.479
+     }
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    PivotID "snap_weapon"
+   }
+   WeaponTemplate "{ADBC5A4F2DD3C47F}Prefabs/Weapons/MachineGuns/M249/BVM_MG_M249_Mounted.et"
+  }
+  CompartmentAnimationComponent "{5242E42C7B4B2CEE}" {
+   AnimGraph "{9185B1D81B8B7C42}Assets/Vehicles/Wheeled/S105/workspace/S105.agr"
+   AnimInstance "{8E099EB305F16B82}Assets/Vehicles/Wheeled/S105/workspace/S105_vehicle.asi"
+   AnimInjection AnimationAttachmentInfo "{5242E42C74AC2BF7}" {
+    AnimGraph "{9185B1D81B8B7C42}Assets/Vehicles/Wheeled/S105/workspace/S105.agr"
+    AnimInstance "{A4FDBB70631E83F6}Assets/Vehicles/Wheeled/S105/workspace/S105_player.asi"
+   }
+  }
+ }
+}

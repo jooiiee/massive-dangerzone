@@ -1,0 +1,14 @@
+GameProject {
+ ID "BunkernModsAndFixes"
+ GUID "BC49DEC7F07F290D"
+ TITLE "Bunkern Mods and Fixes"
+ Dependencies {
+  "58D0FB3206B6F859" "645F08FA9E7CDEDE" "616478A18DC7DCB6" "69E97844704F30E8"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

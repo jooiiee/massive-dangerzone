@@ -1,0 +1,33 @@
+SCR_DestructibleEntity : "{CCCEDBEC2D04349D}PrefabsEditable/Auto/Structures/Signs/Forest/FastropeItem.et" {
+ ID "6F2A1D0C5B3E4A71"
+ components {
+  ActionsManagerComponent "{66903B1A1A924B7A}" {
+   ActionContexts {
+    UserActionContext "{66903B1A1B8F0F4C}" {
+     Position PointInfo "{66903B1A63A3985B}" {
+      Offset -0.342 3.8077 0.9
+     }
+    }
+    UserActionContext "{6F2A1D0C5B3E4A81}" {
+     UIInfo SCR_ActionUIInfo "{6F2A1D0C5B3E4A89}" {
+      Name "Fastrope"
+     }
+     ContextName "fastrope_rear"
+     Position PointInfo "{6F2A1D0C5B3E4A82}" {
+      Offset -0.342 3.8077 -0.2
+     }
+     Radius 0.3
+     FilterActionsUsingCache 1
+     LineOfSightCheck 1
+    }
+   }
+   additionalActions {
+    SCR_Fastrope "{66903B1A11A3EC71}" {
+     ParentContextList {
+      "fastrope" "fastrope_rear"
+     }
+    }
+   }
+  }
+ }
+}

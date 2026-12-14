@@ -1,0 +1,36 @@
+GenericEntity : "{{ref:Prefabs/Weapons/Warheads/Warhead_Shell_HE.et}}" {
+ ID "{{id}}"
+ components {
+  SoundComponent "{D092A75ECEFAE456}" {
+   Filenames {
+    "{{ref:Sounds/Particles/Logistics/Explosion/TNT/Particles_Explosions_TNT_Large.acp}}"
+   }
+  }
+  BaseTriggerComponent "{55129E81CBAA1390}" {
+   PROJECTILE_EFFECTS {
+    ExplosionDamageContainer "{5D38C8F8C6A477C7}" : "{{ref:Prefabs/Weapons/Core/Damage/ExplosionContainer_HEF.conf}}" {
+     ExplosionEffects {
+      ExplosionFragmentationEffect "{567CBC1D7AB652C7}" : "{{ref:Prefabs/Weapons/Core/Damage/FragmentationDamageEffect_HE.conf}}" {
+       DamageFragmentCount 400
+       GurneyShape CYLINDER
+       GurneyConstant 2700
+       CaseWeight 140000
+       FragMassScale 15
+      }
+     }
+     ChargeWeight 87000
+     TntEquivalent 1.35
+    }
+    SpawnDecalEffect "{5D5727F06F70F2E3}" {
+     Lifetime 180
+     Scale 10
+     Material "{{ref:Assets/Decals/Logistics/Data/Logistics_Explosion_Decal_Large.emat}}"
+    }
+   }
+   "Trigger Offset" 0 0 -0.3
+  }
+  HitEffectComponent "{9D9BE68D6F65A10F}" {
+   ParticleEffect "{{ref:Particles/Logistics/Explosion/TNT/Explosion_TNT_Large.ptc}}"
+  }
+ }
+}

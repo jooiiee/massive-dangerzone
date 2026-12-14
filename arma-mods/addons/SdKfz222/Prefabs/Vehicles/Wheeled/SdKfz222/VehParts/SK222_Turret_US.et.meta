@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{ED8A89A90351868A}Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Turret_US.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

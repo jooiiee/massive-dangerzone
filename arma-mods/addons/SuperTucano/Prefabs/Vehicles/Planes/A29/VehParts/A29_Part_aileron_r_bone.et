@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "BB5CCB78B759E02C"
+ components {
+  MeshObject "{184FEF86D0417122}" {
+   Object "{769BF40AB2FF7EF9}Assets/Vehicles/Planes/A29/A29_Part_aileron_r_bone.xob"
+  }
+  Hierarchy "{87895B4F15AFA7B3}" {
+  }
+ }
+}

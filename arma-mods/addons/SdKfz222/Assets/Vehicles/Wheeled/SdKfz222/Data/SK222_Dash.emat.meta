@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{63969DC270E39728}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Dash.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

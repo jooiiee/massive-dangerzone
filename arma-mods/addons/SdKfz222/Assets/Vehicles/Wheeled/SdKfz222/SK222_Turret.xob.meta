@@ -1,0 +1,149 @@
+MetaFileClass {
+ Name "{02B5130EABB80BB8}Assets/Vehicles/Wheeled/SdKfz222/SK222_Turret.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A9D5CD5881ABB7B}" {
+     SourceMaterial "SK222_Body"
+     AssignedMaterial "{305E8467AAB4D689}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Body.emat"
+    }
+    MaterialAssignClass "{6A9D5CD5881ABB3C}" {
+     SourceMaterial "SK222_Interior"
+     AssignedMaterial "{5425A88E6F54CC39}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Interior.emat"
+    }
+    MaterialAssignClass "{6A9D5CD5881ABB2B}" {
+     SourceMaterial "SK222_Metal"
+     AssignedMaterial "{84765C994029DF6A}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Metal.emat"
+    }
+    MaterialAssignClass "{6A9D5CD5881ABADA}" {
+     SourceMaterial "SK222_Seat"
+     AssignedMaterial "{D1A224324F0B07E8}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Seat.emat"
+    }
+   }
+   MeshParams {
+    MeshParam SK222_Turret {
+    }
+    MeshParam gunner_idle_anchor {
+    }
+    MeshParam tur_gunner_back {
+    }
+    MeshParam tur_gunner_cushion {
+    }
+    MeshParam tur_gunner_post {
+    }
+    MeshParam tur_handwheel_l {
+    }
+    MeshParam tur_handwheel_r {
+    }
+    MeshParam tur_handwheel_shaft_l {
+    }
+    MeshParam tur_handwheel_shaft_r {
+    }
+    MeshParam tur_ring {
+    }
+    MeshParam tur_skin {
+    }
+    MeshParam v_gun_01_anchor {
+    }
+    MeshParam v_turret_01_anchor {
+    }
+    MeshParam v_turret_controler_handle_01_anchor {
+    }
+    MeshParam v_turret_controler_handle_02_anchor {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_turret_wall_0 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_1 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_2 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_3 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_4 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_5 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_6 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_turret_wall_7 {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{436E9BE1E8BD1D53}Common/Materials/Game/Armor/armor_14mm_clamp.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A971BE188574BB2}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A971BE188574B2A}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A971BE188574AF6}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A971BE188574A95}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A971BE188574AB2}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A971BE188574A56}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

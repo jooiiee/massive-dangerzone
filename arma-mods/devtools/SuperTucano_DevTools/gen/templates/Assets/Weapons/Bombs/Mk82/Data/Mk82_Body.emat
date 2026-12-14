@@ -1,0 +1,3 @@
+MatPBRBasic {
+ BCRMap "{{ref:Assets/Weapons/Bombs/Mk82/Data/Mk82_BCR.edds}}"
+}

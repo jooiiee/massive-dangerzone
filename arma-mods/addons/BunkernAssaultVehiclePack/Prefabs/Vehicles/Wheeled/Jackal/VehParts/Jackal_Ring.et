@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{578288387BB70746}"
+ components {
+  MeshObject "{608A2E5F022F80CC}" {
+   Object "{0D610B355ABBAC51}Assets/Vehicles/Wheeled/Jackal/Jackal_Ring.xob"
+  }
+  Hierarchy "{500ED1A6B84D78B0}" {
+  }
+ }
+}

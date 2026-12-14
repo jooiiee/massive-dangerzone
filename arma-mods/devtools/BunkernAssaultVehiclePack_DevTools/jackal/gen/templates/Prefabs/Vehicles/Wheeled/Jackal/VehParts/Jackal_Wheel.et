@@ -1,0 +1,8 @@
+GenericEntity : "{{ref:Prefabs/Vehicles/Wheeled/M998/VehParts/Wheels/M998_wheel_01.et}}" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal_Wheel.xob}}"
+  }
+ }
+}

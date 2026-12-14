@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2FF97197B6A8D87F}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_flap_r_bone.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

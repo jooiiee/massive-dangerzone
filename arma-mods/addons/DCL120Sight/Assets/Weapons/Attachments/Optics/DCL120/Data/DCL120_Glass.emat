@@ -1,0 +1,17 @@
+MatPBRBasicGlass : "{2C952C8D17CA881E}Assets/_BaseMaterials/Weapons_MatPBRBasicGlass.emat" {
+ Color 0.9 0.95 0.93 1
+ ZWrite 0
+ Cull none
+ Sort translucent
+ CastShadow 0
+ ReceiveShadow 0
+ NoDecals 1
+ SurfaceProperties "{3DC7C8A918E3F4A5}Common/Materials/Game/glass.gamemat"
+ BlendMode AlphaBlend
+ AlphaMul 0.12
+ RoughnessScale 0.1
+ MetalnessScale 0
+ DielectricReflectance 0.04
+ FresnelPower 4
+ FresnelBias 0.02
+}

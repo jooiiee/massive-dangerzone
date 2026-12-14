@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "BE99796689A58694"
+ components {
+  MeshObject "{D96D873B694EF657}" {
+   Object "{D0394E4A4496B559}Assets/Vehicles/Planes/A29/A29_PropBlur.xob"
+  }
+  Hierarchy "{600C7C4381F277C7}" {
+  }
+ }
+}

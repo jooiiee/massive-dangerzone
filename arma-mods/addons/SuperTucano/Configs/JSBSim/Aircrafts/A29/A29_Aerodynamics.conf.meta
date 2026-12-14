@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{E753A8CC204CE764}Configs/JSBSim/Aircrafts/A29/A29_Aerodynamics.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

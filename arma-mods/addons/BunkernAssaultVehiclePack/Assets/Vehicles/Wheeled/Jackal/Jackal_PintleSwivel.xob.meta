@@ -1,0 +1,43 @@
+MetaFileClass {
+ Name "{1EE9B51884F4F106}Assets/Vehicles/Wheeled/Jackal/Jackal_PintleSwivel.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 0
+   MaterialAssigns {
+    MaterialAssignClass "{6A982D9B884DB053}" {
+     SourceMaterial "Jackal_Metal"
+     AssignedMaterial "{30ADE55E69C237D1}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_Metal.emat"
+    }
+   }
+   MeshParams {
+    MeshParam pintle_swivel {
+    }
+   }
+   Common TXOCommonClass "{6A97135E9D7E97CD}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A97135E9D7E977D}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A97135E9D7E9718}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A97135E9D7E9739}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A97135E9D7E96C4}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A97135E9D7E96E7}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

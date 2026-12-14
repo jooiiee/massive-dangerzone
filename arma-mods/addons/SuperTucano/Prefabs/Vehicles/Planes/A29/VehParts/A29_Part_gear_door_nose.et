@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "D424505D665600F2"
+ components {
+  MeshObject "{6EB5C0D54A5257B4}" {
+   Object "{E6837F6C70A9D039}Assets/Vehicles/Planes/A29/A29_Part_gear_door_nose.xob"
+  }
+  Hierarchy "{DCE4CE304D68D051}" {
+  }
+ }
+}

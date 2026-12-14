@@ -1,0 +1,40 @@
+GenericEntity : "{5CD690CF2464ABA9}Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_Base.et" {
+ ID "476AE746F954DD20"
+ components {
+  InventoryMagazineComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "Mk19 belt box (32x 40mm HEDP)"
+     Description "32 linked 40x53 mm M430 HEDP grenades for the Mk19"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 3
+     ItemVolume 8000
+    }
+   }
+   WeightPerAmmo 0.34
+  }
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MagazineWell JMK_MagazineWellMk19 "{476AE746EC5FBEE9}" {
+   }
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "Mk19 belt box"
+    m_sAmmoCaliber "40x53mm"
+    m_sAmmoType "M430 HEDP"
+    m_bShowAmmoTypeText 1
+    m_eAmmoTypeFlags 24
+   }
+   MaxAmmo 32
+   AmmoConfig "{B9B29DC3E3A32E62}Configs/Weapons/Ammo/JMK_Ammo_40x53_Mk19.conf"
+   AmmoMapping {
+    0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+   }
+  }
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object "{D102BDA59521A0AB}Assets/Weapons/Magazines/M2/Magazine_100rnd_M2_Item.xob"
+  }
+  MagazineAnimationComponent "{6538B77C8B474700}" {
+   Enabled 0
+  }
+ }
+}

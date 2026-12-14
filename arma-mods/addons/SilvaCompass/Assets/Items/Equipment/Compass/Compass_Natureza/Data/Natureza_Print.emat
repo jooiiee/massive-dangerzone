@@ -1,0 +1,11 @@
+MatPBRBasic : "{AD04B939A2C3F083}Assets/_BaseMaterials/Equipment_MatPBRBasic.emat" {
+ Emissive 0.75 1 0.65 1
+ EmissiveLV -4
+ Sort translucent
+ SurfaceProperties "{1AE7CAD77E3B62D7}Common/Materials/Game/plexiglass.gamemat"
+ BlendMode AlphaBlend
+ MetalnessScale 0
+ BCRMap "{4D167F70DDEDC289}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Print_BCR.edds"
+ OpacityMap "{495136CC0B337AAE}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Print_A.edds"
+ EmissiveMap "{582D74790A97D8F8}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Print_EM.edds"
+}

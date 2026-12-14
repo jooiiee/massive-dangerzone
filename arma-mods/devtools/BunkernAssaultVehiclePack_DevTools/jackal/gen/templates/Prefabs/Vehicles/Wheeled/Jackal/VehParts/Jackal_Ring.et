@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal_Ring.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

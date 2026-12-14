@@ -1,0 +1,65 @@
+MetaFileClass {
+ Name "{29FA87E6E86017C4}Assets/Vehicles/Wheeled/SdKfz222/SK222_Gun.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A9D5CD5881BD126}" {
+     SourceMaterial "SK222_Body"
+     AssignedMaterial "{305E8467AAB4D689}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Body.emat"
+    }
+    MaterialAssignClass "{6A9D5CD5881BD0FD}" {
+     SourceMaterial "SK222_Metal"
+     AssignedMaterial "{84765C994029DF6A}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Metal.emat"
+    }
+   }
+   MeshParams {
+    MeshParam SK222_Gun {
+    }
+    MeshParam barrel_chamber_anchor {
+    }
+    MeshParam barrel_muzzle_anchor {
+    }
+    MeshParam eye_anchor {
+    }
+    MeshParam slot_magazine_anchor {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_gun {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{EDB153DC99889624}Common/Materials/Game/Metal/metal_3mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A971BE1885DF565}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A971BE1885DF4EC}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A971BE1885DF4B5}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A971BE1885DF450}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A971BE1885DF47D}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A971BE1885DF405}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

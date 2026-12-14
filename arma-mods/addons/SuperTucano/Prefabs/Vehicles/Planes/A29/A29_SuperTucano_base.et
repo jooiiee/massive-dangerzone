@@ -1,0 +1,877 @@
+Aeroplane : "{4085446E2B406849}Prefabs/Vehicles/Core/Vehicle_Base.et" {
+ ID "3FC5815F04D5CC7C"
+ components {
+  SCR_HelicopterSoundComponent "{55C2E66AD4EF2CA6}" {
+   ScriptCallbacks 1
+   DistanceManagement 0
+   IncludeInactive 1
+   Filenames {
+    "{ACC9F4757A6872A3}Sounds/Vehicles/Planes/A29/A29_Engine.acp" "{E5B7F94F44F36F00}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Animations.acp" "{5D4DDB6D802EFD9C}Sounds/Vehicles/_SharedData/Crashes/Helicopters/Vehicles_Crashes_Helicopters.acp" "{2F7A88127617CD05}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Rain.acp" "{BA8A5BD290F5FB34}Sounds/Vehicles/_SharedData/Destruction/Vehicles_Destruction.acp" "{4EB882CF87723536}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Dampers.acp" "{17189463513F5EA6}Sounds/Vehicles/Helicopters/UH1H/Vehicles_UH1H_Warnings.acp" "{F41C3D53A2B69D85}Sounds/Vehicles/_SharedData/Destruction/Vehicles_Destruction_Fires.acp" "{9DD9C6279F4489B4}Sounds/SupportStations/SupportStations_Vehicles.acp" "{F1030E91E4B33E24}Sounds/Vehicles/_SharedData/WaterInteractions/Vehicles_WaterInteractions.acp"
+   }
+   SoundPoints {
+    SoundPointInfo Rain_Window_Front {
+     Offset 0 2.7 1.4
+    }
+    SoundPointInfo Engine {
+     Offset 0 1.8 3.4
+    }
+    SoundPointInfo Warning_Speaker {
+     Offset 0 2.1 1.1
+    }
+    SoundPointInfo FuelTank {
+     Offset 0 1.4 -0.4
+    }
+    SoundPointInfo Supplies {
+     Offset 0 1.2 0
+    }
+   }
+   m_aHitZoneStateSignalData {
+    SCR_HitZoneStateSignalData "741DB15DCBF9930A" {
+     m_sSignalName "Engine_01DamageState"
+     m_aHitZoneNames {
+      "Engine_01"
+     }
+    }
+   }
+  }
+  BaseLightManagerComponent "{51E210F17D2534F7}" {
+   LightSlots {
+    SCR_LightSlot "A17CCDAAB53ED303" : "{80DD0A223FC72BAB}Prefabs/Vehicles/Core/Lights/Light_Landing.conf" {
+     LightPositionInfo EntitySlotInfo "1404FC48904C1E96" {
+      Offset -4.14 1.57 0.72
+      Angles -6 0 0
+     }
+     LightPrefab "{945F22CF4848BF59}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Landing.et"
+    }
+    SCR_LightSlot "C5C29FB68913E70F" : "{80DD0A223FC72BAB}Prefabs/Vehicles/Core/Lights/Light_Landing.conf" {
+     LightPositionInfo EntitySlotInfo "566BD88D0B681FF9" {
+      Offset 4.14 1.57 0.72
+      Angles -6 0 0
+     }
+     LightPrefab "{945F22CF4848BF59}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Landing.et"
+    }
+    SCR_LightSlot "D2014CEB96DCD335" : "{389C5BE58A8301AF}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_AntiCollision.conf" {
+     LightPositionInfo EntitySlotInfo "4F29114D5D91C6E8" {
+      Offset 0 3.6 -6.0
+     }
+    }
+    SCR_LightSlot "3AF2CAEC18AE8AF7" : "{3785FB404D750B29}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Red.conf" {
+     LightPositionInfo EntitySlotInfo "5EC6EC60817A2F7E" {
+      Offset -5.88 1.66 -0.15
+     }
+    }
+    SCR_LightSlot "1FFED46071311D29" : "{B45871A92F0FEFB5}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Navigation_Green.conf" {
+     LightPositionInfo EntitySlotInfo "85F48D9D751692AB" {
+      Offset 5.88 1.66 -0.15
+     }
+    }
+    SCR_LightSlot "1142CD7E72B391BA" : "{DF2AF286E222F6AE}Prefabs/Vehicles/Helicopters/UH1H/Lights/SCR_LightSlot_UH1H_Dome.conf" {
+     LightPositionInfo EntitySlotInfo "08095EFABC90BB06" {
+      Offset 0 2.55 0.2
+      Angles -90 0 0
+     }
+     LightPrefab "{D4336F45DDE3C2E0}Prefabs/Vehicles/Helicopters/UH1H/Lights/VehicleLight_UH1H_Dome.et"
+    }
+   }
+   LightAction {
+    LightUserAction "4A79410328AC97A9" : "{4A2BDE750FCC7B8D}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_AntiCollisionLights.conf" {
+     ParentContextList {
+      "lights"
+     }
+     VisibilityRange 1.5
+     CanAggregate 1
+     "Sort Priority" 1
+    }
+    LightUserAction "5875A401831BB855" : "{0486F7DDDF9F5AC3}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_LandingLights.conf" {
+     ParentContextList {
+      "lights"
+     }
+     VisibilityRange 1.5
+     CanAggregate 1
+    }
+    LightUserAction "C940A466DB4CA1B7" : "{7C7FFC226B2CC189}Prefabs/Vehicles/Core/Configs/Lights/Helicopters/LightUserAction_NavigationLights.conf" {
+     ParentContextList {
+      "lights"
+     }
+     VisibilityRange 1.5
+     CanAggregate 1
+    }
+   }
+  }
+  A29_SystemsComponent "{A29A000000000003}" {
+  }
+  A29_FlightComponent "{A29A000000000005}" {
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    EntitySlotInfo Prop {
+     PivotID "prop"
+     Prefab "{6CA290F2E9516D1E}Prefabs/Vehicles/Planes/A29/VehParts/A29_Propeller.et"
+    }
+    EntitySlotInfo PylonsOuter {
+     Prefab "{6261A85097BF93A1}Prefabs/Vehicles/Planes/A29/VehParts/A29_PylonsOuter.et"
+    }
+    EntitySlotInfo Part_aileron_l_bone {
+     PivotID "aileron_l_bone"
+     Prefab "{6B36BAE445A17AB4}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_aileron_l_bone.et"
+    }
+    EntitySlotInfo Part_aileron_r_bone {
+     PivotID "aileron_r_bone"
+     Prefab "{D83842E01F8B56E3}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_aileron_r_bone.et"
+    }
+    EntitySlotInfo Part_elevator_l_bone {
+     PivotID "elevator_l_bone"
+     Prefab "{61C3140ADD8DFEE9}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_elevator_l_bone.et"
+    }
+    EntitySlotInfo Part_elevator_r_bone {
+     PivotID "elevator_r_bone"
+     Prefab "{DC5E5388A1583EF8}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_elevator_r_bone.et"
+    }
+    EntitySlotInfo Part_rudder_bone {
+     PivotID "rudder_bone"
+     Prefab "{29AB0750BF97A2A9}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_rudder_bone.et"
+    }
+    EntitySlotInfo Part_airbrake_bone {
+     PivotID "airbrake_bone"
+     Prefab "{914DF183A10AAD44}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_airbrake_bone.et"
+    }
+    EntitySlotInfo Part_stick {
+     PivotID "stick"
+     Prefab "{EBA5C63A93B972DA}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_stick.et"
+    }
+    EntitySlotInfo Part_gear_nose {
+     PivotID "gear_nose"
+     Prefab "{00233D1C2C83E006}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_gear_nose.et"
+    }
+    EntitySlotInfo Part_gear_door_nose {
+     PivotID "gear_door_nose"
+     Prefab "{ACBCC6CA1A897CC8}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_gear_door_nose.et"
+    }
+    EntitySlotInfo Part_gear_main_l {
+     PivotID "gear_main_l"
+     Prefab "{E9331D2AA7A793ED}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_gear_main_l.et"
+    }
+    EntitySlotInfo Part_gear_main_r {
+     PivotID "gear_main_r"
+     Prefab "{53C17B115116295F}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_gear_main_r.et"
+    }
+    EntitySlotInfo Part_wheel_nose {
+     PivotID "wheel_nose"
+     Prefab "{39697B139B321145}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_wheel_nose.et"
+    }
+    EntitySlotInfo Part_wheel_main_l {
+     PivotID "wheel_main_l"
+     Prefab "{DD5C3F95722035DE}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_wheel_main_l.et"
+    }
+    EntitySlotInfo Part_wheel_main_r {
+     PivotID "wheel_main_r"
+     Prefab "{67C16E754769BDB7}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_wheel_main_r.et"
+    }
+    EntitySlotInfo Part_compass {
+     PivotID "compass"
+     Prefab "{FF5974396EF6CB0F}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_compass.et"
+    }
+    EntitySlotInfo Part_compass_rear {
+     PivotID "compass_rear"
+     Prefab "{1F5321FF277E54A0}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_compass_rear.et"
+    }
+    EntitySlotInfo Part_adi {
+     PivotID "adi"
+     Prefab "{65017F955106503A}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_adi.et"
+    }
+    EntitySlotInfo Part_asi {
+     PivotID "asi"
+     Prefab "{FE3964713F1BAE9C}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_asi.et"
+    }
+    EntitySlotInfo Part_flap_l_bone {
+     PivotID "flap_l_bone"
+     Prefab "{484A7441120E26C2}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_flap_l_bone.et"
+    }
+    EntitySlotInfo Part_flap_r_bone {
+     PivotID "flap_r_bone"
+     Prefab "{2FF97197B6A8D87F}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_flap_r_bone.et"
+    }
+    EntitySlotInfo Lamp1 {
+     Prefab "{3756B6AF29CA0220}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_1.et"
+    }
+    EntitySlotInfo Lamp2 {
+     Prefab "{78787A8C47326902}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_2.et"
+    }
+    EntitySlotInfo Lamp3 {
+     Prefab "{AF9BF1C85482F947}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_3.et"
+    }
+    EntitySlotInfo Lamp4 {
+     Prefab "{D0C467D2A6EAB913}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_4.et"
+    }
+    EntitySlotInfo Lamp5 {
+     Prefab "{45119B35BDED9D5D}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_5.et"
+    }
+    EntitySlotInfo Lamp6 {
+     Prefab "{8F9F9515A74C0D90}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_6.et"
+    }
+    EntitySlotInfo Lamp7 {
+     Prefab "{D34869B68DF34F7B}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_7.et"
+    }
+    EntitySlotInfo Lamp8 {
+     Prefab "{627309C6F32C04B3}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_8.et"
+    }
+    EntitySlotInfo Lamp9 {
+     Prefab "{33FBB5941F2D7F65}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_9.et"
+    }
+    EntitySlotInfo Lamp10 {
+     Prefab "{A5C3CDEB8AB1D416}Prefabs/Vehicles/Planes/A29/VehParts/A29_Lamp_10.et"
+    }
+    EntitySlotInfo Lcd {
+     Prefab "{5E5B2268D56ABDE8}Prefabs/Vehicles/Planes/A29/VehParts/A29_Part_lcd.et"
+    }
+    EntitySlotInfo PropBlur1 {
+     PivotID "prop"
+     Offset 0 0 0.000
+     Prefab "{2F2A39C84152ED75}Prefabs/Vehicles/Planes/A29/VehParts/A29_PropBlur.et"
+    }
+    EntitySlotInfo PropBlur2 {
+     PivotID "prop"
+     Offset 0 0 0.003
+     Prefab "{2F2A39C84152ED75}Prefabs/Vehicles/Planes/A29/VehParts/A29_PropBlur.et"
+    }
+    EntitySlotInfo PropBlur3 {
+     PivotID "prop"
+     Offset 0 0 0.006
+     Prefab "{2F2A39C84152ED75}Prefabs/Vehicles/Planes/A29/VehParts/A29_PropBlur.et"
+    }
+    EntitySlotInfo PropBlur4 {
+     PivotID "prop"
+     Offset 0 0 0.009
+     Prefab "{2F2A39C84152ED75}Prefabs/Vehicles/Planes/A29/VehParts/A29_PropBlur.et"
+    }
+   }
+  }
+  A29_VisualsComponent "{A29A000000000004}" {
+   m_aHinges {
+    A29_BoneHinge "969FA521F426E7D0" {
+     m_sBone "aileron_l_bone"
+     m_vAxis 0.9886 -0.0841 -0.1249
+     m_sSignal "AileronAngle"
+     m_fScale -1
+     m_fMin -25
+     m_fMax 25
+    }
+    A29_BoneHinge "8A5545024F8EA0D6" {
+     m_sBone "aileron_r_bone"
+     m_vAxis 0.9882 0.0834 0.1287
+     m_sSignal "AileronAngle"
+     m_fScale 1
+     m_fMin -25
+     m_fMax 25
+    }
+    A29_BoneHinge "CB0F5C723EDA4EDE" {
+     m_sBone "elevator_l_bone"
+     m_vAxis 0.9964 -0.0018 -0.0852
+     m_sSignal "ElevatorAngle"
+     m_fScale -1
+     m_fMin -25
+     m_fMax 25
+    }
+    A29_BoneHinge "08E3E74131DAF448" {
+     m_sBone "elevator_r_bone"
+     m_vAxis 0.9964 0.0019 0.0852
+     m_sSignal "ElevatorAngle"
+     m_fScale -1
+     m_fMin -25
+     m_fMax 25
+    }
+    A29_BoneHinge "504CC3949609F6A0" {
+     m_sBone "rudder_bone"
+     m_vAxis -0.003 0.9987 0.0508
+     m_sSignal "RudderAngle"
+     m_fScale 1
+     m_fMin -25
+     m_fMax 25
+    }
+    A29_BoneHinge "DD8601807160D3C2" {
+     m_sBone "flap_l_bone"
+     m_vAxis 0.9874 -0.0988 -0.1238
+     m_sSignal "FlapAngle"
+     m_fScale -1
+     m_fMin -40
+     m_fMax 0
+    }
+    A29_BoneHinge "DD90CAF8C3376709" {
+     m_sBone "flap_r_bone"
+     m_vAxis 0.9867 0.1055 0.1238
+     m_sSignal "FlapAngle"
+     m_fScale -1
+     m_fMin -40
+     m_fMax 0
+    }
+    A29_BoneHinge "E6A0ED167D6339C7" {
+     m_sBone "airbrake_bone"
+     m_vAxis 1 0 0
+     m_sSignal "A29_Airbrake"
+     m_fScale -55
+     m_fMin -60
+     m_fMax 0
+    }
+    A29_BoneHinge "411CF6AAC05861E5" {
+     m_sBone "gear_nose"
+     m_vAxis 1 0 0
+     m_sSignal "A29_Gear"
+     m_fScale 115
+     m_fMin 0
+     m_fMax 115
+     m_bInvertUnit 1
+    }
+    A29_BoneHinge "774FA9885B8C7671" {
+     m_sBone "gear_door_nose"
+     m_vAxis 0 0 1
+     m_sSignal "A29_Gear"
+     m_fScale 92
+     m_fMin 0
+     m_fMax 92
+     m_bInvertUnit 1
+    }
+    A29_BoneHinge "31110419F9E13285" {
+     m_sBone "gear_main_l"
+     m_vAxis 0 0 1
+     m_sSignal "A29_Gear"
+     m_fScale 88
+     m_fMin 0
+     m_fMax 88
+     m_bInvertUnit 1
+    }
+    A29_BoneHinge "BDEE1141FAB8928B" {
+     m_sBone "gear_main_r"
+     m_vAxis 0 0 1
+     m_sSignal "A29_Gear"
+     m_fScale -88
+     m_fMin -88
+     m_fMax 0
+     m_bInvertUnit 1
+    }
+    A29_BoneHinge "876551CF5948C069" {
+     m_sBone "stick"
+     m_vAxis 1 0 0
+     m_sSignal "ElevatorAngle"
+     m_fScale 0.5
+     m_fMin -15
+     m_fMax 15
+    }
+    A29_BoneHinge "527B457F65F40517" {
+     m_sBone "stick"
+     m_vAxis 0 0 1
+     m_sSignal "AileronAngle"
+     m_fScale -0.5
+     m_fMin -15
+     m_fMax 15
+    }
+   }
+   m_aWheels {
+    A29_WheelSpin "781D84AEB80BBB15" {
+     m_sBone "wheel_nose"
+     m_fRadius 0.21
+     m_vAxis 1 0 0
+    }
+    A29_WheelSpin "D55F674351A96B06" {
+     m_sBone "wheel_main_l"
+     m_fRadius 0.3
+     m_vAxis 1 0 0
+    }
+    A29_WheelSpin "C3ED11345039B3BA" {
+     m_sBone "wheel_main_r"
+     m_fRadius 0.3
+     m_vAxis 1 0 0
+    }
+   }
+   m_sPipperTexture "{5C585F231B0A63AC}Assets/Vehicles/Planes/A29/Data/A29_Pipper_UI.edds"
+   m_vGunOrigin 0 1.48 1.42
+   m_vBombOrigin 0 0.92 0.35
+   m_bDebug 0
+  }
+  FGFDMExec "{A29A0000000000F0}" {
+   components {
+    FDMRpl "{A29A0000000000F1}" {
+    }
+   }
+   Atmosphere FGStandardAtmosphere "{A29A0000000000F2}" {
+    name "A29 Atmosphere"
+   }
+   FCS FGFCS "{A29A0000000000F3}" {
+    name "A29 Flight Controls"
+    m_FlightControlsConfig "{A909D1E88423CA20}Configs/JSBSim/Aircrafts/A29/A29_FlightControls.conf"
+   }
+   Auxiliary FGAuxillary "{A29A0000000000F4}" {
+    name "A29 Auxiliary"
+   }
+   Aerodynamics FGAerodynamics "{A29A0000000000F5}" {
+    drawForces 0
+    name "A29 Aerodynamics"
+    m_aeroFunctionsConfig "{E753A8CC204CE764}Configs/JSBSim/Aircrafts/A29/A29_Aerodynamics.conf"
+    AeroRp PointInfo "{A29A0000000000F6}" {
+     Offset 0 1.35 0.18
+    }
+   }
+   Propulsion FGPropulsion "{A29A0000000000F7}" {
+    debug_lvl NONE
+    drawForces 0
+    name "A29 Propulsion"
+    Engines {
+     ALPistonEngine "{A29A0000000000F8}" {
+      debug_lvl NONE
+      type etPiston
+      m_engineConfig "{59F4C898E784669B}Configs/JSBSim/Engines/A29_PT6A68C_Standin.conf"
+      Thruster FGPropeller "{A29A0000000000F9}" {
+       ttype tCustom
+       location PointInfo "{A29A0000000000FA}" {
+        Offset 0.0085 1.7187 3.9961
+       }
+       m_thrusterConfig "{4C355C9C4D8D8A03}Configs/JSBSim/Engines/A29_Prop_HC4.conf"
+      }
+     }
+    }
+    maxRatedThrust 2500
+   }
+   GroundReactions FGGroundReaction "{A29A0000000000FB}" {
+    debug_lvl NONE
+    drawForces 0
+    name "A29 Ground Reactions"
+    drawEditorDebug 0
+    surfaceProp FGSurface "{A29A0000000000FC}" {
+     staticFFactor 1
+     bumpiness 0.05
+    }
+    gears {
+     FGGear "{A29A0000000000E0}" {
+      ttype tCustom
+      location PointInfo "{A29A0000000000E1}" {
+       Offset -1.9931 0.624 -0.07
+       Angles 0 0 0
+      }
+      kSpring 7200
+      bDamp 1200
+      bDampRebound 1200
+      staticFCoeff 1.3
+      dynamicFCoeff 0.8
+      rollingFCoeff 0.02
+      isRetractable 1
+      rayLenght 0.5
+      wheel_radius 0.294
+      eBrakeGrp bgLeft
+      eSteerType stFixed
+     }
+     FGGear "{A29A0000000000E2}" {
+      ttype tCustom
+      location PointInfo "{A29A0000000000E3}" {
+       Offset 2.0017 0.624 -0.07
+       Angles 0 0 0
+      }
+      GearNumber 1
+      kSpring 7200
+      bDamp 1200
+      bDampRebound 1200
+      staticFCoeff 1.3
+      dynamicFCoeff 0.8
+      rollingFCoeff 0.02
+      isRetractable 1
+      rayLenght 0.5
+      wheel_radius 0.294
+      eBrakeGrp bgRight
+      eSteerType stFixed
+     }
+     FGGear "{A29A0000000000E4}" {
+      ttype tCustom
+      location PointInfo "{A29A0000000000E5}" {
+       Offset 0 0.785 3.114
+       Angles 0 0 0
+      }
+      GearNumber 2
+      kSpring 3000
+      bDamp 300
+      bDampRebound 300
+      staticFCoeff 0.45
+      dynamicFCoeff 0.4
+      rollingFCoeff 0.02
+      isRetractable 1
+      rayLenght 0.5
+      wheel_radius 0.209
+      eBrakeGrp bgNone
+      eSteerType stSteer
+      maxSteerAngle -30
+     }
+    }
+   }
+   Aircraft FGAircraft "{A29A0000000000FD}" {
+    name "A29 Aircraft"
+    m_AircraftConfig "{6EA9171173792789}Configs/JSBSim/Aircrafts/A29/A29_AircraftGeometry.conf"
+   }
+   MassBalance FGMassBalance "{A29A0000000000FE}" {
+    name "A29 Mass Balance"
+    inertialTensors 7400 13300 18100
+   }
+   Accelerations FGAccelerations "{A29A0000000000FF}" {
+    name "A29 Accelerations"
+   }
+   additionalProperties {
+    "propulsion/ignition-master"
+   }
+   SYNC_INTERVAL 10
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Object "{F9A6004F86CDD6BA}Assets/Vehicles/Planes/A29/A29.xob"
+  }
+  RigidBody "{51DAA09FECF52BBF}" {
+   Active Active
+   Mass 4060
+   CenterOfMass 0 1.35 0.18
+   LinearDamping 0
+   AngularDamping 0
+   AngularSleepingThreashold 0
+   ResponseIndex "Vehicle"
+  }
+  SCR_AIVehicleUsageComponent "{60E4E37C467714E8}" {
+   m_eVehicleType AIRCRAFT_PLANE
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   DoorInfoList {
+    CompartmentDoorInfo "27BC4BA4B73C64D8" {
+     AnimDoorIndex 1
+     EntryPositionInfo PointInfo "8795590960D25DE1" {
+      Offset -1.05 1.58 0.6
+      Angles 0 90 0
+     }
+     ExitPositionInfo PointInfo "E3C961E47F853E55" {
+      Offset -1.4 1.6 0.55
+      Angles 0 -90 0
+     }
+     ExitTeleportPositionInfo PointInfo "F4894118C6724849" {
+      Offset -1.4 1.6 0.55
+      Angles 0 -90 0
+     }
+     FakeDoor 1
+    }
+    CompartmentDoorInfo "0514D3CA45333492" {
+     AnimDoorIndex 1
+     EntryPositionInfo PointInfo "0E5D9887B9B12C98" {
+      Offset -1.05 1.58 -0.35
+      Angles 0 90 0
+     }
+     ExitPositionInfo PointInfo "4D4FA20D4D3FC9BD" {
+      Offset -1.45 1.6 -0.35
+      Angles 0 -90 0
+     }
+     ExitTeleportPositionInfo PointInfo "EEF1D8B48A8A0BF9" {
+      Offset -1.45 1.6 -0.35
+      Angles 0 -90 0
+     }
+     FakeDoor 1
+    }
+   }
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment : "{FA11A8598F401058}Prefabs/Vehicles/Core/Configs/PilotCompartment_Base.conf" {
+     DefaultOccupantName "Pilot"
+     CompartmentUniqueName "pilot"
+     CompartmentAction A29_GetInAction "{5086DB209BDE8253}" {
+      ParentContextList {
+       "pilot_out"
+      }
+      UIInfo SCR_ActionUIInfo "{5086DB2098FEDCC4}" {
+       m_sIconName "veh_pilot"
+      }
+      "Sort Priority" 1
+     }
+     GetOutAction A29_GetOutAction "F076A5E6C012E3AC" {
+      ParentContextList {
+       "pilot_in"
+      }
+      UIInfo SCR_ActionUIInfo "E4A4D0910B92AF49" {
+       Name "#AR-UserAction_GetOut"
+       m_sIconName "getOutCommand"
+      }
+      "Sort Priority" 12
+     }
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      Offset 0.022 1.68 0.82
+     }
+     SeatType 1
+     DoorInfoList {
+      0
+     }
+     UIInfo SCR_ActionUIInfo "{50870A1DC44BA836}" {
+      Name "#AR-VehiclePosition_Pilot"
+      m_sIconName "pilot"
+     }
+     ForcedFreeLook 0
+     BaseCoverage 0.3
+     m_DefaultOccupantData SCR_DefaultOccupantData "AD1E663D20B0EFDF" {
+      m_sDefaultOccupantPrefab "{42A502E3BB727CEB}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_HeliPilot.et"
+     }
+    }
+    PilotCompartmentSlot CopilotCompartment : PilotCompartment {
+     DefaultOccupantName "Weapon Systems Officer"
+     CompartmentUniqueName "copilot"
+     CompartmentAction A29_GetInAction "{5086DB209BDE8253}" {
+      ParentContextList {
+       "rear_out"
+      }
+      UIInfo SCR_ActionUIInfo "{5086DB2098FEDCC4}" {
+       m_sIconName "veh_co-pilot"
+      }
+      "Sort Priority" 3
+     }
+     GetOutAction A29_GetOutAction "554CA1652A2CB05E" {
+      m_vWingExit -1.45 1.6 -0.4
+      ParentContextList {
+       "rear_in"
+      }
+      UIInfo SCR_ActionUIInfo "029D507FC96A0A5C" {
+       Name "#AR-UserAction_GetOut"
+       m_sIconName "getOutCommand"
+      }
+      "Sort Priority" 12
+     }
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      Offset 0.022 1.85 -0.47
+     }
+     SeatType 1
+     DoorInfoList {
+      1
+     }
+     UIInfo SCR_ActionUIInfo "{50870A1DC44BA836}" {
+      Name "#AR-VehiclePosition_Copilot"
+      m_sIconName "veh_co-pilot"
+     }
+     ForcedFreeLook 1
+     BaseCoverage 0.3
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "A-29 Super Tucano"
+    Description "Embraer EMB-314 / A-29 Super Tucano light attack and counter-insurgency turboprop."
+    Icon "{C0EAB5128EF8D44A}UI/Textures/Editor/EditableEntity_Icon_Airplane.edds"
+    m_Image "{C18F8657C80F8A1A}UI/Textures/EditorPreviews/A29_SuperTucano_Preview_UI.edds"
+    m_aAuthoredLabels + {
+     VEHICLE_AIRPLANE
+    }
+    m_aAutoLabels {
+     SIZE_M VEHICLE_AIRPLANE
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 1250
+     }
+    }
+    m_aOccupantFillCompartmentTypes {
+     PILOT
+    }
+   }
+  }
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     MaxFuel 695
+     FuelCapPosition PointInfo "A004BA740CA6D9B4" {
+      Offset 0 2.45 -1.4
+     }
+     m_fInitialFuelTankState 695
+    }
+   }
+  }
+  SCR_VehicleCameraDataComponent "{216DA82C75CDD94B}" {
+   m_fDist_Max 18
+   m_fDist_Min 8
+   m_fDist_Desired 12
+   m_pPivot PointInfo "{6238F969181C2A2A}" {
+    Offset 0 1.8 0
+   }
+  }
+  SCR_AircraftDamageManagerComponent "{141326E9FD94FE40}" {
+   "Additional hit zones" {
+    SCR_FlammableHitZone Hull {
+     ColliderNames {
+      "UCX_cockpit" "UCX_fuselage_rear" "UCX_tail_fin" "UCX_stab_l" "UCX_stab_r" "UCX_wing_l_outer" "UCX_wing_r_outer" "UCX_canopy"
+     }
+     MaxHealth 2500
+     "Collision multiplier" 0.2
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5584C42C773FDFBF}" {
+     }
+    }
+    SCR_EngineHitZone Engine_01 {
+     ColliderNames {
+      "UCX_engine"
+     }
+     MaxHealth 600
+     DamageReduction 6
+     "Collision multiplier" 0.6
+     "Kinetic multiplier" 1.5
+     "Fragmentation multiplier" 0.3
+     "Explosive multiplier" 0.8
+     "Incendiary multiplier" 0
+     "DamageState threshold" {
+      0.7 0.4 0.2
+     }
+     m_aDamagePassRules {
+      SCR_DamagePassRule "2EE3D84A8C94C048" {
+       m_aDamageStates {
+        DESTROYED STATE3
+       }
+       m_aSourceDamageTypes {
+        COLLISION KINETIC
+       }
+       m_eOutputDamageType INCENDIARY
+       m_fMultiplier 0.02
+       m_bPassToDefaultHitZone 1
+      }
+      SCR_DamagePassRule "D32544D89A3D8F46" {
+       m_aSourceDamageTypes {
+        INCENDIARY
+       }
+       m_eOutputDamageType INCENDIARY
+       m_fMultiplier 5
+       m_bPassToDefaultHitZone 1
+      }
+     }
+    }
+    SCR_FuelHitZone FuelTank_01 {
+     ColliderNames {
+      "UCX_wing_l_inner" "UCX_wing_r_inner"
+     }
+     MaxHealth 500
+     DamageReduction 4
+     "Collision multiplier" 0.25
+     "Melee multiplier" 0
+     "Kinetic multiplier" 0.5
+     "Fragmentation multiplier" 0.2
+     "Explosive multiplier" 0.8
+     "Incendiary multiplier" 0
+     "DamageState threshold" {
+      0.7 0.4 0.2
+     }
+     m_aDamagePassRules {
+      SCR_DamagePassRule "3650BC1A8EFD97B4" {
+       m_aDamageStates {
+        DESTROYED
+       }
+       m_aSourceDamageTypes {
+        COLLISION KINETIC
+       }
+       m_eOutputDamageType INCENDIARY
+       m_fMultiplier 0.1
+       m_bPassToDefaultHitZone 1
+      }
+      SCR_DamagePassRule "9BFD3E8F49405EB2" {
+       m_aSourceDamageTypes {
+        INCENDIARY
+       }
+       m_eOutputDamageType INCENDIARY
+       m_fMultiplier 10
+       m_bPassToDefaultHitZone 1
+      }
+     }
+     m_SecondaryExplosionPoint PointInfo "6618D4B402D175D2" {
+      Offset 0 1.4 0.4
+     }
+    }
+   }
+   m_vFrontalImpact 0 1.7 4.3
+   m_fVehicleDestroyDamage 20000
+  }
+  SCR_BaseEffectManagerComponent "B41A5CF09090A1FD" {
+   m_aEffectModules {
+    SCR_EffectModule "3CEB1D230C2E5298" {
+     m_sParticle "{94A1A377C5D9AA63}Particles/Vehicle/Vehicle_smoke_car_exhaust_petrol_normal.ptc"
+     m_effectPosition PointInfo "996CFE3DC719DA44" {
+      Offset -0.45 1.72 2.9
+      Angles 0 -100 0
+     }
+     m_bTickOnFrame 1
+     m_aEffectActions {
+      SCR_BaseEffectParticleSignalAction "CEAEAB1256C47DC7" {
+       m_sSignal "A29_EngineRPM"
+       m_fSignalValue 0.05
+      }
+      SCR_BaseEffectParticleSignalAction "060F9885ACCBA5E5" {
+       m_Parameter TURN_OFF
+       m_sSignal "A29_EngineRPM"
+       m_eOperator LESS_THAN
+       m_fSignalValue 0.02
+      }
+     }
+    }
+    SCR_EffectModule "70D741F03709C1C8" {
+     m_sParticle "{94A1A377C5D9AA63}Particles/Vehicle/Vehicle_smoke_car_exhaust_petrol_normal.ptc"
+     m_effectPosition PointInfo "1EE5FE0C2C31EDAD" {
+      Offset 0.45 1.72 2.9
+      Angles 0 100 0
+     }
+     m_bTickOnFrame 1
+     m_aEffectActions {
+      SCR_BaseEffectParticleSignalAction "5EB59FA3B6392211" {
+       m_sSignal "A29_EngineRPM"
+       m_fSignalValue 0.05
+      }
+      SCR_BaseEffectParticleSignalAction "B2507CDB3E51349B" {
+       m_Parameter TURN_OFF
+       m_sSignal "A29_EngineRPM"
+       m_eOperator LESS_THAN
+       m_fSignalValue 0.02
+      }
+     }
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "1B19268222A7631B" {
+     ContextName "pilot_out"
+     Position PointInfo "8EBA05B5F7D3A7D3" {
+      Offset -0.75 1.75 0.6
+     }
+     Radius 0.7
+    }
+    UserActionContext "A57F2524B06BC06F" {
+     ContextName "rear_out"
+     Position PointInfo "B56BA11873661B19" {
+      Offset -0.75 1.85 -0.7
+     }
+     Radius 0.7
+    }
+    UserActionContext "41168DA4C9B4818E" {
+     ContextName "pilot_in"
+     Position PointInfo "519F64E8CCD1D0C4" {
+      Offset -0.4 2.02 0.75
+     }
+     Radius 0.25
+    }
+    UserActionContext "489FE01CD516729E" {
+     ContextName "lights"
+     Position PointInfo "095ED15B393736E0" {
+      Offset 0.39 1.86 1.1
+     }
+     Radius 0.12
+    }
+    UserActionContext "688DCCD6119C00C8" {
+     ContextName "rear_in"
+     Position PointInfo "CA7D2A3D909AD8BE" {
+      Offset -0.4 2.15 -0.5
+     }
+     Radius 0.25
+    }
+   }
+  }
+  VehicleAnimationComponent "{50B803EAA459B0AF}" {
+   AnimGraph "{2E7DC909B8C4128F}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.agr"
+   AnimInstance "{C3179CD2A4CD4061}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.asi"
+   AnimInjection AnimationAttachmentInfo "{50B803EA8AD25BC8}" {
+    AnimGraph "{2E7DC909B8C4128F}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A.agr"
+    AnimInstance "{E01854FEDB1BA7B0}Assets/Vehicles/Helicopters/UH1H/workspace/UH1A_player.asi"
+    BindingName "Vehicle"
+   }
+   AutoVariablesBind 1
+   DeactivationDelay 2
+  }
+  NwkMovementComponent "{5D6CA5AFEC980F35}" {
+   Enabled 0
+  }
+ }
+}

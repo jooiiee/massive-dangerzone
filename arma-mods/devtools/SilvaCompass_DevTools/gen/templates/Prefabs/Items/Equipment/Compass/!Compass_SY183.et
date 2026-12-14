@@ -1,0 +1,67 @@
+GenericEntity : "{{ref:Prefabs/Items/Core/Compass_Base.et}}" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "Natureza Lawn"
+     Description "Baseplate compass with a floating dial, luminous points and map scales (mm, 1:25 000, 1:50 000)."
+     Icon "{{ref:UI/Textures/Icons/Natureza_Lawn_Icon_UI.edds}}"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.03
+     SizeSetupStrategy Manual
+     ItemDimensions 5 5 5
+     ItemVolume 100
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{54A70642660CB7E7}" {
+     AnimationAttachments {
+      AnimationAttachmentInfo "{54A70642647720B6}" {
+       AnimGraph "{{ref:Assets/Items/Equipment/workspaces/Compass_SY183.agr}}"
+       AnimInstance "{{ref:Assets/Items/Equipment/workspaces/SY183_player.asi}}"
+       BindingName "Gadget"
+      }
+     }
+    }
+    CustomAttributes {
+     CharacterModifierAttributes "{52A87A37FE262120}" {
+      TurnLimit 90
+     }
+     PreviewRenderAttributes "{52D4D3939028C29E}" {
+      CameraOrbitAngles -60 -40 0
+      CameraDistanceToItem 0.4
+      CameraOffset 0.015 0.015 0
+      FOV 10
+     }
+     SCR_SelectionMenuPreviewAttributes "{5C9C9AE6BEE221AA}" {
+      m_fCustomFov 25
+      m_fIconSizeXMultiplier 1.25
+     }
+    }
+   }
+  }
+  MeshObject "{508CE897176A2622}" {
+   Object "{{ref:Assets/Items/Equipment/Compass/Compass_Natureza/Natureza_Lawn.xob}}"
+   InheritVisibility 1
+  }
+  RigidBody "{508CE89716A88516}" {
+   ModelGeometry 1
+  }
+  ProcAnimComponent "{518A8DA139D1F873}" {
+   Parameters {
+    ProcAnimParams "{518A8DA13FBFF1CB}" {
+     ResourceName "{{ref:Assets/Items/Equipment/Compass/Compass_SY183/Compass_SY183.pap}}"
+     BoneNames {
+      "i_cover" "i_magnifying_tool" "i_holder" "i_needle"
+     }
+     SimulateOnDedicatedServer 0
+    }
+   }
+  }
+  SCR_CompassComponent "{516C83E736355DB2}" {
+   m_fShakeMaximumAngle 1.5
+   m_vMapCameraPos 0 0.17 0
+   m_eAnimVariable SY183
+  }
+ }
+}

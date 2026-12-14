@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

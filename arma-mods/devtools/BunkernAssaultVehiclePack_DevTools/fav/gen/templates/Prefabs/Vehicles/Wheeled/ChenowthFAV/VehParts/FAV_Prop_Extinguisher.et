@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/ChenowthFAV/FAV_Extinguisher.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

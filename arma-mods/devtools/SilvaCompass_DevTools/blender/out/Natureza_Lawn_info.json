@@ -1,0 +1,54 @@
+{
+ "bones": {
+  "i_needle": {
+   "pivot": [
+    0.0,
+    0.0065,
+    0.0
+   ],
+   "parent": "i_root"
+  },
+  "i_cover": {
+   "pivot": [
+    0.0,
+    0.0065,
+    -0.0185
+   ],
+   "parent": "i_root"
+  },
+  "i_holder": {
+   "pivot": [
+    0.0,
+    0.0065,
+    -0.0185
+   ],
+   "parent": "i_root"
+  },
+  "i_magnifying_tool": {
+   "pivot": [
+    0.0,
+    0.0065,
+    -0.0185
+   ],
+   "parent": "i_root"
+  }
+ },
+ "bbox_mm": [
+  [
+   -27.0,
+   -54.0,
+   0.0
+  ],
+  [
+   27.0,
+   31.0,
+   11.0
+  ]
+ ],
+ "tris": {
+  "plate": 140,
+  "housing": 1148,
+  "needle": 80
+ },
+ "grip_back_mm": 30.0
+}

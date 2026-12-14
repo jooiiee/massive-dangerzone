@@ -1,0 +1,304 @@
+AnimSetInstanceSource {
+ Template "{A4FA94C543B8DA60}Assets/Vehicles/Wheeled/BRDM2/workspaces/BRDM2.ast"
+ Lines {
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.Wobble" {
+   Resource "{7FFC79A519FDE2CF}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_wobbling.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousIn" {
+   Resource "{8D3C09765D31352C}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_passenger_unconscious_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousIdle" {
+   Resource "{E707B38545DDCACF}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_passenger_unconscious_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.UnconsciousOut" {
+   Resource "{D706B0E3897364E1}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_passenger_unconscious_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Idle" {
+   Resource "{9874F20FD9D58F32}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Idle" {
+   Resource "{B31A2C7D177AB1B1}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SwitchIn" {
+   Resource "{32B2C5CF4196318B}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_Switch_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Death" {
+   Resource "{359D3918E8C09762}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_death.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SwitchOut" {
+   Resource "{1933EDCC0A9E57C9}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_Switch_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousIn" {
+   Resource "{91A808BE612F4BCC}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_unconscious_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousIdle" {
+   Resource "{92F163878921A03C}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_unconscious_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.UnconsciousOut" {
+   Resource "{FE6FAAEF152B346F}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_unconscious_out.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Brake" {
+   Resource "{12891784DEBB7973}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_brake.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Clutch" {
+   Resource "{B3F1EC0DA011F782}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_clutch.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Death" {
+   Resource "{C24E549F80869DB7}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_death.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeIn" {
+   Resource "{88F5FF89188D8719}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_handbrake_in.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeLoop" {
+   Resource "{7B617C9C9BB8BE0B}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_handbrake_loop.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeoff" {
+   Resource "{1533C80892698BAD}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_handbrake_out.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeOn" {
+   Resource "{3525AD0E67969B07}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_handbrake_on.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HandBrakeOut" {
+   Resource "{1533C80892698BAD}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_handbrake_out.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornIn" {
+   Resource "{FD8FE0F2AA2B1211}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_horn_in.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornLoop" {
+   Resource "{A7E6942D412FDA98}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_horn_loop.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.HornOut" {
+   Resource "{14ADBF01C81AF6FF}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_horn_out.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.ShiftGear" {
+   Resource "{8C09F4F8B76F66EF}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_shift_gear.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SwitchIn" {
+   Resource "{6598726F36E92DE2}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_Switch_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SwitchOut" {
+   Resource "{019E7328FB732D63}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_Switch_out.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.Throttle" {
+   Resource "{6CD298F5D8DC88D1}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_throttle.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStop" {
+   Resource "{412400E70B018F0E}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_turn_off.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartIn" {
+   Resource "{2CDB574079F11C21}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_turn_on_engine_in.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartLoop" {
+   Resource "{4547567C72B3D539}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_turn_on_engine_loop.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.EngineStartOut" {
+   Resource "{91236A6765FE4CCE}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_turn_on_engine_out_on.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousIdle" {
+   Resource "{DA52F0027C69BB7A}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_unconscious_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousIn" {
+   Resource "{7B7599F97BF11CFC}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_unconscious_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.UnconsciousOut" {
+   Resource "{D4FCF48232B0EECB}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_unconscious_out.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.SteeringExtreme" {
+   Resource "{842F3383E19C701F}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_steering_poses_extreme.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.SteeringMain" {
+   Resource "{DF818BD2277CFFDF}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_steering_poses_main.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousIdle" {
+   Resource "{7380E29CCCFF5083}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_unconscious_loop.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousOut" {
+   Resource "{D299F4353E5DEEA1}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_unconscious_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.UnconsciousIn" {
+   Resource "{7CFDDEBDB5098D4B}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_unconscious_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_CloseDoor_Out" {
+   Resource "{C101CC27DC1A2D6D}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_close_hatch_exterior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_CloseDoor_In" {
+   Resource "{B050BCA9233B012C}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_close_hatch_interior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_GetIn_NoDoor" {
+   Resource "{B7C8871E7DB66F42}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_getIn_noDoor.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_GetOut_NoDoor" {
+   Resource "{7DD5574E3CBDDAC0}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_getout_noDoor.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_OpenDoor_Out" {
+   Resource "{6C7DCA3199539CED}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_open_hatch_exterior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_OpenDoor_In" {
+   Resource "{1D2CBABF6672B0AC}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_open_hatch_interior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_CloseDoor_Out" {
+   Resource "{11BFEA9282FCBD22}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_close_hatch_exterior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_CloseDoor_In" {
+   Resource "{60EE9A1C7DDD9163}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_close_hatch_interior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_GetIn_NoDoor" {
+   Resource "{1E3654F4ACA275AF}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_getIn_noDoor.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_GetOut_NoDoor" {
+   Resource "{691084C1C139A7FE}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_getOut_noDoor.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_OpenDoor_Out" {
+   Resource "{04296D284CDA508E}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_open_hatch_exterior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_OpenDoor_In" {
+   Resource "{75781DA6B3FB7CCF}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_open_hatch_interior.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.Idle" {
+   Resource "{1ACB361AC0B2A135}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.01_CloseDoor_Out_Back" {
+   Resource "{45C4C57BFE3AA4BB}Assets/Vehicles/Wheeled/UAZ469/anm/Test/p_closeDoor_out_back_low_L.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.01_CloseDoor_Out_Back" {
+   Resource "{B4CFFD2F8D659157}Assets/Vehicles/Wheeled/UAZ469/anm/Test/p_closeDoor_out_back_low_R.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.SwitchIn" {
+   Resource "{6598726F36E92DE2}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_Switch_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.SwitchOut" {
+   Resource "{019E7328FB732D63}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_Switch_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.Death" {
+   Resource "{0E916791C94E835C}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_death.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.01_GetIn_NoDoor_R" {
+   Resource "{AEBEA1A2879C7D09}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getIn_noDoor_R.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.01_GetIn_NoDoor_L" {
+   Resource "{5FB599F6F4C348E5}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getIn_noDoor_L.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.01_GetOut_NoDoor_R" {
+   Resource "{C70DB4C5BEFA9167}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getout_noDoor_R.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.01_GetOut_NoDoor_L" {
+   Resource "{36068C91CDA5A48B}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getOut_noDoor_L.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.Wobble" {
+   Resource "{2273F9A13A6A257D}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_driver_wobbling.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Wobble" {
+   Resource "{7FFC79A519FDE2CF}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_wobbling.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.Wobble" {
+   Resource "{7FFC79A519FDE2CF}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_wobbling.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.AccelerationSpine" {
+   Resource "{1F901E6E374D5598}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_driver_acceleration_spine.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.AccelerationSpine" {
+   Resource "{B689A116D1AA0FA9}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_codriver_acceleration_spine.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.AccelerationSpine" {
+   Resource "{9D9890375D84D11C}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_acceleration_spine.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_Aimspace" {
+   Resource "{E00E59868C9D76C0}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_aimspace.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_Death" {
+   Resource "{69B79B1929D6E088}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_death.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_Idle" {
+   Resource "{15B0546EBBBAC038}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_Trans_Out" {
+   Resource "{5F0D24B4D95041BD}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_Trans_In" {
+   Resource "{29082E9ABC6C48CA}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_UnconsciousDeath" {
+   Resource "{DA6094E533D7014F}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_unconscious_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.TurnOut_UnconsciousIdle" {
+   Resource "{DA6094E533D7014F}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_unconscious_idle.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_UnconsciousIn" {
+   Resource "{1B84ACBA3E9D38AD}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_unconscious_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.Turnout_UnconsciousOut" {
+   Resource "{33B6442D953B953A}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_codriver_turnout_unconscious_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.Death" {
+   Resource "{FE60D22601069526}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_passenger_death.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.Idle" {
+   Resource "{37361DB03C5C9D05}Assets/Vehicles/Helicopters/UH1H/anm/p_UH-1H_passenger_idle_02.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.SwitchIn" {
+   Resource "{A68ECF206B3719AE}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_passenger_Switch_in.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.01_GetIn_NoDoor_R" {
+   Resource "{AEBEA1A2879C7D09}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getIn_noDoor_R.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.01_GetOut_NoDoor_R" {
+   Resource "{C70DB4C5BEFA9167}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getout_noDoor_R.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.01_GetOut_NoDoor_L" {
+   Resource "{36068C91CDA5A48B}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getOut_noDoor_L.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.01_GetIn_NoDoor_L" {
+   Resource "{5FB599F6F4C348E5}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_gunner_getIn_noDoor_L.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.SwitchOut" {
+   Resource "{FCCDF99C48276F34}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_passenger_Switch_out.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.AccelerationSpine" {
+   Resource "{9D9890375D84D11C}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_acceleration_spine.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.HeadLook" {
+   Resource "{718EBF2EA775222C}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_codriver_aimspace.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.HeadLook" {
+   Resource "{B9A1B91FBECECCA2}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_driver_aimspace.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.HeadLook" {
+   Resource "{E42E391B9D590B10}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_aimspace.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.HeadLook" {
+   Resource "{E42E391B9D590B10}Assets/Vehicles/Wheeled/UAZ469/anm/p_UAZ469_passenger_aimspace.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SpineBrakeHard" {
+   Resource "{7746199D4037B65F}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_hardF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SpineBrakeHard" {
+   Resource "{7746199D4037B65F}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_hardF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.SpineBrakeHard" {
+   Resource "{7746199D4037B65F}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_hardF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.SpineBrakeHard" {
+   Resource "{7746199D4037B65F}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_hardF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.UniqueSeat.SpineBrakeSoft" {
+   Resource "{B8F3F974880C02B3}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_softF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Gunner.SpineBrakeSoft" {
+   Resource "{B8F3F974880C02B3}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_softF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.Driver.SpineBrakeSoft" {
+   Resource "{B8F3F974880C02B3}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_softF.anm"
+  }
+  AnimSetInstanceSource_Line "Vehicle.CoDriver.SpineBrakeSoft" {
+   Resource "{B8F3F974880C02B3}Assets/Vehicles/Wheeled/UAZ469/anm/p_vehicle_collision_softF.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.LightsOff" {
+   Resource "{CDDED280DAA43A9E}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_lights_off.anm"
+  }
+  AnimSetInstanceSource_Line "VehicleActions.Veh/Play.LightsOn" {
+   Resource "{A57F3F4C07EE30BE}Assets/Vehicles/Wheeled/BRDM2/anm/p_BRDM2_driver_lights_on.anm"
+  }
+ }
+ RBF AnimSetInstanceSourceRBFArray "{6046F6E501339371}" {
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{9CD6D7C7CA17C7C0}Configs/Vehicles/ChenowthFAV/FAV_Tire.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

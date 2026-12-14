@@ -1,0 +1,93 @@
+GenericEntity : "{278E487E19D82680}Prefabs/Vehicles/Core/Vehicle_Cargo_Base.et" {
+ ID "4B42E71698F5739C"
+ components {
+  SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{6A840E7100000C01}" {
+     ContextName "bvm_roof_door"
+     EntryPositionInfo PointInfo "{6A840E7100000C02}" {
+      Offset 0 0 3.1
+     }
+     ExitTeleportPositionInfo PointInfo "{6A840E7100000C03}" {
+      Offset 0 0 3.1
+     }
+     FakeDoor 1
+    }
+   }
+   CompartmentSlots {
+    CargoCompartmentSlot BVM_Roof : "{9BD4548866DA1807}Prefabs/Vehicles/Core/Configs/CargoCompartment_Base.conf" {
+     CompartmentAction SCR_GetInUserAction "{5086CC2FCCAA457D}" {
+      ParentContextList {
+       "bvm_roof_door"
+      }
+      VisibilityRange 2
+      "Sort Priority" 9
+     }
+     GetOutAction SCR_GetOutAction "{509D56665A8C6923}" {
+      ParentContextList {
+       "bvm_roof"
+      }
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{5D0B1D46E1FC958A}" {
+      "Sort Priority" 12
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{61089D5E00C44348}" {
+       ParentContextList {
+        "bvm_roof_door" "bvm_roof"
+       }
+       "Sort Priority" 10
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{699366C6D607AD06}" {
+      PivotID ""
+      Offset 0 1.885 1.28
+     }
+     SkipCharacterDoorAnimationsFromSeat 1
+     SeatType 4
+     DoorInfoList {
+      0
+     }
+     UIInfo UIInfo "{50870A10CE897250}" {
+      Name "Roof"
+     }
+     BaseCoverage 0.1
+     ContextName "bvm_roof"
+    }
+   }
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Cargo {
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5576A64120B234D8}" {
+      m_bDeleteAfterParentDestroyed 1
+     }
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{5E58C207959A9200}" {
+   Enabled 0
+  }
+  SCR_VehicleCameraDataComponent "{5E0BA784A744A7CE}" {
+   m_fHeight 1
+   m_fDist_Max 4.8
+   m_fDist_Min 3.2
+   m_fDist_Desired 4
+  }
+  ActionsManagerComponent "{2CD4A765B4482F53}" {
+   AllowCrossHierarchy 1
+  }
+  VehicleAnimationComponent "{50B812962B17E60B}" {
+   AnimGraph "{B9FB46E58A43D0FA}Assets/Vehicles/Wheeled/S1203/workspaces/S1203.agr"
+   AnimInstance "{93BACEE861FCD988}Assets/Vehicles/Wheeled/S1203/workspaces/S1203_vehicle.asi"
+   StartNode "VehicleMasterControl"
+   AnimInjection AnimationAttachmentInfo "{50B812961A339FD2}" {
+    AnimGraph "{B9FB46E58A43D0FA}Assets/Vehicles/Wheeled/S1203/workspaces/S1203.agr"
+    AnimInstance "{8B30365934B3B421}Assets/Vehicles/Wheeled/S1203/workspaces/S1203_player.asi"
+   }
+   AutoVariablesBind 1
+   DeactivationDelay 2
+  }
+ }
+}

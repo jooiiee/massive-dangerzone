@@ -1,0 +1,14 @@
+GameProject {
+ ID "BunkernDriveBy"
+ GUID "AA9C9CE08E7895CD"
+ TITLE "Bunkern Drive-By"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

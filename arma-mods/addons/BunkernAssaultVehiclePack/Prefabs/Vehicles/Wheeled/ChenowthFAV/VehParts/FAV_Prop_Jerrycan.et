@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{7056A60D22238FC5}"
+ components {
+  MeshObject "{C7C645A80267478C}" {
+   Object "{FEC338E88366A268}Assets/Items/Fuel/Jerrycan_01/Jerrycan_01.xob"
+  }
+  Hierarchy "{AFCE839126D9956B}" {
+  }
+ }
+}

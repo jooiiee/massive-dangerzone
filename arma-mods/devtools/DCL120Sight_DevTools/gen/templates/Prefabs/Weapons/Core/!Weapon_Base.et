@@ -1,0 +1,39 @@
+GenericEntity {
+ ID "CFBAA4B725411E45"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    NSTD_NestedAttachmentSlotComponent "{DC12000000000101}" {
+     AttachmentSlot InventoryStorageSlot dcl_parking_rail_left {
+      ChildPivotID "snap_weapon"
+      ActivatePhysicsOnDetaching 0
+      DeactivatePhysicsOnAtaching 0
+     }
+     AttachmentType AttachmentUnderBarrel "{DC12000000000102}" {
+     }
+     m_sPreferredSocket "socket_left"
+    }
+    NSTD_NestedAttachmentSlotComponent "{DC12000000000103}" {
+     AttachmentSlot InventoryStorageSlot dcl_parking_rail_right {
+      ChildPivotID "snap_weapon"
+      ActivatePhysicsOnDetaching 0
+      DeactivatePhysicsOnAtaching 0
+     }
+     AttachmentType AttachmentUnderBarrel "{DC12000000000104}" {
+     }
+     m_sPreferredSocket "socket_right"
+    }
+    NSTD_NestedAttachmentSlotComponent "{DC12000000000105}" {
+     AttachmentSlot InventoryStorageSlot dcl_parking_rail_rear {
+      ChildPivotID "snap_weapon"
+      ActivatePhysicsOnDetaching 0
+      DeactivatePhysicsOnAtaching 0
+     }
+     AttachmentType AttachmentOptics "{DC12000000000106}" {
+     }
+     m_sPreferredSocket "socket_rear"
+    }
+   }
+  }
+ }
+}

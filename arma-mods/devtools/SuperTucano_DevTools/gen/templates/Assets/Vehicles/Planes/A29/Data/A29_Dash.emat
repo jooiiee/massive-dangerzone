@@ -1,0 +1,3 @@
+MatPBRBasic {
+ BCRMap "{{ref:Assets/Vehicles/Planes/A29/Data/A29_Dash_BCR.edds}}"
+}

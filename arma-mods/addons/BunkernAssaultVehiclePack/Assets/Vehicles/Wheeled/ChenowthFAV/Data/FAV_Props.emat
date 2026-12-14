@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{509D7697B4F65839}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Props_BCR.edds"
+ MetalnessScale 0.3
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Weapons/JMK/JMK_Mk19_FrontSight.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

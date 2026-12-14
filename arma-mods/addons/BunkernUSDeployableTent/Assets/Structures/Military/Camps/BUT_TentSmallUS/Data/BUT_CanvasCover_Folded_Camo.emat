@@ -1,0 +1,41 @@
+MatPBRMulti {
+ AOScale 0.8
+ UVSrcGlobalMaps "UV set 2"
+ MaskMap "{1D470BA064881B1A}Assets/Structures/Military/Camps/Canvas_Cover/Data/CanvasCover_Folded_GLOBAL_MASK.edds"
+ GlobalNMOMap "{33CC2F68E7092ABA}Assets/Structures/Military/Camps/Canvas_Cover/Data/CanvasCover_Folded_NMO.edds"
+ UVSrcGlobNormal "UV set 2"
+ Enabled_4 1
+ Color_4 0.001 0.001 0.001 1
+ Roughness_4 5
+ Metalness_4 0.078
+ Enabled_3 1
+ Color_3 0.036 0.036 0.036 1
+ BCR_3 "{35DFF427FFCD66ED}Assets/_SharedData/Metal/ST_Metal_Fine01_1m_BCR.edds"
+ NMO_3 "{0D074FB526BA3473}Assets/_SharedData/Metal/ST_Metal_Fine01_1m_NMO.edds"
+ Roughness_3 2.479
+ Metalness_3 0.455
+ Enabled_2 1
+ Color_2 0.067 0.062 0.017 1
+ BCR_2 "{794A8F488BA2687E}Assets/_SharedData/Fabric/ST_Fabric_Rough01_1m_BCR.edds"
+ NMO_2 "{61DE3875B9DBD343}Assets/_SharedData/Fabric/ST_FabricWrinkles_1m_01_NMO.edds"
+ MaskSharpness_2 0.694
+ MaskOffset_2 0.209
+ Mask_2 "{82A0289C4982ADA1}Assets/_SharedData/DetailMask/ST_Dirt_Rock_01_Mask1.edds"
+ MaskUVScale_2 0.5
+ UVTransform_2 MatUVTransform "{56F42C0FDC57EB09}" {
+  TilingU 3
+  TilingV 3
+ }
+ DetNormal_2 0.5
+ Roughness_2 1.515
+ Color_1 1 1 1 1
+ BCR_1 "{0348C29BB0C137A8}Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentCamo_BCR.edds"
+ NMO_1 "{61DE3875B9DBD343}Assets/_SharedData/Fabric/ST_FabricWrinkles_1m_01_NMO.edds"
+ UVTransform_1 MatUVTransform "{56F42C0FE1334160}" {
+  TilingU 3
+  TilingV 3
+ }
+ DetNormal_1 0.5
+ Roughness_1 1.515
+ Metalness_1 0
+}

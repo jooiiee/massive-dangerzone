@@ -1,0 +1,35 @@
+GenericEntity : "{{ref:Prefabs/Items/Equipment/Tents/Tent_Deployable_FIA.et}}" {
+ ID "508AB2013EEE1E00"
+ components {
+  MeshObject "{5A30BAE7673C63D1}" {
+   Materials {
+    MaterialAssignClass "{{{id}}}" {
+     SourceMaterial "CanvasCover_Folded"
+     AssignedMaterial "{{ref:Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_CanvasCover_Folded_Camo.emat}}"
+    }
+   }
+  }
+  SCR_DeployableInventoryItemInventoryComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "US Spawn Tent"
+     Description "Deployable spawn point for US forces. Deploy it while in a group - US players can then respawn at the tent."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     SizeSetupStrategy Manual
+     ItemVolume 3500
+    }
+    CustomAttributes {
+     PreviewRenderAttributes "{5EA4A89F0D06E1A6}" {
+      PreviewModel ""
+     }
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  SCR_RestrictedDeployableSpawnPointComponent "{5EA4A89F0D06E1A8}" {
+   m_sReplacementPrefab "{{ref:Prefabs/Systems/DeployableRadios/BUT_DeployableSpawnPointTent_US.et}}"
+   m_FactionKey "US"
+  }
+ }
+}

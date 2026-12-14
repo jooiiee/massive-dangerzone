@@ -1,0 +1,74 @@
+EjectableProjectile : "{C0BDA86B5AA5648C}Prefabs/Weapons/Core/Ammo_Rocket_Base.et" {
+ ID "9659AD7D6E0ABACA"
+ components {
+  SCR_ShellSoundComponent "{60C2960B45ABE97D}" {
+   Filenames {
+    "{5690822984961E30}Sounds/Weapons/_SharedData/ProjectileTravelling/Weapons_ProjectileTravelling_Mortar_Generic.acp"
+   }
+  }
+  CollisionTriggerComponent "9A33903627FF2476" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "2BE1B6A8D56B7028" {
+     EffectPrefab "{EB8BCE4EE5F428F2}Prefabs/Weapons/Warheads/A29/Warhead_Mk82.et"
+     ParticleEffect "{79ED2EDBC38185AB}Particles/Logistics/Explosion/TNT/Explosion_TNT_Large.ptc"
+     SoundEvent "SOUND_EXPLOSION"
+    }
+    SCR_ExplosionAmmoEffect "F784A87B834E0BDD" {
+    }
+   }
+   "Trigger Offset" 0 0 -0.3
+   SafetyDistance 30
+  }
+  InventoryItemComponent "{526E87778842822F}" {
+   Attributes SCR_ItemAttributeCollection "{526E87778ACB229F}" {
+    ItemDisplayName UIInfo "{526E8777859BAACF}" {
+     Name "Mk 82 500 lb bomb"
+     Description "Mk 82 low-drag general purpose bomb, 241 kg, 87 kg tritonal fill."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "3A9CEDBB81B8D56F" {
+     Weight 241
+     SizeSetupStrategy Manual
+     ItemDimensions 60 60 230
+     ItemVolume 150000
+    }
+    m_SlotType SLOT_BACKPACK
+    m_bVisible 0
+   }
+  }
+  MagazineComponent "{50F6614BB5D5B0A8}" {
+   UIInfo MagazineUIInfo "{560AE4EBFA0176D4}" {
+    Name "Mk 82"
+    m_eAmmoTypeFlags FRAG
+   }
+   ItemModel "{3014E2F08FB62DEE}Assets/Weapons/Bombs/Mk82/Mk82.xob"
+  }
+  MeshObject "{851AA4A2AE0A56BF}" {
+   Object "{3014E2F08FB62DEE}Assets/Weapons/Bombs/Mk82/Mk82.xob"
+  }
+  MissileMoveComponent "{0EF36690881261EF}" {
+   InitSpeed 2
+   Mass 241
+   TimeToLive 120
+   ProjectileEffects {
+    ProjectileDamage "{56829D01651CE9A7}" {
+     DamageValue 600
+    }
+    HitSoundEffect "{5ADCBBC4B2F96245}" {
+     Filename "{EBD4926A12EF4CBF}Sounds/Weapons/_SharedData/RocketHits/Weapons_HeliRocketHits.acp"
+    }
+   }
+   ThrustInitTime 0
+   ThrustTime 0
+   ThrustForce 0
+   ForwardAirFriction 0.0004
+   DistanceEnableGravitation 0
+  }
+  RigidBody "{529E88841E9EDFB4}" {
+   Mass 241
+  }
+ }
+ ProjectileModel "{3014E2F08FB62DEE}Assets/Weapons/Bombs/Mk82/Mk82.xob"
+ CartridgeModel "{3014E2F08FB62DEE}Assets/Weapons/Bombs/Mk82/Mk82.xob"
+ EjectorInterface EjectorInterfaceHydra70 "2AB62ECF7DE72953" {
+ }
+}

@@ -1,0 +1,16 @@
+GenericEntity {
+ ID "{98484D025E8C4C86}"
+ components {
+  MeshObject "{C8401DAB2C08807D}" {
+   Object "{0D610B355ABBAC51}Assets/Vehicles/Wheeled/Jackal/Jackal_Ring.xob"
+   Materials {
+    MaterialAssignClass "{C76579B49709B0F2}" {
+     SourceMaterial "Jackal_B"
+     AssignedMaterial "{6E71576F601DA1C4}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_B_Black.emat"
+    }
+   }
+  }
+  Hierarchy "{F5E3A9C39D58C84B}" {
+  }
+ }
+}

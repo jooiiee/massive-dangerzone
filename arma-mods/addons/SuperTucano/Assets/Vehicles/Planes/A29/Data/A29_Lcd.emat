@@ -1,0 +1,6 @@
+MatPBRBasic {
+ Emissive 1 1 1 1
+ EmissiveLV 1
+ EmissiveMap "$rendertarget"
+ BCRMap "$rendertarget"
+}

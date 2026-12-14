@@ -1,0 +1,43 @@
+MetaFileClass {
+ Name "{0D610B355ABBAC51}Assets/Vehicles/Wheeled/Jackal/Jackal_Ring.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 0
+   MaterialAssigns {
+    MaterialAssignClass "{6A982D9B88472CE5}" {
+     SourceMaterial "Jackal_B"
+     AssignedMaterial "{16C6FC9FD5C3F395}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_B.emat"
+    }
+   }
+   MeshParams {
+    MeshParam ring_visual {
+    }
+   }
+   Common TXOCommonClass "{6A94955184FA1F2A}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A94955184FA1EA3}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A94955184FA1E4E}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A94955184FA1E65}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A94955184FA1E19}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A94955184FA1E26}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

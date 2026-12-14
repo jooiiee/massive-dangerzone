@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{6789F9A52F8B49A7}"
+ components {
+  MeshObject "{D5E9EE00FDC75F8A}" {
+   Object "{AA94915340AA8ACD}Assets/Vehicles/Wheeled/ChenowthFAV/FAV_PintleYoke.xob"
+  }
+  Hierarchy "{233086B76FE58376}" {
+  }
+ }
+}

@@ -1,0 +1,47 @@
+MetaFileClass {
+ Name "{3FB3A1D2833EC403}Assets/Vehicles/Planes/A29/A29_Part_wheel_main_l.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 0
+   MaterialAssigns {
+    MaterialAssignClass "{6A9AB0C98879B798}" {
+     SourceMaterial "A29_Wheels"
+     AssignedMaterial "{5002445A3FAAE9C1}Assets/Vehicles/Planes/A29/Data/A29_Wheels.emat"
+    }
+    MaterialAssignClass "{6A9AB0C98879B756}" {
+     SourceMaterial "A29_Dark"
+     AssignedMaterial "{ADD4BE39A185A946}Assets/Vehicles/Planes/A29/Data/A29_Dark.emat"
+    }
+   }
+   MeshParams {
+    MeshParam wheel_main_l_part {
+    }
+   }
+   Common TXOCommonClass "{6A94231FD310A5FA}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A94231FD310A570}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A94231FD310A51C}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A94231FD310A53C}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A94231FD310A4DF}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A94231FD310A4F1}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

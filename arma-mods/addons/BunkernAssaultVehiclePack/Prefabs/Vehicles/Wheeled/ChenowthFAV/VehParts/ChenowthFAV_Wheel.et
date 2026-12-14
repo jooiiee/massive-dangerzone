@@ -1,0 +1,8 @@
+GenericEntity : "{6FBBAFE4A4CE42E0}Prefabs/Vehicles/Wheeled/M151A2/VehParts/Wheels/M151A2_wheel_left_01.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{71A38084AF3A8F44}Assets/Vehicles/Wheeled/ChenowthFAV/ChenowthFAV_Wheel.xob"
+  }
+ }
+}

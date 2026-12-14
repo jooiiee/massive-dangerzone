@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{16C6FC9FD5C3F395}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_B.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "bones": {
+  "aileron_l_bone": {
+   "pivot": [
+    -4.5428,
+    1.6139,
+    -0.1882
+   ],
+   "axis": [
+    0.9886,
+    -0.0841,
+    -0.1249
+   ],
+   "parent": null
+  },
+  "aileron_r_bone": {
+   "pivot": [
+    4.5539,
+    1.6071,
+    -0.1913
+   ],
+   "axis": [
+    0.9882,
+    0.0834,
+    0.1287
+   ],
+   "parent": null
+  },
+  "elevator_l_bone": {
+   "pivot": [
+    -1.1407,
+    1.9279,
+    -5.7101
+   ],
+   "axis": [
+    0.9964,
+    -0.0018,
+    -0.0852
+   ],
+   "parent": null
+  },
+  "elevator_r_bone": {
+   "pivot": [
+    1.1624,
+    1.9291,
+    -5.7152
+   ],
+   "axis": [
+    0.9964,
+    0.0019,
+    0.0852
+   ],
+   "parent": null
+  },
+  "rudder_bone": {
+   "pivot": [
+    0.0158,
+    2.4463,
+    -5.8616
+   ],
+   "axis": [
+    -0.003,
+    0.9987,
+    0.0508
+   ],
+   "parent": null
+  },
+  "airbrake_bone": {
+   "pivot": [
+    0.0118,
+    1.1177,
+    -0.5909
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": null
+  },
+  "prop": {
+   "pivot": [
+    0.0154,
+    1.8114,
+    3.9961
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "parent": null
+  },
+  "stick": {
+   "pivot": [
+    -0.0012,
+    1.5695,
+    0.9741
+   ],
+   "axis": null,
+   "parent": null
+  },
+  "canopy": {
+   "pivot": [
+    0.4733,
+    2.0234,
+    -0.0762
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "parent": null
+  },
+  "gear_nose": {
+   "pivot": [
+    0.0,
+    1.2269,
+    2.936
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": null
+  },
+  "gear_main_l": {
+   "pivot": [
+    -1.95,
+    1.4067,
+    -0.0877
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "parent": null
+  },
+  "gear_main_r": {
+   "pivot": [
+    1.9584,
+    1.4079,
+    -0.0877
+   ],
+   "axis": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "parent": null
+  },
+  "wheel_nose": {
+   "pivot": [
+    -0.0001,
+    0.3561,
+    3.114
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": "gear_nose"
+  },
+  "wheel_main_l": {
+   "pivot": [
+    -1.9931,
+    0.2989,
+    -0.07
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": "gear_main_l"
+  },
+  "wheel_main_r": {
+   "pivot": [
+    2.0017,
+    0.2989,
+    -0.07
+   ],
+   "axis": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "parent": "gear_main_r"
+  },
+  "prop_blur_bone": {
+   "pivot": [
+    0.0154,
+    1.8114,
+    3.9961
+   ],
+   "axis": null,
+   "parent": null
+  }
+ },
+ "points": {
+  "prop_radius": 1.015,
+  "wheel_nose_radius": 0.209,
+  "wheel_nose_bottom": [
+   -0.0001,
+   0.1467,
+   3.114
+  ],
+  "wheel_main_l_radius": 0.294,
+  "wheel_main_l_bottom": [
+   -1.9931,
+   0.0049,
+   -0.07
+  ],
+  "wheel_main_r_radius": 0.294,
+  "wheel_main_r_bottom": [
+   2.0017,
+   0.0049,
+   -0.07
+  ],
+  "prop_blur_radius": 1.015,
+  "colliders": [
+   "UCX_engine",
+   "UCX_cockpit",
+   "UCX_fuselage_rear",
+   "UCX_tail_fin",
+   "UCX_stab_l",
+   "UCX_stab_r",
+   "UCX_wing_l_inner",
+   "UCX_wing_l_outer",
+   "UCX_wing_r_inner",
+   "UCX_wing_r_outer",
+   "UCX_tank_center",
+   "UCX_canopy"
+  ],
+  "pylon_l_in": [
+   -2.585,
+   1.21,
+   0.352
+  ],
+  "pylon_r_in": [
+   2.585,
+   1.21,
+   0.352
+  ],
+  "pylon_l_out": [
+   -3.641,
+   1.287,
+   0.121
+  ],
+  "pylon_r_out": [
+   3.641,
+   1.287,
+   0.121
+  ],
+  "seat_front_src": [
+   0.0,
+   1.848,
+   0.605
+  ],
+  "seat_rear_src": [
+   0.0,
+   1.958,
+   -0.605
+  ]
+ },
+ "bbox_enfusion": [
+  [
+   -5.8732,
+   0.0049,
+   -6.6799
+  ],
+  [
+   5.8945,
+   3.5861,
+   4.1161
+  ]
+ ]
+}

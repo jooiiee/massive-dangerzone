@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{5215C1BFFAA0CB17}"
+ components {
+  MeshObject "{F79B8AC09C1944AD}" {
+   Object "{0266118E99A70ACA}Assets/Vehicles/Wheeled/ChenowthFAV/FAV_SteeringWheel.xob"
+  }
+  Hierarchy "{DB2A7E5F5CB26FD9}" {
+  }
+ }
+}

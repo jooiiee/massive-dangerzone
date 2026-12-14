@@ -1,0 +1,7 @@
+MatPBRMulti : "{{ref:Assets/Vehicles/Wheeled/S105/Data/S105Body_mat.emat}}" {
+ Color_1 0.22 0.06 0.008 1
+ Roughness_1 0.04
+ DetNormal_1 0.05
+ DirtOpacity 0
+ MudOpacity 0
+}

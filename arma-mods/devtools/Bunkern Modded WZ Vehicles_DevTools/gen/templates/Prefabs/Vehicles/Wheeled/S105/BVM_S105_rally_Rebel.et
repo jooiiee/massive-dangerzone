@@ -1,0 +1,100 @@
+Vehicle : "{{ref:Prefabs/Vehicles/Wheeled/S105/S105_rally_WCS.et}}" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    CargoCompartmentSlot Passenger_r01 {
+     CompartmentAction SCR_GetInUserAction "{5086CC2FCCAA457D}" {
+      ParentContextList {
+       "door_l02" "door_r02" "passenger_r01"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56665A8C6923}" {
+      ParentContextList {
+       "door_l02_int" "door_r02_int"
+      }
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{61089D5E00C44348}" {
+       ParentContextList {
+        "door_l02" "door_r02" "passenger_r01"
+       }
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{699366C6D607AD06}" {
+      PivotID "passangerL_idle"
+      Offset 0.3546 0 0
+     }
+     SeatType 2
+     DoorInfoList {
+      2 3
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "S105 Rally Rebel"
+    m_Image "{BBC30EC20F8316A8}UI/Textures/EditorPreviews/Vehicles/Wheeled/BVM_S105Rebel_UI.edds"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE FACTION_FIA TRAIT_PASSENGERS_SMALL VEHICLE_CAR TRAIT_ARMED
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "FIA"
+  }
+  SCR_UniversalInventoryStorageComponent "{607097C4DCC32AFC}" {
+   MaxCumulativeVolume 60000
+   MultiSlots {
+    MultiSlotConfiguration "{6072948F3F668390}" {
+     NumSlots 5
+    }
+    MultiSlotConfiguration "{6A840E7100000311}" {
+     SlotTemplate InventoryStorageSlot Wrench {
+      Prefab "{{ref:Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et}}"
+     }
+     NumSlots 1
+    }
+    MultiSlotConfiguration "{6A840E7100000312}" {
+     SlotTemplate InventoryStorageSlot GrenadesM67 {
+      Prefab "{{ref:Prefabs/Weapons/Grenades/Grenade_M67.et}}"
+     }
+     NumSlots 15
+    }
+    MultiSlotConfiguration "{6A840E7100000313}" {
+     SlotTemplate InventoryStorageSlot BoxesM249 {
+      Prefab "{{ref:Prefabs/Weapons/Magazines/Box_556x45_M249_200rnd_4Ball_1Tracer.et}}"
+     }
+     NumSlots 15
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "{5EFCE85339476923}" {
+     Position PointInfo "{5EFCE85339476920}" {
+      Offset 0 0.55 -0.58
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo window_front {
+     Prefab ""
+    }
+    RegisteringComponentSlotInfo BVM_GunnerMG {
+     Offset 0.34 0.98 0.95
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/S105/VehParts/BVM_S105_MG_Mount_M249.et}}"
+     DisablePhysicsInteraction 1
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterControllers 1
+     RegisterWeapons 1
+     RegisterCompartments 1
+    }
+   }
+  }
+ }
+}

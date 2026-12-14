@@ -1,0 +1,22 @@
+GameProject {
+ ID "DCL120Sight"
+ GUID "24BE1B10039B74E3"
+ TITLE "DCL-120 Sight"
+ Dependencies {
+  "58D0FB3206B6F859" "6A3CCEC67529CE12"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

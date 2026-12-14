@@ -1,0 +1,8 @@
+MatPBRBasic : "{AD04B939A2C3F083}Assets/_BaseMaterials/Equipment_MatPBRBasic.emat" {
+ Emissive 0.75 1 0.65 1
+ EmissiveLV -4
+ SurfaceProperties "{5EAA7FB0A83F90CF}Common/Materials/Game/plastic.gamemat"
+ MetalnessScale 0
+ BCRMap "{DF94466568D1677D}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Body_BCR.edds"
+ EmissiveMap "{8E39E67AA778CD0C}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Body_EM.edds"
+}

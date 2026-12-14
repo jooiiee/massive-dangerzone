@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7A3CA5A8DF71B30D}Assets/Vehicles/Planes/A29/Data/A29_Compass.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

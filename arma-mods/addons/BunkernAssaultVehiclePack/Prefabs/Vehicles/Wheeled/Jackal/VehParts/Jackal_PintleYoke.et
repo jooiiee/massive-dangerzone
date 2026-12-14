@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{D7E012EBCB3344B7}"
+ components {
+  MeshObject "{22389E8E74C64D16}" {
+   Object "{9B9008B5F7057B65}Assets/Vehicles/Wheeled/Jackal/Jackal_PintleYoke.xob"
+  }
+  Hierarchy "{A39293E2A3459070}" {
+  }
+ }
+}

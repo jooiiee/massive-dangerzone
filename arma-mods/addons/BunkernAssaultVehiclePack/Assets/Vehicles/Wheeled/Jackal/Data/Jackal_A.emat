@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{6179B4A9501C9BFE}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_A_BCR.edds"
+ NMOMap "{59A10F3B896BC960}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_A_NMO.edds"
+}

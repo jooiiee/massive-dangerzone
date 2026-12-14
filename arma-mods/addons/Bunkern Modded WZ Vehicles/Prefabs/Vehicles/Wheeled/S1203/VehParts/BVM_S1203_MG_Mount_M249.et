@@ -1,0 +1,26 @@
+Turret : "{55558F9A1C72F96A}Prefabs/Vehicles/Wheeled/S105/VehParts/BVM_S105_MG_Mount_M249.et" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      PivotID ""
+      Offset 0.001 -0.4733 -0.7546
+     }
+    }
+   }
+  }
+  SCR_TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsHoriz -32 80
+  }
+  CompartmentAnimationComponent "{5242E42C7B4B2CEE}" {
+   AnimGraph "{B9FB46E58A43D0FA}Assets/Vehicles/Wheeled/S1203/workspaces/S1203.agr"
+   AnimInstance "{93BACEE861FCD988}Assets/Vehicles/Wheeled/S1203/workspaces/S1203_vehicle.asi"
+   AnimInjection AnimationAttachmentInfo "{5242E42C74AC2BF7}" {
+    AnimGraph "{B9FB46E58A43D0FA}Assets/Vehicles/Wheeled/S1203/workspaces/S1203.agr"
+    AnimInstance "{8B30365934B3B421}Assets/Vehicles/Wheeled/S1203/workspaces/S1203_player.asi"
+   }
+  }
+ }
+}

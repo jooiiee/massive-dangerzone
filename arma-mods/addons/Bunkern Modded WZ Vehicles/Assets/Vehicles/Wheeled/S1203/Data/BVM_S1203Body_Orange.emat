@@ -1,0 +1,10 @@
+MatPBRMulti : "{0078643DF969CA01}Assets/Vehicles/Wheeled/S1203/Data/S1203_body.emat" {
+ Color_1 0.22 0.06 0.008 1
+ Roughness_1 0.04
+ DetNormal_1 0.05
+ DirtOpacity 0
+ MudOpacity 0
+ Color_2 0.3 0.09 0.012 1
+ Roughness_2 0.04
+ Enabled_3 0
+}

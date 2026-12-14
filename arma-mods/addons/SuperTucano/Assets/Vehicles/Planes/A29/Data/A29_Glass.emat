@@ -1,0 +1,11 @@
+MatPBRBasicGlass : "{40760F2E59863081}Assets/Vehicles/Helicopters/UH1H/Data/UH1_Glass.emat" {
+ Color 0.93 0.96 0.99 1
+ Cull none
+ AlphaMul 0.35
+ RoughnessScale 0.35
+ DielectricReflectance 0.05
+ DetailNormalPower 0
+ FresnelPower 4
+ FresnelBias 0.03
+ Backscatterig 0
+}

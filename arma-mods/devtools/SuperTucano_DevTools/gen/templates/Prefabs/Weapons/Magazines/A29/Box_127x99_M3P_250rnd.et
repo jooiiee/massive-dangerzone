@@ -1,0 +1,29 @@
+GenericEntity : "{{ref:Prefabs/Weapons/Magazines/Box_127x99_M2_100rnd_Base.et}}" {
+ ID "{{id}}"
+ components {
+  InventoryMagazineComponent "{51EED12B803954CC}" {
+   Attributes SCR_ItemAttributeCollection "{51EED12B86960275}" {
+    ItemDisplayName UIInfo "{51FEE38527BFEA5B}" {
+     Name "M3P belt, 250 rnd .50 BMG"
+     Description "250 round 12.7x99 mm link belt for the internal FN M3P guns of the A-29 Super Tucano. 4 ball / 1 tracer."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 6.4
+     ItemVolume 9000
+    }
+   }
+   WeightPerAmmo 0.11
+  }
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   UIInfo MagazineUIInfo "{57126733AA401586}" {
+    Name "M3P belt 250rnd"
+    m_sAmmoType "AR-AmmoType_M2_FMJTracer"
+    m_eAmmoTypeFlags 3
+   }
+   MaxAmmo 250
+   AmmoMapping {
+    {{file:ammomap.txt}}
+   }
+  }
+ }
+}

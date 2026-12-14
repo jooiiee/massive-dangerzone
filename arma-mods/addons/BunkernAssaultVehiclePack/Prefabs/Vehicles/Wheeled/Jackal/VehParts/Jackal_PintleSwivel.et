@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{F7578FC3A745D83B}"
+ components {
+  MeshObject "{580BDDE27DE758DB}" {
+   Object "{1EE9B51884F4F106}Assets/Vehicles/Wheeled/Jackal/Jackal_PintleSwivel.xob"
+  }
+  Hierarchy "{B8E6BF02B352930E}" {
+  }
+ }
+}

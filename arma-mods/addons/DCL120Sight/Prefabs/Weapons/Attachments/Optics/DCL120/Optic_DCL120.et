@@ -1,0 +1,224 @@
+GameEntity : "{78689FF321194268}Prefabs/Weapons/Attachments/Optics/WeaponCollimator_Base.et" {
+ ID "4BA426CBAED42A14"
+ components {
+  InventoryItemComponent "{52627A1F45CD4EB6}" {
+   Attributes SCR_ItemAttributeCollection "{52627A1EBB0698FD}" {
+    ItemDisplayName UIInfo "{5D369D0F663A1227}" {
+     Name "DCL-120 HMG Sight"
+     Description "Holographic heavy machine gun sight by DI Optical. Range dial 25 / 400 / 800 / 1200 m (zeroing keys). Picatinny rails: top (optics), rear (mini red dots), both sides (lasers, lights)."
+    }
+    ItemPhysAttributes ItemPhysicalAttributes "{5D369D0F663A123F}" {
+     Weight 3.1
+     ItemVolume 3000
+    }
+    CustomAttributes {
+     NSTD_NestedHostAttributes "{5284D858FFF9BE66}" {
+      AttachmentType AttachmentOpticsRIS1913Short "BD59A5EF63A6A8D7" {
+      }
+      m_aSockets {
+       NSTD_NestedSocketDef "FBAE3C06F0248A0F" {
+        m_sSlotName "socket_rear"
+        m_aAcceptedTypes {
+         AttachmentOpticsRIS1913VeryShort "188DA797384FEBCB" {
+         }
+        }
+       }
+       NSTD_NestedSocketDef "CEBF3F586E4AEFD1" {
+        m_sSlotName "socket_top"
+        m_aAcceptedTypes {
+         AttachmentOpticsRIS1913 "6AEAEF7227323BF0" {
+         }
+        }
+       }
+       NSTD_NestedSocketDef "A319042183501776" {
+        m_sSlotName "socket_left"
+        m_aAcceptedTypes {
+         AttachmentRIS1913 "7C4071B069F7D8B7" {
+         }
+        }
+       }
+       NSTD_NestedSocketDef "6A22FEBD5F2741CF" {
+        m_sSlotName "socket_right"
+        m_aAcceptedTypes {
+         AttachmentRIS1913 "08BF8DBE978A6DC4" {
+         }
+        }
+       }
+      }
+     }
+     PreviewRenderAttributes "{52D69389645B4E4D}" {
+      CameraPreset Right
+      CameraDistanceToItem 1.6
+      FOV 20
+     }
+    }
+    m_Size SLOT_2x2
+   }
+  }
+  MeshObject "{5D369D0F663A1234}" {
+   Object "{1989ACEB5CD8F72D}Assets/Weapons/Attachments/Optics/DCL120/DCL120.xob"
+  }
+  SCR_CollimatorSightsComponent "{5D0CC83435B55855}" {
+   SightsPosition PointInfo "{5D369D0BB9E9A7C9}" {
+    PivotID "eye"
+    Offset 0 0 -0.06
+   }
+   SightsPointFront PointInfo "130C8A4D7AC47EE3" {
+    PivotID "eye"
+    Offset 0 0 0.25
+   }
+   SightsPointRear PointInfo "D7CF5D6071FBF3DA" {
+    PivotID "eye"
+    Offset 0 0 0.02
+   }
+   SightsRanges {
+    SightRangeInfo "37D837DCD7994E84" {
+     Range 0 25
+    }
+    SightRangeInfo "192B8B574C38A749" {
+     Range 1 400
+    }
+    SightRangeInfo "C51EE4B2ACE79A76" {
+     Range 2 800
+    }
+    SightRangeInfo "02424AC965DF2F00" {
+     Range 3 1200
+    }
+   }
+   SightsRangesDefaultIndex 0
+   ADSTime 0.45
+   SoundInt 10003
+   SightsPartialHideADS 1
+   SightsPartialFreelookFactor 0.708
+   CollimatorTopLeft PointInfo "{5D369D0BA36A1277}" {
+    PivotID "ref_tl"
+   }
+   CollimatorBottomRight PointInfo "{5D369D0BAFD653B7}" {
+    PivotID "ref_br"
+   }
+   ReticleDefaultAngularSize 1.6667
+   ReticleDefaultTexturePortion 0.5
+   ADSDeactivationPercentage 0.25
+   ReticleColors {
+    BaseCollimatorReticleColor "0CDAC4666717F0C0" {
+     ReticleColor 1 0 0 1
+     GlowColor 1 0 0 1
+    }
+   }
+   ReticleAutoBright 1
+   ReticleAutoLower 0
+   ReticleAutoClampDayNight 1
+   m_fDaylightBrightness 12
+  }
+  DCL_RangeDialComponent "{DC12000000000001}" {
+   m_aRanges {
+    25 400 800 1200
+   }
+   m_aDialAngles {
+    -67.5 0 135 225
+   }
+  }
+  SlotManagerComponent "{DC12000000000002}" {
+   Slots {
+    EntitySlotInfo socket_top {
+     PivotID "slot_rail_top"
+    }
+    EntitySlotInfo socket_rear {
+     PivotID "slot_rail_rear"
+    }
+    EntitySlotInfo socket_left {
+     PivotID "slot_rail_left"
+     Angles 0 0 -90
+    }
+    EntitySlotInfo socket_right {
+     PivotID "slot_rail_right"
+     Angles 0 0 90
+    }
+   }
+  }
+  ActionsManagerComponent "{5284E0EFF569AD07}" {
+   ActionContexts {
+    UserActionContext "{5284E0EFF4E818E9}" {
+     Position PointInfo "{5284E0EFC526E6F0}" {
+      Offset 0 0.07 0
+     }
+     Radius 0.2
+    }
+    UserActionContext "{DC12000000000011}" {
+     UIInfo SCR_ActionContextUIInfo "{DC12000000000012}" {
+     }
+     ContextName "socket_top"
+     Position PointInfo "{DC12000000000013}" {
+      PivotID "slot_rail_top"
+     }
+     Radius 0.06
+    }
+    UserActionContext "{DC12000000000041}" {
+     UIInfo SCR_ActionContextUIInfo "{DC12000000000042}" {
+     }
+     ContextName "socket_rear"
+     Position PointInfo "{DC12000000000043}" {
+      PivotID "slot_rail_rear"
+     }
+     Radius 0.06
+    }
+    UserActionContext "{DC12000000000021}" {
+     UIInfo SCR_ActionContextUIInfo "{DC12000000000022}" {
+     }
+     ContextName "socket_left"
+     Position PointInfo "{DC12000000000023}" {
+      PivotID "slot_rail_left"
+     }
+     Radius 0.06
+    }
+    UserActionContext "{DC12000000000031}" {
+     UIInfo SCR_ActionContextUIInfo "{DC12000000000032}" {
+     }
+     ContextName "socket_right"
+     Position PointInfo "{DC12000000000033}" {
+      PivotID "slot_rail_right"
+     }
+     Radius 0.06
+    }
+   }
+   additionalActions {
+    NSTD_AttachToSocketAction "{DC12000000000014}" {
+     ParentContextList {
+      "socket_top"
+     }
+     UIInfo UIInfo "{DC12000000000015}" {
+      Name "#AR-UserAction_Attach"
+     }
+     m_sSocketName "socket_top"
+    }
+    NSTD_AttachToSocketAction "{DC12000000000044}" {
+     ParentContextList {
+      "socket_rear"
+     }
+     UIInfo UIInfo "{DC12000000000045}" {
+      Name "#AR-UserAction_Attach"
+     }
+     m_sSocketName "socket_rear"
+    }
+    NSTD_AttachToSocketAction "{DC12000000000024}" {
+     ParentContextList {
+      "socket_left"
+     }
+     UIInfo UIInfo "{DC12000000000025}" {
+      Name "#AR-UserAction_Attach"
+     }
+     m_sSocketName "socket_left"
+    }
+    NSTD_AttachToSocketAction "{DC12000000000034}" {
+     ParentContextList {
+      "socket_right"
+     }
+     UIInfo UIInfo "{DC12000000000035}" {
+      Name "#AR-UserAction_Attach"
+     }
+     m_sSocketName "socket_right"
+    }
+   }
+  }
+ }
+}

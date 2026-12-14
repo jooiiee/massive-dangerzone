@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "724ED761D03FD004"
+ components {
+  MeshObject "{1B7BCF9A5EC83071}" {
+   Object "{131FFAB017979DA6}Assets/Vehicles/Planes/A29/A29_Lamp_7.xob"
+  }
+  Hierarchy "{A1963A49ACD65051}" {
+  }
+ }
+}

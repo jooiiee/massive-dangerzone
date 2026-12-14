@@ -1,0 +1,478 @@
+{
+ "bones": {
+  "body": {
+   "jk_susp_L01": {
+    "pivot": [
+     -0.781,
+     0.523,
+     1.437
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "jk_rot_L01": {
+    "pivot": [
+     -0.781,
+     0.523,
+     1.437
+    ],
+    "parent": "jk_susp_L01",
+    "frame": null
+   },
+   "jk_wheel_L01": {
+    "pivot": [
+     -0.781,
+     0.523,
+     1.437
+    ],
+    "parent": "jk_rot_L01",
+    "frame": null
+   },
+   "jk_susp_R01": {
+    "pivot": [
+     0.781,
+     0.523,
+     1.437
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "jk_rot_R01": {
+    "pivot": [
+     0.781,
+     0.523,
+     1.437
+    ],
+    "parent": "jk_susp_R01",
+    "frame": null
+   },
+   "jk_wheel_R01": {
+    "pivot": [
+     0.781,
+     0.523,
+     1.437
+    ],
+    "parent": "jk_rot_R01",
+    "frame": null
+   },
+   "jk_susp_L02": {
+    "pivot": [
+     -0.781,
+     0.523,
+     -1.506
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "jk_wheel_L02": {
+    "pivot": [
+     -0.781,
+     0.523,
+     -1.506
+    ],
+    "parent": "jk_susp_L02",
+    "frame": null
+   },
+   "jk_susp_R02": {
+    "pivot": [
+     0.781,
+     0.523,
+     -1.506
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "jk_wheel_R02": {
+    "pivot": [
+     0.781,
+     0.523,
+     -1.506
+    ],
+    "parent": "jk_susp_R02",
+    "frame": null
+   },
+   "v_handbrake": {
+    "pivot": [
+     0.0,
+     1.3,
+     1.55
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_starter_switch": {
+    "pivot": [
+     0.08,
+     1.55,
+     2.1
+    ],
+    "parent": null,
+    "frame": null
+   }
+  },
+  "ring_turret": {
+   "v_turret_01": {
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_gun_possition": {
+    "pivot": [
+     -0.0035,
+     0.125,
+     0.592
+    ],
+    "parent": "v_turret_01",
+    "frame": null
+   },
+   "gunner_idle": {
+    "pivot": [
+     0.0,
+     -0.931,
+     0.0
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "gunner_getIn": {
+    "pivot": [
+     0.0,
+     -0.931,
+     -0.3
+    ],
+    "parent": null,
+    "frame": null
+   }
+  },
+  "pintle": {
+   "v_mount_jaw": {
+    "pivot": [
+     0.0,
+     0.1345,
+     0.0
+    ],
+    "parent": null,
+    "frame": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      -1,
+      0,
+      0
+     ]
+    ]
+   },
+   "v_mount_pitch": {
+    "pivot": [
+     0.0,
+     0.181,
+     0.0
+    ],
+    "parent": "v_mount_jaw",
+    "frame": null
+   },
+   "snap_weapon": {
+    "pivot": [
+     0.0,
+     0.155,
+     -0.279
+    ],
+    "parent": "v_mount_pitch",
+    "frame": null
+   },
+   "snap_hand_right": {
+    "pivot": [
+     0.0284,
+     0.137,
+     -0.427
+    ],
+    "parent": "v_mount_pitch",
+    "frame": [
+     [
+      -0.994263,
+      -0.106371,
+      -0.0111624
+     ],
+     [
+      0.0142798,
+      -0.0285849,
+      -0.999489
+     ]
+    ]
+   },
+   "snap_hand_left": {
+    "pivot": [
+     -0.0665,
+     0.1657,
+     -0.488
+    ],
+    "parent": "v_mount_pitch",
+    "frame": [
+     [
+      -0.946028,
+      0.317133,
+      -0.0667821
+     ],
+     [
+      0.296286,
+      0.929811,
+      0.218324
+     ]
+    ]
+   },
+   "snap_hand_left_gl": {
+    "pivot": [
+     -0.1099,
+     0.2709,
+     -0.4005
+    ],
+    "parent": "v_mount_pitch",
+    "frame": [
+     [
+      -0.978597,
+      0.0168489,
+      0.205084
+     ],
+     [
+      0.205637,
+      0.0440201,
+      0.977635
+     ]
+    ]
+   },
+   "snap_hand_right_gl": {
+    "pivot": [
+     0.11,
+     0.2656,
+     -0.4058
+    ],
+    "parent": "v_mount_pitch",
+    "frame": [
+     [
+      -0.977265,
+      -0.163911,
+      -0.134502
+     ],
+     [
+      0.145466,
+      -0.0567858,
+      -0.987734
+     ]
+    ]
+   },
+   "gunner_idle": {
+    "pivot": [
+     0.0,
+     -1.145,
+     -0.6995
+    ],
+    "parent": null,
+    "frame": null
+   }
+  }
+ },
+ "points": {
+  "wheel_L01": [
+   -0.781,
+   0.523,
+   1.437
+  ],
+  "wheel_R01": [
+   0.781,
+   0.523,
+   1.437
+  ],
+  "wheel_L02": [
+   -0.781,
+   0.523,
+   -1.506
+  ],
+  "wheel_R02": [
+   0.781,
+   0.523,
+   -1.506
+  ],
+  "seat_driver": [
+   0.29,
+   1.3,
+   1.58
+  ],
+  "seat_rear_l": [
+   -0.231,
+   1.3,
+   -0.8
+  ],
+  "seat_rear_r": [
+   0.3855,
+   1.3,
+   -0.8
+  ],
+  "ring_pivot": [
+   0.0075,
+   2.324,
+   0.157
+  ],
+  "pintle_base": [
+   -0.5385,
+   1.659,
+   2.341
+  ],
+  "exhaust": [
+   0.98,
+   0.75,
+   -0.6
+  ],
+  "steering_wheel": [
+   0.29,
+   1.64,
+   1.944
+  ],
+  "getin_driver": [
+   1.3,
+   0.05,
+   1.45
+  ],
+  "getin_frontleft": [
+   -1.3,
+   0.05,
+   1.45
+  ],
+  "getin_rear_l": [
+   -1.3,
+   0.05,
+   -0.86
+  ],
+  "getin_rear_r": [
+   1.3,
+   0.05,
+   -0.86
+  ],
+  "getin_ring_l": [
+   -1.3,
+   0.05,
+   0.15
+  ],
+  "getin_ring_r": [
+   1.3,
+   0.05,
+   0.15
+  ]
+ },
+ "models": {
+  "body": {
+   "colliders": [
+    "UCX_hull_lower",
+    "UCX_hull_front",
+    "UCX_wall_l",
+    "UCX_wall_r",
+    "UCX_deck_rear",
+    "UCX_FG_Engine",
+    "UCX_FG_Fueltank",
+    "UCX_FG_Gearbox",
+    "UCX_FG_Battery"
+   ]
+  },
+  "wheel": {
+   "radius": 0.5229,
+   "half_width": 0.198,
+   "colliders": [
+    "UCX_wheel"
+   ]
+  },
+  "ring_turret": {
+   "colliders": [
+    "UCX_ring"
+   ]
+  },
+  "pintle": {
+   "colliders": [
+    "UCX_post"
+   ]
+  }
+ },
+ "bbox_enfusion": [
+  [
+   -1.1726,
+   0.304,
+   -3.1725
+  ],
+  [
+   1.1865,
+   4.157,
+   2.8498
+  ]
+ ],
+ "config": {
+  "ring_pivot": [
+   0.0075,
+   2.324,
+   0.157
+  ],
+  "gun_pos": [
+   0.004,
+   2.449,
+   0.749
+  ],
+  "pintle_base": [
+   -0.5385,
+   1.659,
+   2.341
+  ],
+  "pintle_pivot_rel": [
+   0.0,
+   0.1345,
+   0.0
+  ],
+  "ring_gunner_rel": [
+   0.0,
+   -0.931,
+   0.0
+  ],
+  "pintle_gunner_rel": [
+   0.0,
+   -1.145,
+   -0.6995
+  ],
+  "pintle_pitch_rel": [
+   0.0,
+   0.181,
+   0.0
+  ],
+  "mk19_offset": [
+   0.0,
+   -0.12,
+   0.3
+  ]
+ },
+ "model_materials": {
+  "Jackal.fbx": [
+   "Jackal_A",
+   "Jackal_B"
+  ],
+  "Jackal_Wheel.fbx": [
+   "Jackal_B"
+  ],
+  "Jackal_Ring.fbx": [
+   "Jackal_B"
+  ],
+  "Jackal_RingTurret.fbx": [
+   "Jackal_A"
+  ],
+  "Jackal_Pintle.fbx": [
+   "Jackal_Metal"
+  ],
+  "Jackal_PintleYoke.fbx": [
+   "Jackal_Metal"
+  ],
+  "Jackal_PintleSwivel.fbx": [
+   "Jackal_Metal"
+  ]
+ }
+}

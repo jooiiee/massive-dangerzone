@@ -1,0 +1,47 @@
+GenericEntity {
+ ID "CFBAA4B725411E45"
+ components {
+  AFW_BipodControllerComponent "{B3F0000000000001}" {
+   m_sStabilizerBoneName "w_sight_mode"
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    CustomAttributes {
+     AimingModifierAttributes "{566C7D15A071B88E}" {
+      DeploymentPoints {
+       PivotPointInfoItem "{61785E090D534953}" {
+        "Point info" DeploymentPointInfo deploy {
+         PivotID "Scene_Root"
+         Offset 0 0.0889 0.4675
+        }
+        StabilizationPoints {
+         DeploymentPointInfo bmf_bipod_stabilizer {
+          PivotID "w_sight_mode"
+          Offset -0.0001 -0.0984 0.3018
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    BMF_ExclusiveAttachmentSlotComponent "{B3F0000000000002}" {
+     AttachmentSlot InventoryStorageSlot BMF_Bipod {
+      PivotID "slot_risattachment_ugl"
+      Offset 0 -0.0008 0.137
+      InspectionWidgetOffset 0 0.0293 0.2897
+     }
+     AttachmentType AFW_AttachmentRISBipod "{B3F0000000000003}" {
+     }
+     ShowInInspection 1
+     m_aExclusiveWithSlots {
+      "Foregrip"
+     }
+    }
+   }
+  }
+ }
+}

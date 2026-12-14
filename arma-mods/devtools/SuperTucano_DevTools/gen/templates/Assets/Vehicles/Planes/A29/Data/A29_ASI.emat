@@ -1,0 +1,4 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{{ref:Assets/Vehicles/Planes/A29/Data/A29_ASI_BCR.edds}}"
+}

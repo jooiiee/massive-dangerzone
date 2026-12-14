@@ -1,0 +1,14 @@
+GameProject {
+ ID "BunkernAutoJoin"
+ GUID "FF838D3E5E10342B"
+ TITLE "Bunkern Auto Join"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

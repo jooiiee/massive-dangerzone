@@ -1,0 +1,10 @@
+MatPBRBasic {
+ Color 0.045 0.047 0.05 1
+ RoughnessScale 0.85
+ MetalnessScale 0.3
+ NMOMap "{E33A5A9E39D9E660}Assets/_SharedData/Metal/ST_MetalPaint_Mate_1m_NMO.edds"
+ GlobalMapsUVTransform MatUVTransform "BF5C2602EDDA5261" {
+  TilingU 1
+  TilingV 1
+ }
+}

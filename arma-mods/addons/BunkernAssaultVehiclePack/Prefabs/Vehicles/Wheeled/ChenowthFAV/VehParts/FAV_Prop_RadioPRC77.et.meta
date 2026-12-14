@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{7082ABC21ECCEA28}Prefabs/Vehicles/Wheeled/ChenowthFAV/VehParts/FAV_Prop_RadioPRC77.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

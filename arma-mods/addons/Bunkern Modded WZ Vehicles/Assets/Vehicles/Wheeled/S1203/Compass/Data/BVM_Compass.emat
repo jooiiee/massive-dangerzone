@@ -1,0 +1,4 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{B0808EB407D1FA0C}Assets/Vehicles/Wheeled/S1203/Compass/Data/BVM_Compass_BCR.edds"
+}

@@ -1,0 +1,94 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/UAZ469/VehParts/WeapMounts/UAZ469_weapon_mount_6T5_base.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal_Pintle.xob}}"
+  }
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   DoorInfoList {
+    CompartmentDoorReference "{647098CB38083D01}" {
+     AnimDoorIndex 1
+    }
+    CompartmentDoorReference "{647098CEE152C0D4}" {
+     AnimDoorIndex 1
+    }
+   }
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086CC2CFDD3A05A}" {
+      ParentContextList {
+       "door_l01" "pintle_gunner" "default"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56664FF79DDB}" {
+      ParentContextList {
+       "exit_l01"
+      }
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{61089D59F48D7BD2}" {
+       ParentContextList {
+        "door_l01" "pintle_gunner"
+       }
+      }
+      SCR_RemoveCasualtyUserAction "{5D56867A46DBE769}" {
+       ParentContextList {
+        "pintle_gunner"
+       }
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      PivotID ""
+      Offset 0.2261 -0.6185 -0.1237
+      Angles 0 20 0
+     }
+     SkipCharacterDoorAnimationsFromSeat 0
+     CharactersCanFallOutOnFlip 1
+     DoorInfoList {
+      0
+     }
+     m_DefaultOccupantData SCR_DefaultOccupantData "{5EA68282D1F94D39}" {
+      m_sDefaultOccupantPrefab "{26A9756790131354}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et"
+     }
+    }
+   }
+  }
+  SCR_TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsHoriz -100 45
+   LimitsVert -15 30
+  }
+  CompartmentAnimationComponent "{5242E42C7B4B2CEE}" {
+   AnimGraph "{{ref:anims/workspaces/generic/tripods/tripods.agr}}"
+   AnimInstance "{{ref:anims/workspaces/generic/tripods/tripods.asi}}"
+   StartNode "aim_sleep_out"
+   AnimVariables {
+    AnimationVariable "{4A4B000000000321}" {
+     VariableName "Yaw"
+     SignalName "AimTurnTurret"
+    }
+    AnimationVariable "{4A4B000000000322}" {
+     VariableName "Pitch"
+     SignalName "AimElevationTurret"
+    }
+   }
+   AnimInjection AnimationAttachmentInfo "{5242E42C74AC2BF7}" {
+    AnimGraph "{{ref:Assets/Weapons/MachineGuns/workspaces/M60D_UH1_Right.agr}}"
+    AnimInstance "{{ref:Assets/Weapons/MachineGuns/workspaces/M60D_player_UH1_Right.asi}}"
+   }
+   AutoCommandBind 1
+   AutoVariablesBind 1
+  }
+  SlotManagerComponent "{4A4B000000000301}" {
+   Slots {
+    EntitySlotInfo Yoke {
+     PivotID "v_mount_pitch"
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_PintleYoke.et}}"
+    }
+    EntitySlotInfo Swivel {
+     PivotID "v_mount_jaw"
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_PintleSwivel.et}}"
+    }
+   }
+  }
+ }
+}

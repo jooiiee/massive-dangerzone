@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{C646052A4FEBC70C}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Props.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

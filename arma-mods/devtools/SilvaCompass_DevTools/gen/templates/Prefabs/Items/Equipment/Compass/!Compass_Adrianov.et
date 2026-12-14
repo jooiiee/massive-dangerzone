@@ -1,0 +1,74 @@
+GenericEntity : "{{ref:Prefabs/Items/Core/Compass_Base.et}}" {
+ ID "508C1AE0B7DD8813"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "Natureza Lawn"
+     Description "Baseplate compass with a floating dial, luminous points and map scales (mm, 1:25 000, 1:50 000)."
+     Icon "{{ref:UI/Textures/Icons/Natureza_Lawn_Icon_UI.edds}}"
+    }
+    ItemPhysAttributes ItemPhysicalAttributes PhysicalAttributes {
+     Weight 0.03
+     SizeSetupStrategy Manual
+     ItemDimensions 5 5 5
+     ItemVolume 100
+    }
+    ItemAnimationAttributes ItemAnimationAttributes "{54A302415A0DF3E4}" {
+     AnimationAttachments {
+      AnimationAttachmentInfo "{54A30241533E56E4}" {
+       AnimGraph "{{ref:Assets/Items/Equipment/workspaces/Compass_SY183.agr}}"
+       AnimInstance "{{ref:Assets/Items/Equipment/workspaces/SY183_player.asi}}"
+       BindingName "Gadget"
+      }
+     }
+    }
+    CustomAttributes {
+     CharacterModifierAttributes "{52A87A37FE262120}" {
+      TurnLimit 90
+     }
+     PreviewRenderAttributes "{52D4D393FB66F989}" {
+      CameraOrbitAngles -60 -40 0
+      CameraDistanceToItem 0.4
+      CameraOffset 0.015 0.015 0
+      FOV 10
+     }
+     SCR_SelectionMenuPreviewAttributes "{5C9C938F7337AC75}" {
+      m_fCustomFov 25
+      m_fIconSizeXMultiplier 1.25
+     }
+    }
+   }
+  }
+  MeshObject "{508C1AE4DEF81CBF}" {
+   Object "{{ref:Assets/Items/Equipment/Compass/Compass_Natureza/Natureza_Lawn.xob}}"
+   InheritVisibility 1
+  }
+  RigidBody "{508C1AE684195D55}" {
+   Mass 1
+   LinearDamping 0.05
+   AngularDamping 0.05
+   ModelGeometry 1
+   CCDRadius 0.007
+  }
+  ProcAnimComponent "{51907EF8393AA97F}" {
+   Parameters {
+    ProcAnimParams "{51927C8ACE2A4A2F}" {
+     ResourceName "{{ref:Assets/Items/Equipment/Compass/Compass_SY183/Compass_SY183.pap}}"
+     BoneNames {
+      "i_cover" "i_magnifying_tool" "i_holder" "i_needle"
+     }
+     SimulationDistance 20
+     SimulateOnDedicatedServer 0
+    }
+   }
+  }
+  SCR_CompassComponent "{516C83E7103B21CF}" {
+   m_iCompassType SY183
+   m_fShakeMaximumAngle 1.5
+   m_vMapCameraPos 0 0.17 0
+   m_sMapResource "{{ref:Prefabs/Items/Equipment/Compass/Compass_Adrianov_Map.et}}"
+   m_eAnimVariable SY183
+  }
+ }
+}

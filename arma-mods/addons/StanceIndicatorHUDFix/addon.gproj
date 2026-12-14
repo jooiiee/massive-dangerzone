@@ -1,0 +1,14 @@
+GameProject {
+ ID "StanceIndicatorHUDFix"
+ GUID "83872C171F2ACF61"
+ TITLE "Stance Indicator HUD Fix"
+ Dependencies {
+  "58D0FB3206B6F859" "596CF2E9A8058DBD"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

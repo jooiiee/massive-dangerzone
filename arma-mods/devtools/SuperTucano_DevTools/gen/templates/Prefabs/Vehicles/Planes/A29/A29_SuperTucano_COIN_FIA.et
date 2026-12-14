@@ -1,0 +1,25 @@
+Aeroplane : "{{ref:Prefabs/Vehicles/Planes/A29/A29_SuperTucano_COIN.et}}" {
+ ID "{{id}}"
+ components {
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{{id}}" {
+      m_sDefaultOccupantPrefab "{{ref:Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Crew.et}}"
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "A-29 Super Tucano (COIN, FIA)"
+    m_aAutoLabels {
+     FACTION_FIA SIZE_M VEHICLE_AIRPLANE
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "FIA"
+  }
+ }
+}

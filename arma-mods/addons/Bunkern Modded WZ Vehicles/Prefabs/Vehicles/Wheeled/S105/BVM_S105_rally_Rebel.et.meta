@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{EABAC4E1DD3D6929}Prefabs/Vehicles/Wheeled/S105/BVM_S105_rally_Rebel.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

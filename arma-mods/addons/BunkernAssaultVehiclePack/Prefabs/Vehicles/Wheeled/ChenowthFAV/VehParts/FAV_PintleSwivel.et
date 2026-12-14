@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{E50F2DFE01774261}"
+ components {
+  MeshObject "{B3D122B9F6A553CF}" {
+   Object "{0BB7554A19BE385B}Assets/Vehicles/Wheeled/ChenowthFAV/FAV_PintleSwivel.xob"
+  }
+  Hierarchy "{6A51F81AC1E99F43}" {
+  }
+ }
+}

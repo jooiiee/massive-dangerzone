@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Items/Equipment/Backpacks/Backpack_IIFS_FieldPack/Backpack_IIFS_FieldPack_item.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

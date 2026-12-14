@@ -1,0 +1,59 @@
+SCR_ChimeraCharacter {
+ ID "520EC961A090B1EE"
+ components {
+  DBY_CabinStateComponent "{DB1E000000000001}" {
+  }
+  SCR_CharacterAnimationComponent "{520EA1D2F659C994}" {
+   LinkingObjects LinkingObjectArray "{649C9A0C1A1B1AFF}" {
+    LinkingObjects {
+     LinkingObject "{DB1D000000000001}" {
+      Prefab "{4085446E2B406849}Prefabs/Vehicles/Core/Vehicle_Base.et"
+      LinkingColliderConfig {
+       LinkingColliderConfig "{DB1D000000000002}" {
+        Collider "UBX_StablePlate_01"
+        LinkingConfig "{B38029A8483F45CF}Configs/VehicleLinking/DBY_CabinLink.conf"
+       }
+      }
+     }
+    }
+   }
+   LinkingDefault LinkingConfig "{649C9A0C1004D08E}" {
+    MaxVelocityErect 80
+    MaxVelocityCrouch 90
+    MaxVelocityProne 100
+    UnlinkingActionMaxVelocity UnlinkingAction "{64C8F8A7A652F6A1}" {
+     UpSpeedWhenUnlinking 1
+     EjectWhenUnlinking 1
+     RagdollWhenUnlinking 1
+    }
+    MaxAccelerationHorizontalErect 10
+    MaxAccelerationHorizontalCrouch 12.5
+    MaxAccelerationHorizontalProne 15
+    UnlinkingActionMaxAccelerationHorizontal UnlinkingAction "{64C8F8A7AB5B25EF}" {
+     UpSpeedWhenUnlinking 3
+     RagdollWhenUnlinking 1
+    }
+    MaxAccelerationUpErect 20
+    MaxAccelerationUpCrouch 25
+    MaxAccelerationUpProne 30
+    UnlinkingActionMaxAccelerationUp UnlinkingAction "{64C8F8A7AA40F045}" {
+     UpSpeedWhenUnlinking 1
+     RagdollWhenUnlinking 0
+    }
+    MaxAccelerationDownErect 10
+    MaxAccelerationDownCrouch 12.5
+    MaxAccelerationDownProne 15
+    UnlinkingActionMaxAccelerationDown UnlinkingAction "{64C8F8A7A9459BD5}" {
+     UpSpeedWhenUnlinking 1
+     RagdollWhenUnlinking 0
+    }
+    MaxParentAngleErect 40
+    MaxParentAngleCrouch 45
+    MaxParentAngleProne 45
+    UnlinkingActionMaxParentAngle UnlinkingAction "{64C8F8A7A89A3B43}" {
+     RagdollWhenUnlinking 1
+    }
+   }
+  }
+ }
+}

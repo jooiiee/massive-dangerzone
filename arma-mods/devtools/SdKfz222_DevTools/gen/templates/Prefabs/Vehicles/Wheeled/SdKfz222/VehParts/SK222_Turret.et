@@ -1,0 +1,98 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/VehParts/Turrets/BRDM2_turret.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/SdKfz222/SK222_Turret.xob}}"
+  }
+  TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsVert -12 80
+  }
+  SKZ_TurretIronSightDefaultComponent "{534B000000000A20}" {
+  }
+  TurretComponent "{1D3DA71B9107070D}" {
+   components {
+    SightsComponent "{534B000000000A01}" {
+     SightsPosition PointInfo "{534B000000000A02}" {
+      PivotID "v_gun_01"
+      Offset 0 0.09 -0.5
+     }
+     SightsPointFront PointInfo "{534B000000000A05}" {
+      PivotID "v_gun_01"
+      Offset 0 0.09 0.6
+     }
+     SightsPointRear PointInfo "{534B000000000A06}" {
+      PivotID "v_gun_01"
+      Offset 0 0.09 -0.3
+     }
+     SightsRanges {
+      SightRangeInfo "{534B000000000A03}" {
+       Range 0 300
+       WeaponPosition PointInfo "{534B000000000A04}" {
+       }
+      }
+     }
+     ADSTime 0.3
+     m_bForceSimpleDOF 1
+    }
+    SCR_2DSightsComponent "{510B377BF6023291}" {
+     Enabled 0
+    }
+    SCR_2DSightsComponent "{534B000000000A10}" {
+     SightsPosition PointInfo "{534B000000000A11}" {
+      PivotID "v_gun_01"
+      Offset 0 0.22 -0.3
+     }
+     SightsPointFront PointInfo "{534B000000000A12}" {
+      PivotID "v_gun_01"
+      Offset 0 0.22 0.5
+     }
+     SightsPointRear PointInfo "{534B000000000A13}" {
+      PivotID "v_gun_01"
+      Offset 0 0.22 -0.4
+     }
+     SightsFOVInfo SCR_SightsZoomFOVInfo "{534B000000000A14}" {
+      m_fBaseZoom 2.6
+      m_fZoomMax 2.6
+      m_fStepZoomSize 0.5
+      m_fInterpolationSpeed 25
+     }
+     ADSTime 0
+     CameraRecoilAmount 0
+     m_sReticleTexture "{{ref:UI/Textures/Sights/4x20/4x201024_UI.edds}}"
+     m_sReticleGlowTexture "{{ref:UI/Textures/Sights/4x20/4x201024_UI.edds}}"
+     m_bHasIllumination 0
+     m_fReticleTextureGlowAlpha 0
+     m_fVignetteScale 0.847
+     m_bShouldHideParentObject 0
+     m_iAnimationDeactivationDelay 0
+     m_fRotationScale 0.3
+     m_fMovementScale 0.4
+     m_fVignetteMoveSpeed 5
+     m_fMotionBlurScale 0
+     m_fObjectiveFov 23
+     m_fObjectiveScale 0.77
+     m_fReticleAngularSize 10
+     m_fReticlePortion 1
+     m_fReticleBaseZoom 2.6
+     m_fMagnification 2.6
+    }
+   }
+  }
+  WeaponSlotComponent "{0AACE747111B1282}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    PivotID "v_gun_01"
+    Offset 0 -0.3 -0.25
+    Angles 0.1608 -0.1226 0
+   }
+   WeaponTemplate "{{ref:Prefabs/Weapons/MachineGuns/SKZ_MG34_Coax_PKT.et}}"
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    PivotID "v_gun_01"
+    Offset 0 0 0
+    Angles 0.1291 0.0000 0
+   }
+   WeaponTemplate "{{ref:Prefabs/Weapons/HeavyWeapons/SKZ_KwK30_KPVT.et}}"
+  }
+ }
+}

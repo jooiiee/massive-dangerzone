@@ -1,0 +1,74 @@
+GenericEntity : "{1B915F6E9787F965}Prefabs/Weapons/Core/RocketPod_Base.et" {
+ ID "5A95A2B357843774"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{EEAE2427DD990D12}Sounds/Weapons/AircraftWeapons/RocketPods/Weapons_RocketPods_Generic_Handling.acp"
+   }
+  }
+  InventoryItemComponent "{61B28C67FEC7ABBA}" {
+   Attributes SCR_ItemAttributeCollection "{61B2A217F4C03790}" {
+    ItemDisplayName UIInfo "F9BEA7858A52E5B9" {
+     Name "Mk 82 bomb rack"
+     Description "Single-store bomb rack for the Mk 82 general purpose bomb."
+    }
+   }
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{D3A34D3D5AE9DEA4}Assets/Weapons/Bombs/Mk82/Mk82_Rack.xob"
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SCR_RocketEjectorMuzzleComponent "{61A6977B6DC1FE72}" {
+     components {
+      MultiBarrelMuzzleEffectComponent "{61A6977B64FD4BE6}" {
+       Enabled 0
+      }
+     }
+     MuzzleEndPositions {
+      PointInfo "38C62CD436F5D05A" {
+       Offset 0 -0.29 1.2
+      }
+     }
+     ProjectileSpawnPositions {
+      PointInfo "B4059763244356E7" {
+       Offset 0 -0.29 0
+      }
+     }
+     DispersionRange 0
+     ProjectilePositions {
+      InventoryStorageSlot bomb01 {
+       Offset 0 -0.29 0
+       DisablePhysicsInteraction 1
+      }
+     }
+     EjectorInterface EjectorInterfaceHydra70 "600ABB4F7320976F" {
+     }
+     m_sDefaultAmmoPrefab "{2B44F53765A5A5C4}Prefabs/Weapons/Ammo/A29/Ammo_Bomb_Mk82.et"
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "Mk 82"
+    m_bShowWeaponName 1
+   }
+  }
+  ActionsManagerComponent "{A29AE67FF4D82B0F}" {
+   ActionContexts {
+    UserActionContext "{5086F9ADF588DCA4}" {
+     Position PointInfo "{5086F9ADE97650DF}" {
+      Offset 0 -0.29 0
+     }
+     Radius 0.6
+    }
+   }
+   additionalActions {
+    SCR_ResupplyRocketPodSupportStationAction "{62B2B72BF58B3573}" {
+     ActionTitle "Resupply: Mk 82"
+     m_ResupplyData SCR_ResupplyItemSupportStationData "F692CB00C7BC6BED" {
+      m_sItemPrefab "{2B44F53765A5A5C4}Prefabs/Weapons/Ammo/A29/Ammo_Bomb_Mk82.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+GameProject {
+ ID "AITAClientSyncPatch"
+ GUID "3EDBA74EA96CE40F"
+ TITLE "All Items To Arsenal - Client Sync Patch"
+ Dependencies {
+  "58D0FB3206B6F859" "69AAE2C23EA0B699"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

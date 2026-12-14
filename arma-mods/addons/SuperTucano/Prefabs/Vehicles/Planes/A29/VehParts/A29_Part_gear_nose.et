@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "3C431225D55C7B44"
+ components {
+  MeshObject "{9F286F90DE175CFB}" {
+   Object "{7E587AC496BB6BEC}Assets/Vehicles/Planes/A29/A29_Part_gear_nose.xob"
+  }
+  Hierarchy "{DDF8EBDF414D2FDB}" {
+  }
+ }
+}

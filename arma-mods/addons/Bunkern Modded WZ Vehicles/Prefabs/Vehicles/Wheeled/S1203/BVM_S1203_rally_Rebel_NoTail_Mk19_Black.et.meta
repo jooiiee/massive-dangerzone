@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1BF45690A1FD19B7}Prefabs/Vehicles/Wheeled/S1203/BVM_S1203_rally_Rebel_NoTail_Mk19_Black.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

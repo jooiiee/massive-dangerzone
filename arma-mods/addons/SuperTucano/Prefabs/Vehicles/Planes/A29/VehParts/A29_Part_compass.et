@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "D4355972287ABBBB"
+ components {
+  MeshObject "{8E26168552D78B31}" {
+   Object "{39FE197E79880CD3}Assets/Vehicles/Planes/A29/A29_Part_compass.xob"
+  }
+  Hierarchy "{77B036A1ACD317D3}" {
+  }
+ }
+}

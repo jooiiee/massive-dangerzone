@@ -1,0 +1,15 @@
+GenericEntity : "{{ref:Prefabs/Weapons/MachineGuns/PKM/MG_PKMT.et}}" {
+ ID "534B000000000202"
+ components {
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/SdKfz222/SK222_Coax.xob}}"
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     MagazineTemplate "{{ref:Prefabs/Weapons/Magazines/SKZ_Box_MG34_750rnd.et}}"
+    }
+   }
+  }
+ }
+}

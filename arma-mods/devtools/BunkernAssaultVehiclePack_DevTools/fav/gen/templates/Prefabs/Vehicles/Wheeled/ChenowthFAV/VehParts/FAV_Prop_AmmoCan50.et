@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Weapons/Magazines/M2/Magazine_100rnd_M2_Item.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

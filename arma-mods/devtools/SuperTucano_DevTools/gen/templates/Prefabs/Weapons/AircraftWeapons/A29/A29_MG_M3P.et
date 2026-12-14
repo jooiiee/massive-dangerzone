@@ -1,0 +1,40 @@
+GenericEntity : "{{ref:Prefabs/Weapons/HeavyWeapons/HMG_M2HB.et}}" {
+ ID "{{id}}"
+ components {
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{{ref:Assets/Weapons/AircraftWeapons/A29/A29_M3P.xob}}"
+  }
+  RigidBody "{572AF6B736F67B4F}" {
+   Mass 36
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07E1D123E9}" {
+     Name "FN M3P .50 (internal)"
+     Description "Internal 12.7 mm FN Herstal M3P machine gun of the A-29 Super Tucano, 1025 rpm."
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     FireModes {
+      BaseFireMode "{B80A64F4A8EF8333}" {
+       RoundsPerMinute 1025
+      }
+     }
+     DispersionDiameter 0.6
+     ReloadDuration 4
+     MagazineTemplate "{{ref:Prefabs/Weapons/Magazines/A29/Box_127x99_M3P_250rnd_Internal.et}}"
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     Enabled 0
+    }
+   }
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "M3P .50"
+    Description "FN M3P 12.7 mm"
+   }
+  }
+ }
+}

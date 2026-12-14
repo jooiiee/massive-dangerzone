@@ -1,0 +1,42 @@
+Vehicle : "{F433B47C6AF94F58}Prefabs/Vehicles/Wheeled/Jackal/Jackal_MK19_M249.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{92765EE00F4FAD6B}" {
+     SourceMaterial "Jackal_A"
+     AssignedMaterial "{31C300547E402F83}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_A_Green.emat"
+    }
+    MaterialAssignClass "{9C3C900E67152878}" {
+     SourceMaterial "Jackal_B"
+     AssignedMaterial "{CE195D00FEB4BFC5}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_B_Green.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Jackal MWMIK (Mk19 / M249, green)"
+    m_Image "{83DB8D270B9276D3}UI/Textures/EditorPreviews/Jackal_MWMIK_Green_Preview_UI.edds"
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     Prefab "{B9327C87EB956511}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel_Green.et"
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     Prefab "{B9327C87EB956511}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel_Green.et"
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     Prefab "{B9327C87EB956511}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel_Green.et"
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     Prefab "{B9327C87EB956511}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel_Green.et"
+    }
+    RegisteringComponentSlotInfo RingTurret {
+     Prefab "{8F28D37F9BF8A968}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_RingMount_MK19_Green.et"
+    }
+   }
+  }
+ }
+}

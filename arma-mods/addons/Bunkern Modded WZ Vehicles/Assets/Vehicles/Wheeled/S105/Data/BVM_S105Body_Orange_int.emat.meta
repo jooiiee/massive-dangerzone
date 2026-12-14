@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{91E0BCB390421F0B}Assets/Vehicles/Wheeled/S105/Data/BVM_S105Body_Orange_int.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

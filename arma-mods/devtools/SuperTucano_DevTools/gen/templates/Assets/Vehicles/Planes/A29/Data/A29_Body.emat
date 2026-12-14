@@ -1,0 +1,4 @@
+MatPBRBasic {
+ MetalnessScale 0.25
+ BCRMap "{{ref:Assets/Vehicles/Planes/A29/Data/A29_Body_BCR.edds}}"
+}

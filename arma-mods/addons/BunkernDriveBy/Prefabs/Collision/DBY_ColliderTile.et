@@ -1,0 +1,14 @@
+GenericEntity : "{10C26F96EF7A8CF5}Prefabs/Props/Core/Props_Base.et" {
+ ID "AE75EA00EC4BACF3"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{3D564CE942969B4A}Assets/Props/Agricultural/StablePlate_01/StablePlate_01.xob"
+  }
+  RigidBody "{5872F0EB7DFB5A9D}" {
+   ModelGeometry 1
+   Static 1
+  }
+  Hierarchy "{DB1C000000000001}" {
+  }
+ }
+}

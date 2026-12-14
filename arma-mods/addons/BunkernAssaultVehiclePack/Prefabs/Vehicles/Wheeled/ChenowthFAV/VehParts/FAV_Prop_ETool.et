@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{CA72D884CE366F4D}"
+ components {
+  MeshObject "{13923F25ED83262B}" {
+   Object "{E1972FBA9F5D4BBB}Assets/Items/Equipment/Accessories/ETool_ALICE/ETool_ALICE.xob"
+  }
+  Hierarchy "{1C85AA172473343C}" {
+  }
+ }
+}

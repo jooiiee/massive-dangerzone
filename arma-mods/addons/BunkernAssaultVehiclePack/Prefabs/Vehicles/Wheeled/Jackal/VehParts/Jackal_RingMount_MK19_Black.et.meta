@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{67F360FD165D0825}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_RingMount_MK19_Black.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

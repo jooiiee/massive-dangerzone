@@ -1,0 +1,16 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal_Ring.xob}}"
+   Materials {
+    MaterialAssignClass "{{{id}}}" {
+     SourceMaterial "Jackal_B"
+     AssignedMaterial "{{ref:Assets/Vehicles/Wheeled/Jackal/Data/Jackal_B_Black.emat}}"
+    }
+   }
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

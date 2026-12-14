@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{305E8467AAB4D689}Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Body.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

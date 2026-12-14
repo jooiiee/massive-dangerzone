@@ -1,0 +1,29 @@
+GenericEntity : "{C8E5A743B61F9D20}Prefabs/Systems/DeployableRadios/DeployableSpawnPointTent_FIA_Conflict.et" {
+ ID "C8E5A743B61F9D20"
+ components {
+  FactionAffiliationComponent "{69292B44ADA9A29B}" {
+   "faction affiliation" "US"
+  }
+  MeshObject "{5872F0EB7FA40561}" {
+   Materials {
+    MaterialAssignClass "{C601AB8BC451EB35}" {
+     SourceMaterial "TentSmallFIA_01_US"
+     AssignedMaterial "{FA79FD4B98C246D5}Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentSmallUS.emat"
+    }
+    MaterialAssignClass "{2284FBC9535DF29A}" {
+     SourceMaterial "TentSmallFIA_01_MLOD"
+     AssignedMaterial "{CC14AD3F20F27CF2}Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentSmallUS_MLOD.emat"
+    }
+   }
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+   m_DestroySpawnObjects {
+    SCR_PrefabSpawnable "{692C940133AB9B30}" {
+     m_Prefabs {
+      "{34058DE180F680FC}Prefabs/Systems/DeployableRadios/BUT_TentSmallUS_Dst.et"
+     }
+    }
+   }
+  }
+ }
+}

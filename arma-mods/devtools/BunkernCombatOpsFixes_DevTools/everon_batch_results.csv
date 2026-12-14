@@ -1,0 +1,21 @@
+date,variant,result,init_done,player_spawned,test_complete,vme,callsign_vme,start_time,weather,last_log_line,log
+2026-10-12T12:33:46,Vanilla,COMPLETED,True,True,True,0,0,12:58,Cloudy,"12:33:42.555 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-32-21
+2026-10-12T12:35:27,Modded,COMPLETED,True,True,True,0,0,14:0,Rainy,"12:35:24.206 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-34-02
+2026-10-12T12:37:07,Vanilla,COMPLETED,True,True,True,0,0,19:34,Clear,"12:37:03.013 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-35-42
+2026-10-12T12:38:47,Modded,COMPLETED,True,True,True,0,0,17:0,Overcast,"12:38:42.922 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-37-22
+2026-10-12T12:40:27,Vanilla,COMPLETED,True,True,True,0,0,6:8,Cloudy,"12:40:23.910 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-39-02
+2026-10-12T12:42:08,Modded,COMPLETED,True,True,True,0,0,6:0,Cloudy,"12:42:07.493 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-40-43
+2026-10-12T12:43:48,Vanilla,COMPLETED,True,True,True,0,0,19:34,Rainy,"12:43:44.051 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-42-23
+2026-10-12T12:45:28,Modded,COMPLETED,True,True,True,0,0,8:0,Cloudy,"12:45:24.199 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-44-03
+2026-10-12T12:47:09,Vanilla,COMPLETED,True,True,True,0,0,12:58,Clear,"12:47:04.731 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-45-44
+2026-10-12T12:48:49,Modded,COMPLETED,True,True,True,0,0,7:0,Clear,"12:48:45.458 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-47-24
+2026-10-12T12:50:29,Vanilla,COMPLETED,True,True,True,0,0,6:8,Cloudy,"12:50:24.938 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-49-04
+2026-10-12T12:52:09,Modded,COMPLETED,True,True,True,0,0,10:0,Rainy,"12:52:08.628 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-50-44
+2026-10-12T12:53:50,Vanilla,COMPLETED,True,True,True,0,0,12:58,Rainy,"12:53:46.137 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-52-25
+2026-10-12T12:55:30,Modded,COMPLETED,True,True,True,0,0,11:0,Clear,"12:55:26.521 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-54-05
+2026-10-12T12:57:10,Vanilla,COMPLETED,True,True,True,0,0,0:58,Rainy,"12:57:08.877 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-55-45
+2026-10-12T12:58:51,Modded,COMPLETED,True,True,True,0,0,7:0,Overcast,"12:58:49.027 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-57-25
+2026-10-12T13:00:31,Vanilla,COMPLETED,True,True,True,0,0,19:34,Overcast,"13:00:27.366 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_12-59-06
+2026-10-12T13:02:11,Modded,COMPLETED,True,True,True,0,0,8:0,Clear,"13:02:07.337 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_13-00-46
+2026-10-12T13:03:51,Vanilla,COMPLETED,True,True,True,0,0,12:58,Rainy,"13:03:48.093 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_13-02-26
+2026-10-12T13:05:32,Modded,COMPLETED,True,True,True,0,0,16:0,Cloudy,"13:05:28.365 RESOURCES (E): ui/fonts/robotomono_msdf_28.edds   1",logs_2026-10-12_13-04-07

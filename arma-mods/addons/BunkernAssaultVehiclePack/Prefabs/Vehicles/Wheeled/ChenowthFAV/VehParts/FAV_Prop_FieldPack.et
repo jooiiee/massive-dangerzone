@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{EA35798659B69282}"
+ components {
+  MeshObject "{BD4CB80D45B11CDD}" {
+   Object "{582D5ED9889AB099}Assets/Items/Equipment/Backpacks/Backpack_IIFS_FieldPack/Backpack_IIFS_FieldPack_item.xob"
+  }
+  Hierarchy "{E61057BBC02CE392}" {
+  }
+ }
+}

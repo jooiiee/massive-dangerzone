@@ -1,0 +1,71 @@
+MetaFileClass {
+ Name "{3C88EA956C8ABD68}Assets/Vehicles/Wheeled/ChenowthFAV/FAV_Pintle.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A9EA9C18FB9C565}" {
+     SourceMaterial "Jackal_Metal"
+     AssignedMaterial "{AFA0F75CC8350F71}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Frame.emat"
+    }
+   }
+   MeshParams {
+    MeshParam gunner_idle_anchor {
+    }
+    MeshParam pintle_plate {
+    }
+    MeshParam pintle_post {
+    }
+    MeshParam snap_hand_left_anchor {
+    }
+    MeshParam snap_hand_left_gl_anchor {
+    }
+    MeshParam snap_hand_right_anchor {
+    }
+    MeshParam snap_hand_right_gl_anchor {
+    }
+    MeshParam snap_weapon_anchor {
+    }
+    MeshParam v_mount_jaw_anchor {
+    }
+    MeshParam v_mount_pitch_anchor {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_post {
+     LayerPreset "VehicleFireView"
+     SurfaceProperties {
+      "{1950188BB10D20EA}Common/Materials/Game/Metal/metal_5mm.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A9740378872AC9B}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A9740378872AC05}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A9740378872AC25}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A9740378872ABD9}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A9740378872ABFA}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A9740378872AB9F}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

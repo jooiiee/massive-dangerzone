@@ -1,0 +1,16 @@
+Aeroplane : "{C2B2E770989C99B5}Prefabs/Vehicles/Planes/A29/A29_SuperTucano_COIN.et" {
+ ID "6D2E8E3F358B77F4"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "A-29 Super Tucano (COIN, US)"
+    m_aAutoLabels {
+     FACTION_US SIZE_M VEHICLE_AIRPLANE
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "US"
+  }
+ }
+}

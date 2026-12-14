@@ -1,0 +1,46 @@
+MatPBRBasic : "{E804583583DC08A9}Assets/_BaseMaterials/Weapons_MatPBRBasic.emat" {
+ Emissive 1 0 0 1
+ EmissiveLV 15
+ Sort translucent
+ CastShadow 0
+ ReceiveShadow 0
+ TCModFuncs {
+  TCModShift "3DA6F4C1A6340C03" {
+   ShiftU 0
+   ShiftV 0
+   Refs {
+    "ShiftU"
+    "SCR_CollimatorControllerComponent.m_fUCoord"
+    "ShiftV"
+    "SCR_CollimatorControllerComponent.m_fVCoord"
+   }
+  }
+  TCModScale "608DC042E4E3A486" {
+   CenterU 0.5
+   CenterV 0.5
+   ScaleU 1
+   ScaleV 1
+   Refs {
+    "ScaleU"
+    "SCR_CollimatorControllerComponent.m_fUScale"
+    "ScaleV"
+    "SCR_CollimatorControllerComponent.m_fVScale"
+   }
+  }
+ }
+ NoDecals 1
+ BlendMode AlphaBlend
+ OpacityMap "{E5B9B5F6637B97FD}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Reticle_A.edds" clampu clampv
+ Refs {
+  "Color"
+  "SCR_CollimatorControllerComponent.m_vColor"
+  "Emissive"
+  "SCR_CollimatorControllerComponent.m_vEmissive"
+  "EmissiveLV"
+  "SCR_CollimatorControllerComponent.m_fEmissiveLV"
+  "AlphaMul"
+  "SCR_CollimatorControllerComponent.m_fAlphaMul"
+  "OpacityMap"
+  "SCR_CollimatorControllerComponent.m_ReticleMap"
+ }
+}

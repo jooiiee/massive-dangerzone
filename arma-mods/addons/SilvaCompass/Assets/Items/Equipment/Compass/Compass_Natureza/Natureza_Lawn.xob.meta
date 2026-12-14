@@ -1,0 +1,77 @@
+MetaFileClass {
+ Name "{388DD8C9FAF51A32}Assets/Items/Equipment/Compass/Compass_Natureza/Natureza_Lawn.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MergeMeshes 0
+   ExportSkinning 1
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A98DBA7880E38F8}" {
+     SourceMaterial "Natureza_Body"
+     AssignedMaterial "{1294D6AAAC7992A6}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Body.emat"
+    }
+    MaterialAssignClass "{6A98DBA7880E3873}" {
+     SourceMaterial "Natureza_Print"
+     AssignedMaterial "{583A539931A22555}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Print.emat"
+    }
+   }
+   MeshParams {
+    MeshParam housing {
+    }
+    MeshParam i_cover_dummy {
+    }
+    MeshParam i_holder_dummy {
+    }
+    MeshParam i_magnifying_tool_dummy {
+    }
+    MeshParam needle {
+    }
+    MeshParam plate {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_housing {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{DFAD927815FE1E61}Common/Materials/Game/Gadgets/gadget_plastic.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_plate {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{DFAD927815FE1E61}Common/Materials/Game/Gadgets/gadget_plastic.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A98588E880DA1BC}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A98588E880DAF93}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A98588E880DAF63}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A98588E880DAEC5}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A98588E880DAEBE}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A98588E880DAE16}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

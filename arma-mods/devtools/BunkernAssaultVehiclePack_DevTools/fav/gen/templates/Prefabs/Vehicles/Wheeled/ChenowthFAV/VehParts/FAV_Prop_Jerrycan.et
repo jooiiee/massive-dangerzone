@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Items/Fuel/Jerrycan_01/Jerrycan_01.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

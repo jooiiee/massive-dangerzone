@@ -1,0 +1,27 @@
+Vehicle : "{C26FF312BD8E8DD9}Prefabs/Vehicles/Wheeled/ChenowthFAV/ChenowthFAV_base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "D5748A2EBD28358A" {
+     SourceMaterial "FAV_Frame"
+     AssignedMaterial "{0083491B751F445F}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Frame_Tan.emat"
+    }
+    MaterialAssignClass "E10D95ECB479AEAC" {
+     SourceMaterial "FAV_Body"
+     AssignedMaterial "{C06C4838AAD9909D}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Body_Tan.emat"
+    }
+    MaterialAssignClass "2300520318F328D6" {
+     SourceMaterial "FAV_Mesh"
+     AssignedMaterial "{87281C9436608601}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Mesh_Tan.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Chenowth FAV (desert tan)"
+    m_Image "{113929991899A1BE}UI/Textures/EditorPreviews/ChenowthFAV_Tan_Preview_UI.edds"
+   }
+  }
+ }
+}

@@ -1,0 +1,107 @@
+MetaFileClass {
+ Name "{1989ACEB5CD8F72D}Assets/Weapons/Attachments/Optics/DCL120/DCL120.xob"
+ Configurations {
+  FBXResourceClass PC {
+   MergeMeshes 0
+   ExportSkinning 1
+   ExportSceneHierarchy 1
+   MaterialAssigns {
+    MaterialAssignClass "{6A9D1C83887D1A8E}" {
+     SourceMaterial "DCL_Body"
+     AssignedMaterial "{CE76D96C0FD648EB}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Body.emat"
+    }
+    MaterialAssignClass "{6A9D1C83887D1A1D}" {
+     SourceMaterial "DCL_PrintWhite"
+     AssignedMaterial "{5E517998ACE39155}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_PrintWhite.emat"
+    }
+    MaterialAssignClass "{6A9D1C83887D1A0B}" {
+     SourceMaterial "DCL_PrintYellow"
+     AssignedMaterial "{E2EAE5CD490297EC}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_PrintYellow.emat"
+    }
+    MaterialAssignClass "{6A9D1C83887D1A38}" {
+     SourceMaterial "DCL_Collimator"
+     AssignedMaterial "{5FAAA707F7DEE625}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Collimator.emat"
+    }
+    MaterialAssignClass "{6A9D1C83887D1A2B}" {
+     SourceMaterial "DCL_Glass"
+     AssignedMaterial "{61FE0F38CF159D15}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Glass.emat"
+    }
+   }
+   MeshParams {
+    MeshParam body {
+    }
+    MeshParam collimator {
+    }
+    MeshParam dial {
+    }
+    MeshParam eye_dummy {
+    }
+    MeshParam ref_br_dummy {
+    }
+    MeshParam ref_tl_dummy {
+    }
+    MeshParam slot_rail_left_dummy {
+    }
+    MeshParam slot_rail_rear_dummy {
+    }
+    MeshParam slot_rail_right_dummy {
+    }
+    MeshParam slot_rail_top_dummy {
+    }
+    MeshParam snap_weapon_dummy {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_base {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{D7AE19B4708E0F3D}Common/Materials/Game/Gadgets/gadget_metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_dial {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{D7AE19B4708E0F3D}Common/Materials/Game/Gadgets/gadget_metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+    GeometryParam UCX_hood {
+     LayerPreset "ItemFireView"
+     SurfaceProperties {
+      "{D7AE19B4708E0F3D}Common/Materials/Game/Gadgets/gadget_metal.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A9CE4968808C4E2}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A9CE4968808C362}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A9CE4968808C2CC}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A9CE4968808C2BB}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A9CE4968808C26D}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A9CE4968808C1DC}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

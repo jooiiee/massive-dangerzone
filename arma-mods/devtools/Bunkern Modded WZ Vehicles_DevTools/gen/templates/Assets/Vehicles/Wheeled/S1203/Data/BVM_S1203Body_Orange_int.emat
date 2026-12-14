@@ -1,0 +1,3 @@
+MatPBRMulti : "{{ref:Assets/Vehicles/Wheeled/S1203/Data/BVM_S1203Body_Orange.emat}}" {
+ DisablePriorityProbes 0
+}

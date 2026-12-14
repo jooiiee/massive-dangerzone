@@ -1,0 +1,1056 @@
+Vehicle : "{{ref:Prefabs/Vehicles/Core/Wheeled_Car_Base.et}}" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_VehicleSoundComponent "{55C2E66AD4EF2CA6}" {
+   Filenames + {
+    "{{ref:Sounds/Vehicles/Wheeled/M998/Vehicles_M998_Engine.acp}}" "{{ref:Sounds/Vehicles/Wheeled/M998/Vehicles_M998_Animations.acp}}" "{{ref:Sounds/Vehicles/Wheeled/M998/Vehicles_M998_Horn.acp}}" "{{ref:Sounds/Vehicles/_SharedData/Crashes/Cars/Vehicles_Crashes_Cars.acp}}"
+   }
+   SoundPoints {
+    SoundPointInfo Engine {
+     Offset 0 1.1 2.3
+    }
+    SoundPointInfo Supplies {
+     Offset 0 1.3 -1.8
+    }
+    SoundPointInfo FuelTank {
+     Offset 0.5 0.8 -1.7
+    }
+    SoundPointInfo Horn {
+     Offset 0 1.0 2.7
+    }
+   }
+   Wheels {
+    VehicleWheelSound L_01 {
+     Filename "{{ref:Sounds/Vehicles/_SharedData/Wheels/Vehicles_MilitaryCar_Wheel_l_1.acp}}"
+     SoundPoint PointInfo "{{{id}}}" {
+      PivotID "jk_wheel_L01"
+     }
+    }
+    VehicleWheelSound R_01 {
+     Filename "{{ref:Sounds/Vehicles/_SharedData/Wheels/Vehicles_MilitaryCar_Wheel_r_1.acp}}"
+     SoundPoint PointInfo "{{{id}}}" {
+      PivotID "jk_wheel_R01"
+     }
+    }
+    VehicleWheelSound L_02 {
+     Filename "{{ref:Sounds/Vehicles/_SharedData/Wheels/Vehicles_MilitaryCar_Wheel_l_2.acp}}"
+     SoundPoint PointInfo "{{{id}}}" {
+      PivotID "jk_wheel_L02"
+     }
+    }
+    VehicleWheelSound R_02 {
+     Filename "{{ref:Sounds/Vehicles/_SharedData/Wheels/Vehicles_MilitaryCar_Wheel_r_2.acp}}"
+     SoundPoint PointInfo "{{{id}}}" {
+      PivotID "jk_wheel_R02"
+     }
+    }
+   }
+  }
+  BaseLightManagerComponent "{51E210F17D2534F7}" {
+   LightSlots {
+    SCR_LightSlot "{4A4B000000000A01}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_Head.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset -0.7 1.2 2.72
+      Angles -12 -3 0
+     }
+     LightPrefab "{{ref:Prefabs/Vehicles/Wheeled/M998/Lights/VehicleLight_Head_M998.et}}"
+    }
+    SCR_LightSlot "{4A4B000000000A02}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_Head.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset 0.7 1.2 2.72
+      Angles -12 3 0
+     }
+     LightPrefab "{{ref:Prefabs/Vehicles/Wheeled/M998/Lights/VehicleLight_Head_M998.et}}"
+    }
+    SCR_LightSlot "{4A4B000000000A03}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_HiBeam.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset -0.7 1.2 2.72
+      Angles -5 -2 0
+     }
+     LightPrefab "{{ref:Prefabs/Vehicles/Wheeled/M998/Lights/VehicleLight_HiBeam_M998.et}}"
+    }
+    SCR_LightSlot "{4A4B000000000A04}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_HiBeam.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset 0.7 1.2 2.72
+      Angles -5 2 0
+     }
+     LightPrefab "{{ref:Prefabs/Vehicles/Wheeled/M998/Lights/VehicleLight_HiBeam_M998.et}}"
+    }
+    SCR_LightSlot "{4A4B000000000A05}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_Rear.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset -0.85 1.1 -2.95
+      Angles 0 180 0
+     }
+    }
+    SCR_LightSlot "{4A4B000000000A06}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_Rear.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset 0.85 1.1 -2.95
+      Angles 0 180 0
+     }
+    }
+    SCR_LightSlot "{4A4B000000000A07}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_Brake.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset -0.85 1.1 -2.95
+      Angles 0 180 0
+     }
+    }
+    SCR_LightSlot "{4A4B000000000A08}" : "{{ref:Prefabs/Vehicles/Core/Lights/Light_Brake.conf}}" {
+     LightPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset 0.85 1.1 -2.95
+      Angles 0 180 0
+     }
+    }
+   }
+   LightAction {
+    SCR_LightsPresenceUserAction "{4A4B000000000B01}" : "{{ref:Prefabs/Vehicles/Core/Lights/UA_Lights.conf}}" {
+     ParentContextList {
+      "light_switch"
+     }
+    }
+    SCR_LightsHiBeamsUserAction "{4A4B000000000B02}" : "{{ref:Prefabs/Vehicles/Core/Lights/UA_HiBeam.conf}}" {
+     ParentContextList {
+      "light_switch"
+     }
+    }
+   }
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal.xob}}"
+  }
+  RigidBody "{51DAA09FECF52BBF}" {
+   Mass 5200
+   CenterOfMass 0 0.85 0.2
+   LinearDamping 0.03
+   LinearSleepingThreashold 0.4
+   AngularSleepingThreashold 0.5
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{4A4B000000000500}" {
+     AnimDoorIndex 0
+     ContextName "door_r01"
+     EntryPositionInfo PointInfo "{4A4B000000000600}" {
+      Offset 1.3 0.05 1.45
+     }
+     ExitPositionInfo PointInfo "{4A4B000000000700}" {
+      Offset 1.3 0.05 1.45
+     }
+     ExitTeleportPositionInfo PointInfo "{4A4B000000000800}" {
+      Offset 1.3 0.05 1.45
+      Angles 0 90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     FakeDoor 1
+    }
+    CompartmentDoorInfo "{4A4B000000000501}" {
+     AnimDoorIndex 1
+     ContextName "door_l01"
+     EntryPositionInfo PointInfo "{4A4B000000000601}" {
+      Offset -1.3 0.05 1.45
+     }
+     ExitPositionInfo PointInfo "{4A4B000000000701}" {
+      Offset -1.3 0.05 1.45
+     }
+     ExitTeleportPositionInfo PointInfo "{4A4B000000000801}" {
+      Offset -1.3 0.05 1.45
+      Angles 0 -90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     FakeDoor 1
+    }
+    CompartmentDoorInfo "{4A4B000000000502}" {
+     AnimDoorIndex 2
+     ContextName "door_l02"
+     EntryPositionInfo PointInfo "{4A4B000000000602}" {
+      Offset -1.3 0.05 0.15
+     }
+     ExitPositionInfo PointInfo "{4A4B000000000702}" {
+      Offset -1.3 0.05 0.15
+     }
+     ExitTeleportPositionInfo PointInfo "{4A4B000000000802}" {
+      Offset -1.3 0.05 0.15
+      Angles 0 -90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     FakeDoor 1
+    }
+    CompartmentDoorInfo "{4A4B000000000503}" {
+     AnimDoorIndex 3
+     ContextName "door_r02"
+     EntryPositionInfo PointInfo "{4A4B000000000603}" {
+      Offset 1.3 0.05 0.15
+     }
+     ExitPositionInfo PointInfo "{4A4B000000000703}" {
+      Offset 1.3 0.05 0.15
+     }
+     ExitTeleportPositionInfo PointInfo "{4A4B000000000803}" {
+      Offset 1.3 0.05 0.15
+      Angles 0 90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     FakeDoor 1
+    }
+    CompartmentDoorInfo "{4A4B000000000504}" {
+     AnimDoorIndex 4
+     ContextName "door_l03"
+     EntryPositionInfo PointInfo "{4A4B000000000604}" {
+      Offset -1.3 0.05 -0.86
+     }
+     ExitPositionInfo PointInfo "{4A4B000000000704}" {
+      Offset -1.3 0.05 -0.86
+     }
+     ExitTeleportPositionInfo PointInfo "{4A4B000000000804}" {
+      Offset -1.3 0.05 -0.86
+      Angles 0 -90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     FakeDoor 1
+    }
+    CompartmentDoorInfo "{4A4B000000000505}" {
+     AnimDoorIndex 5
+     ContextName "door_r03"
+     EntryPositionInfo PointInfo "{4A4B000000000605}" {
+      Offset 1.3 0.05 -0.86
+     }
+     ExitPositionInfo PointInfo "{4A4B000000000705}" {
+      Offset 1.3 0.05 -0.86
+     }
+     ExitTeleportPositionInfo PointInfo "{4A4B000000000805}" {
+      Offset 1.3 0.05 -0.86
+      Angles 0 90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     FakeDoor 1
+    }
+   }
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086DB209BDE8253}" {
+      ParentContextList {
+       "driver" "door_r01"
+      }
+      "Sort Priority" 1
+     }
+     GetOutAction SCR_GetOutAction "{{{id}}}" {
+      ParentContextList {
+       "exit_r01"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetOut.conf}}" {
+      }
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{{{id}}}" {
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Eject.conf}}" {
+      }
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{{{id}}}" {
+      ParentContextList {
+       "driver"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_SwitchSeatPassenger.conf}}" {
+      }
+      "Sort Priority" 1
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{5D528254D8CE5491}" {
+       ParentContextList {
+        "driver"
+       }
+      }
+      SCR_RemoveCasualtyUserAction "{61089D5E93B44D65}" {
+       ParentContextList {
+        "door_r01" "driver"
+       }
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      Offset 0.29 1.144 1.6
+     }
+     CharactersCanFallOutOnFlip 1
+     CharactersFallOutVectorSeatSpace 1 1 0
+     DoorInfoList {
+      0
+     }
+     m_DefaultOccupantData SCR_DefaultOccupantData "{{{id}}}" {
+      m_sDefaultOccupantPrefab "{26A9756790131354}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_l03 : "{{ref:Prefabs/Vehicles/Core/Configs/CargoCompartment_Base.conf}}" {
+     CompartmentAction SCR_GetInUserAction "{{{id}}}" {
+      ParentContextList {
+       "passenger_l03" "door_l03"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetInPassenger.conf}}" {
+      }
+      "Sort Priority" 9
+     }
+     GetOutAction SCR_GetOutAction "{{{id}}}" {
+      ParentContextList {
+       "exit_l03"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetOut.conf}}" {
+      }
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{{{id}}}" {
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Eject.conf}}" {
+      }
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{{{id}}}" {
+      ParentContextList {
+       "passenger_l03"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_SwitchSeatPassenger.conf}}" {
+      }
+      "Sort Priority" 9
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{{{id}}}" {
+       ParentContextList {
+        "passenger_l03"
+       }
+       UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_RemoveCasulities.conf}}" {
+       }
+       "Sort Priority" 8
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset -0.231 1.348 -0.75
+     }
+     CharactersCanFallOutOnFlip 1
+     CharactersFallOutVectorSeatSpace -1 1 0
+     SeatType 2
+     DoorInfoList {
+      4
+     }
+     UIInfo UIInfo "{{{id}}}" {
+      Name "#AR-VehiclePosition_Passenger"
+     }
+     BaseCoverage 0.1
+     ContextName "passenger_l03"
+     m_DefaultOccupantData SCR_DefaultOccupantData "{{{id}}}" {
+      m_sDefaultOccupantPrefab "{26A9756790131354}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et"
+     }
+    }
+    CargoCompartmentSlot Passenger_r03 : "{{ref:Prefabs/Vehicles/Core/Configs/CargoCompartment_Base.conf}}" {
+     CompartmentAction SCR_GetInUserAction "{{{id}}}" {
+      ParentContextList {
+       "passenger_r03" "door_r03"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetInPassenger.conf}}" {
+      }
+      "Sort Priority" 9
+     }
+     GetOutAction SCR_GetOutAction "{{{id}}}" {
+      ParentContextList {
+       "exit_r03"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetOut.conf}}" {
+      }
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{{{id}}}" {
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_Eject.conf}}" {
+      }
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{{{id}}}" {
+      ParentContextList {
+       "passenger_r03"
+      }
+      UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_SwitchSeatPassenger.conf}}" {
+      }
+      "Sort Priority" 9
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{{{id}}}" {
+       ParentContextList {
+        "passenger_r03"
+       }
+       UIInfo SCR_ActionUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_RemoveCasulities.conf}}" {
+       }
+       "Sort Priority" 8
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{{{id}}}" {
+      Offset 0.3855 1.348 -0.75
+     }
+     CharactersCanFallOutOnFlip 1
+     CharactersFallOutVectorSeatSpace 1 1 0
+     SeatType 3
+     DoorInfoList {
+      5
+     }
+     UIInfo UIInfo "{{{id}}}" {
+      Name "#AR-VehiclePosition_Passenger"
+     }
+     BaseCoverage 0.1
+     ContextName "passenger_r03"
+     m_DefaultOccupantData SCR_DefaultOccupantData "{{{id}}}" {
+      m_sDefaultOccupantPrefab "{26A9756790131354}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et"
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Jackal MWMIK"
+    Description "Supacat Jackal mobility weapon-mounted installation kit: open 4x4 patrol vehicle with a ring mount and a front pintle."
+    Icon "{{ref:UI/Textures/Editor/EditableEntities/Vehicles/EditableEntity_Vehicle_Offroad.edds}}"
+    m_Image "{{ref:UI/Textures/EditorPreviews/Jackal_MWMIK_Preview_UI.edds}}"
+    m_sFaction "US"
+    m_aAuthoredLabels + {
+     FACTION_US TRAIT_PASSENGERS_SMALL
+    }
+    m_aAutoLabels {
+     FACTION_US SIZE_M VEHICLE_CAR
+    }
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{{{id}}}" {
+      m_BudgetType VEHICLES
+      m_Value 1
+     }
+     SCR_EntityBudgetValue "{{{id}}}" {
+      m_BudgetType CAMPAIGN
+      m_Value 150
+     }
+    }
+    m_aOccupantFillCompartmentTypes {
+     PILOT CARGO
+    }
+    m_aCrewEntityBudgetCost {
+     SCR_EntityBudgetValue "{{{id}}}" {
+      m_BudgetType AI
+      m_Value 1
+     }
+    }
+    m_aPassengerEntityBudgetCost {
+     SCR_EntityBudgetValue "{{{id}}}" {
+      m_BudgetType AI
+      m_Value 2
+     }
+    }
+   }
+  }
+  SCR_FuelConsumptionComponent "{512CC5B0F07DA8F9}" {
+   m_fFuelConsumption 30
+   m_fFuelConsumptionIdle 1
+  }
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{{{id}}}" {
+     FuelType Diesel
+     MaxFuel 140
+     FuelCapPosition EntitySlotInfo "{{{id}}}" {
+      Offset 0.95 1.2 -1.3
+      Angles 0 90 0
+     }
+     m_fInitialFuelTankState 140
+    }
+   }
+  }
+  SCR_MotorExhaustEffectGeneralComponent "{4A4B000000000C01}" {
+   ParticleEffect "{{ref:Particles/Vehicle/Vehicle_smoke_car_exhaust_normal.ptc}}"
+   RPMSignal "engineRPM"
+   ThrustSignal "engineThrust"
+   MaxRPM 3600
+   EffectPosition EntitySlotInfo "{{{id}}}" {
+    Offset 0.98 0.75 -0.6
+    Angles 0 90 0
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{4A4B000000000D01}" : "{{ref:Prefabs/Vehicles/Core/Components/Vehicle_UniInvStorage_base.ct}}" {
+   Attributes SCR_ItemAttributeCollection "{{{id}}}" {
+    ItemDisplayName SCR_InventoryUIInfo "{{{id}}}" {
+     Name "#AR-Inventory_Trunk"
+    }
+   }
+   MaxCumulativeVolume 400000
+   MaxItemSize 50 200 50
+   MultiSlots {
+    MultiSlotConfiguration "{4A4B000000001001}" {
+     SlotTemplate InventoryStorageSlot Wrench {
+      Prefab "{{ref:Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et}}"
+     }
+     NumSlots 2
+    }
+    MultiSlotConfiguration "{4A4B000000001002}" {
+     SlotTemplate InventoryStorageSlot Bandages {
+      Prefab "{{ref:Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_US_01.et}}"
+     }
+     NumSlots 4
+    }
+   }
+   m_fMaxWeight 1500
+  }
+  SCR_VehicleCameraDataComponent "{216DA82C75CDD94B}" {
+   m_fHeight 1.0
+   m_fDist_Max 6.5
+   m_fDist_Min 4
+   m_fDist_Desired 5.5
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "US"
+  }
+  SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+   "Additional hit zones" {
+    SCR_FlammableHitZone Hull {
+     ColliderNames {
+      "UCX_hull_lower" "UCX_hull_front" "UCX_wall_l" "UCX_wall_r" "UCX_deck_rear"
+     }
+     MaxHealth 4500
+     "Kinetic multiplier" 0.1
+     "Explosive multiplier" 0.6
+     m_vParticleOffset 0 1.2 1.6
+    }
+    SCR_EngineHitZone Engine_01 : "{{ref:Prefabs/Vehicles/Core/Configs/HitZones/Engine_Truck.conf}}" {
+     ColliderNames {
+      "UCX_FG_Engine"
+     }
+    }
+    SCR_GearboxHitZone Gearbox_01 : "{{ref:Prefabs/Vehicles/Core/Configs/HitZones/Gearbox_Truck.conf}}" {
+     ColliderNames {
+      "UCX_FG_Gearbox"
+     }
+    }
+    SCR_FuelHitZone FuelTank_01 : "{{ref:Prefabs/Vehicles/Core/Configs/HitZones/FuelTank_Truck.conf}}" {
+     ColliderNames {
+      "UCX_FG_Fueltank"
+     }
+     m_SecondaryExplosionPoint PointInfo "{{{id}}}" {
+      Offset 0.5 0.8 -1.75
+     }
+    }
+    SCR_BatteryHitZone Battery_01 : "{{ref:Prefabs/Vehicles/Core/Configs/HitZones/Battery_Truck.conf}}" {
+     ColliderNames {
+      "UCX_FG_Battery"
+     }
+    }
+   }
+   m_vFrontalImpact 0 1.0 2.8
+   m_fVehicleDestroyDamage 12000
+   m_fVehicleDamageSpeedThreshold 20
+   m_fVehicleSpeedDestroy 100
+  }
+  VehicleWheeledSimulation "{731B26FCA2F19855}" {
+   Simulation Wheeled "{4D8B26DEA5F25978}" {
+    Engine Engine Engine : "{{ref:Prefabs/Vehicles/Core/Configs/Engines/Engine_GM62NA.conf}}" {
+     MaxPower 220
+     MaxTorque 1100
+     Friction 25
+     Output "Clutch"
+    }
+    Clutch Clutch Clutch {
+     MaxClutchTorque 1200
+    }
+    Gearbox Gearbox Gearbox : "{{ref:Prefabs/Vehicles/Core/Configs/Transmissions/Transmission_4L80.conf}}" {
+     Reverse 4.07
+     Output "Diff_C"
+    }
+    Differentials {
+     Differential Diff_C {
+      Type Locked
+      Output0 "Diff_01"
+      Output1 "Diff_02"
+     }
+    }
+    Axles {
+     Axle "{4D8B26DF957A8E1C}" {
+      TorqueShare 0.5
+      Differential Differential Diff_01 : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationWheelDiff_M998.conf}}" {
+       "Anti slip" 1000
+       "Anti slip torque" 4000
+       Output0 "Wheel_L01"
+       Output1 "Wheel_R01"
+      }
+      Suspension Suspension "{4D8B26DFF8859A7B}" : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationSuspensionFront_M998.conf}}" {
+       MaxTravelUp 0.2
+       MaxTravelDown 0.15
+      }
+      Wheel Wheel "{4D8B26DFFE211745}" : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationWheelFront_M998.conf}}" {
+       Radius 0.523
+      }
+      Tyre Tyre "{55A54B41A42B0F5D}" : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationTire_M998.conf}}" {
+      }
+      Swaybar Swaybar "{4A4B000000000E01}" {
+       Stiffness 2500
+      }
+      WheelPositions {
+       WheelPosition Wheel_L01 {
+        PivotID "jk_wheel_L01"
+       }
+       WheelPosition Wheel_R01 {
+        PivotID "jk_wheel_R01"
+       }
+      }
+     }
+     Axle "{4D8B26DF8CF2F3D8}" {
+      TorqueShare 0.5
+      Differential Differential Diff_02 : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationWheelDiff_M998.conf}}" {
+       "Anti slip" 1000
+       "Anti slip torque" 4000
+       Output0 "Wheel_L02"
+       Output1 "Wheel_R02"
+      }
+      Suspension Suspension "{4D8B26DF2B10AE05}" : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationSuspensionRear_M998.conf}}" {
+       MaxTravelUp 0.2
+       MaxTravelDown 0.15
+      }
+      Wheel Wheel "{4D8B26DF30A4E4D7}" : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationWheelRear_M998.conf}}" {
+       Radius 0.523
+      }
+      Tyre Tyre "{55A54B41AE30A735}" : "{{ref:Prefabs/Vehicles/Wheeled/M998/Configs/VehicleSimulationTire_M998.conf}}" {
+      }
+      Swaybar Swaybar "{4A4B000000000E02}" {
+       Stiffness 1200
+      }
+      WheelPositions {
+       WheelPosition Wheel_L02 {
+        PivotID "jk_wheel_L02"
+       }
+       WheelPosition Wheel_R02 {
+        PivotID "jk_wheel_R02"
+       }
+      }
+     }
+    }
+    InertiaOverrideEnabled 1
+    InertiaOverride 9000 9800 3600
+    Aerodynamics Aerodynamics "{5562A623B55A4C07}" {
+     DragCoefficient 0.6
+    }
+    Pacejka Pacejka "{4A4B000000000E03}" : "{{ref:Prefabs/Vehicles/Core/Configs/PacejkaTire_Truck.conf}}" {
+    }
+   }
+  }
+  BaseVehicleNodeComponent "{20FB66C5B2237133}" {
+   components {
+    SCR_CarControllerComponent "{20FB66C5BC92275B}" {
+     AirIntakes {
+      PointInfo "{{{id}}}" {
+       Offset 0.6 1.6 2.2
+      }
+     }
+     TransmissionRND 1
+     SteeringForwardSpeed {
+      0 26 2 23 16 29 40 26 60 20 80 12 100 3
+     }
+     SteeringBackwardSpeed {
+      0 26 2 23 16 38 40 45 60 43 80 38 100 28
+     }
+     SteeringCenterSpeed {
+      2 0 16 14 40 25 60 28
+     }
+     ClutchCoupleTime 0.25
+     UpShiftFactor 1.9
+     UpShiftRpm 1350
+     DownShiftFactor 1.4
+     DownShiftRpm 1150
+    }
+   }
+  }
+  ChimeraAIVehicleControlComponent "{61C2E46781A66E82}" {
+   components {
+    AICarMovementComponent "{61C2E46796C28D80}" {
+     FrictionCoefficient 0.12
+     StopDistanceCoefficient 15
+    }
+   }
+  }
+  VehicleAnimationComponent "{50B803EAA459B0AF}" {
+   AnimGraph "{{ref:Assets/Vehicles/Wheeled/UAZ469/workspaces/UAZ.agr}}"
+   AnimInstance "{{ref:Assets/Vehicles/Wheeled/UAZ469/workspaces/UAZ_vehicle.asi}}"
+   StartNode "VehicleMasterControl"
+   AnimInjection AnimationAttachmentInfo "{50B803EA8AD25BC8}" {
+    AnimGraph "{{ref:Assets/Vehicles/Wheeled/UAZ469/workspaces/UAZ.agr}}"
+    AnimInstance "{{ref:Assets/Vehicles/Wheeled/UAZ469/workspaces/UAZ_player.asi}}"
+   }
+  }
+  CarProcAnimComponent "{A201E6A6F82F2CDA}" {
+   Parameters {
+    ProcAnimParams "{4A4B000000000900}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "jk_wheel_L01" "jk_susp_L01" "jk_rot_L01"
+     }
+    }
+    ProcAnimParams "{4A4B000000000901}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "jk_wheel_R01" "jk_susp_R01" "jk_rot_R01"
+     }
+    }
+    ProcAnimParams "{4A4B000000000902}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "jk_wheel_L02" "jk_susp_L02"
+     }
+    }
+    ProcAnimParams "{4A4B000000000903}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "jk_wheel_R02" "jk_susp_R02"
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WheelSlotInfo Wheel_L01 {
+     PivotID "jk_wheel_L01"
+     MergePhysics 1
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel.et}}"
+     RegisterDamage 1
+     m_iWheelIndex 0
+    }
+    SCR_WheelSlotInfo Wheel_R01 {
+     PivotID "jk_wheel_R01"
+     Angles 0 180 0
+     MergePhysics 1
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel.et}}"
+     RegisterDamage 1
+     m_iWheelIndex 1
+    }
+    SCR_WheelSlotInfo Wheel_L02 {
+     PivotID "jk_wheel_L02"
+     MergePhysics 1
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel.et}}"
+     RegisterDamage 1
+     m_iWheelIndex 2
+    }
+    SCR_WheelSlotInfo Wheel_R02 {
+     PivotID "jk_wheel_R02"
+     Angles 0 180 0
+     MergePhysics 1
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel.et}}"
+     RegisterDamage 1
+     m_iWheelIndex 3
+    }
+    RegisteringComponentSlotInfo RingTurret {
+     Offset 0.0075 2.324 0.157
+     MergePhysics 1
+     Enabled 0
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterControllers 1
+     RegisterWeapons 1
+     RegisterCompartments 1
+    }
+    RegisteringComponentSlotInfo PintleTurret {
+     Offset -0.5385 1.659 2.341
+     MergePhysics 1
+     Enabled 0
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterControllers 1
+     RegisterWeapons 1
+     RegisterCompartments 1
+    }
+    EntitySlotInfo Compass {
+     Offset 0.004 1.89 2.209
+     Angles 0 -24 0
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Compass.et}}"
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "driver"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.29 1.494 1.6
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "passenger_l03"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.231 1.698 -0.75
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "passenger_r03"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.3855 1.698 -0.75
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "door_r01"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.95 1.3 1.45
+     }
+     Radius 0.5
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "door_l01"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.95 1.3 1.45
+     }
+     Radius 0.5
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "door_l02"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.95 1.4 0.15
+     }
+     Radius 0.5
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "door_r02"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.95 1.4 0.15
+     }
+     Radius 0.5
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "door_l03"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.95 1.3 -0.86
+     }
+     Radius 0.5
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "door_r03"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.95 1.3 -0.86
+     }
+     Radius 0.5
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "pintle_gunner"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.3385 1.459 1.741
+     }
+     Radius 0.45
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "exit_r01"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.8 1.6 1.45
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "exit_l01"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.8 1.6 1.45
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "exit_l02"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.8 1.7 0.15
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "exit_r02"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.8 1.7 0.15
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "exit_l03"
+     Position PointInfo "{{{id}}}" {
+      Offset -0.8 1.6 -0.86
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "exit_r03"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.8 1.6 -0.86
+     }
+     Radius 0.35
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "fuel_cap"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.95 1.2 -1.3
+      Angles 0 90 0
+     }
+     Radius 0.25
+     Omnidirectional 0
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "cargo"
+     Position PointInfo "{{{id}}}" {
+      Offset 0 1.3 -2.6
+      Angles 0 180 0
+     }
+     Radius 0.6
+     Omnidirectional 0
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "hood_repair"
+     Position PointInfo "{{{id}}}" {
+      Offset 0 1.6 2.6
+     }
+     Radius 0.6
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "push_front"
+     Position PointInfo "{{{id}}}" {
+      Offset 0 1 2.9
+     }
+     Radius 0.6
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "push_rear"
+     Position PointInfo "{{{id}}}" {
+      Offset 0 1 -3
+      Angles 0 180 0
+     }
+     Radius 0.6
+     Omnidirectional 0
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "handbrake"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.04 1.294 1.85
+     }
+     Radius 0.15
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "handbrake_openDoor"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.04 1.294 1.85
+     }
+     Radius 0.25
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "light_switch"
+     Position PointInfo "{{{id}}}" {
+      Offset 0.44 1.69 2.064
+     }
+     Radius 0.12
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "wheel_l01"
+     Position PointInfo "{{{id}}}" {
+      Offset -1.031 0.523 1.437
+      Angles 0 -90 0
+     }
+     Radius 0.45
+     Omnidirectional 0
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "wheel_r01"
+     Position PointInfo "{{{id}}}" {
+      Offset 1.031 0.523 1.437
+      Angles 0 90 0
+     }
+     Radius 0.45
+     Omnidirectional 0
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "wheel_l02"
+     Position PointInfo "{{{id}}}" {
+      Offset -1.031 0.523 -1.506
+      Angles 0 -90 0
+     }
+     Radius 0.45
+     Omnidirectional 0
+    }
+    UserActionContext "{{{id}}}" {
+     UIInfo SCR_ActionContextUIInfo "{{{id}}}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf}}" {
+     }
+     ContextName "wheel_r02"
+     Position PointInfo "{{{id}}}" {
+      Offset 1.031 0.523 -1.506
+      Angles 0 90 0
+     }
+     Radius 0.45
+     Omnidirectional 0
+    }
+   }
+   additionalActions {
+    SCR_PushVehicleAction "{60DA85DB5FFC6E4F}" {
+     ParentContextList {
+      "push_front" "push_rear"
+     }
+    }
+    SCR_ToggleHandbrakeAction "{60DC8885D52C4097}" {
+     ParentContextList {
+      "handbrake_openDoor"
+     }
+    }
+    SCR_EngineAction "{4A4B000000000F03}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/EngineOnAction.conf}}" {
+    }
+    SCR_EngineAction "{4A4B000000000F04}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/EngineOffAction.conf}}" {
+    }
+    SCR_OpenVehicleStorageAction "{4A4B000000000F05}" : "{{ref:Prefabs/Vehicles/Core/Configs/Actions/OpenVehicleStorageAction.conf}}" {
+     ParentContextList {
+      "cargo"
+     }
+    }
+   }
+  }
+ }
+}

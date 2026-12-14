@@ -1,0 +1,14 @@
+GenericEntity {
+ ID "9DB79DBD57003796"
+ components {
+  ICR_FastropeComponent "{561D6DD40647AB85}" {
+  }
+  MeshObject "{9156AFED84A293FD}" {
+   Object "{62C4A0AA82B9DD24}Assets/Props/Fastroping/fastrope.xob"
+  }
+  NHFR_RopeScaleComponent "{9FC47AAABE1C8E34}" {
+  }
+  Hierarchy "{F427294A5D2B586F}" {
+  }
+ }
+}

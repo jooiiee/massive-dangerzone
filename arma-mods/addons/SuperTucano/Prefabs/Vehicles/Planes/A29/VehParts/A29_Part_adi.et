@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "E96BE5330D6F2AD4"
+ components {
+  MeshObject "{E86B38F401C87FB4}" {
+   Object "{4ADF2F042F0676C6}Assets/Vehicles/Planes/A29/A29_Part_adi.xob"
+  }
+  Hierarchy "{B2A03EB2A3EBC50C}" {
+  }
+ }
+}

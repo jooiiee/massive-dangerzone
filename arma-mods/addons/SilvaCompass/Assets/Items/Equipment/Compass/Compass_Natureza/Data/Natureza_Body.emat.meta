@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1294D6AAAC7992A6}Assets/Items/Equipment/Compass/Compass_Natureza/Data/Natureza_Body.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

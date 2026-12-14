@@ -1,0 +1,31 @@
+Projectile : "{{ref:Prefabs/Weapons/Core/Ammo_Bullet_Base.et}}" {
+ ID "DA5C6308000CDEF2"
+ components {
+  CollisionTriggerComponent "{4641000000000501}" {
+   PROJECTILE_EFFECTS {
+    ExplosionEffect "{4641000000000502}" {
+     EffectPrefab "{{ref:Prefabs/Weapons/Warheads/Warhead_Grenade_HEDP_M433.et}}"
+     ParticleEffect "{{ref:Particles/Weapon/Explosion_VOG25.ptc}}"
+     SoundEvent "SOUND_EXPLOSION"
+    }
+    AIExplosionEffect "{4641000000000503}" {
+    }
+    SCR_ExplosionAmmoEffect "{4641000000000504}" {
+    }
+   }
+   "Trigger Offset" 0 0 -0.05
+   SafetyDistance 15
+  }
+  ShellMoveComponent "{851AA4A2AE0A5691}" {
+   InitSpeed 241
+   InitSpeedVariation 1
+   Mass 0.34
+   BallisticTableConfig "{{ref:Configs/Weapons/AIBallisticTables/FAV_AIBT_Grenade_40x53_M430.conf}}"
+   AirDrag 0.00016
+   Diameter 40
+   Length 112
+  }
+ }
+ ProjectileModel "{{ref:Assets/Weapons/Ammo/Grenades/M433/M433_projectile.xob}}"
+ CartridgeModel "{{ref:Assets/Weapons/Ammo/Grenades/M433/M433.xob}}"
+}

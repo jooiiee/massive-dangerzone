@@ -1,0 +1,14 @@
+GameProject {
+ ID "BunkernUSDeployableTent"
+ GUID "97EE7B7F1D51CA1C"
+ TITLE "Bunkern US Deployable Tent"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

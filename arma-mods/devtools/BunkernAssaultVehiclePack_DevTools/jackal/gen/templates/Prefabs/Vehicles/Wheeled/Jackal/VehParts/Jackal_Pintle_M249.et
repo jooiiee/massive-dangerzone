@@ -1,0 +1,43 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Pintle_base.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     UIInfo SCR_ActionUIInfo "{4A4B000000000311}" {
+      Name "M249"
+     }
+    }
+   }
+  }
+  TurretComponent "{609096442AD20C22}" {
+   components {
+    SightsComponent "{609A9358BB1FBBF7}" {
+     SightsPosition PointInfo "{609A9358BA451E13}" {
+      PivotID "v_mount_pitch"
+      Offset 0 0.1285 -0.479
+     }
+    }
+   }
+   ikTargets {
+    AnimationIKTargetInfo "{609096442AD20C24}" {
+     PositionInfo PointInfo "{609096442AD20C5B}" {
+      PivotID "snap_hand_left"
+     }
+    }
+    AnimationIKTargetInfo "{609096442AD20C59}" {
+     PositionInfo PointInfo "{609096442AD26F85}" {
+      PivotID "snap_hand_right"
+     }
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    PivotID "snap_weapon"
+    Offset 0 0 0
+   }
+   WeaponTemplate "{{ref:Prefabs/Weapons/MachineGuns/M249/JMK_MG_M249_Mounted.et}}"
+  }
+ }
+}

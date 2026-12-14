@@ -1,0 +1,855 @@
+Vehicle : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/BRDM2_base.et}}" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_VehicleSoundComponent "{55C2E66AD4EF2CA6}" {
+   SoundPoints {
+    SoundPointInfo Engine {
+     Offset 0 1.0 -1.7
+    }
+    SoundPointInfo Horn {
+     Offset 0 1.0 2.2
+    }
+    SoundPointInfo FuelTank {
+     Offset 0 0.9 -1.2
+    }
+    SoundPointInfo Supplies {
+     Offset 0 1.1 -0.9
+    }
+   }
+   Wheels {
+    VehicleWheelSound L_01 {
+     SoundPoint PointInfo "{58F8DC78283E1FE5}" {
+      PivotID "sk_wheel_L01"
+     }
+    }
+    VehicleWheelSound R_01 {
+     SoundPoint PointInfo "{58F8DC78283E1FFD}" {
+      PivotID "sk_wheel_R01"
+     }
+    }
+    VehicleWheelSound L_03 {
+     SoundPoint PointInfo "{58F8DC78283E1FFE}" {
+      PivotID "sk_wheel_L02"
+     }
+    }
+    VehicleWheelSound R_03 {
+     SoundPoint PointInfo "{58F8DC78283E1FF9}" {
+      PivotID "sk_wheel_R02"
+     }
+    }
+   }
+  }
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/SdKfz222/SK222.xob}}"
+  }
+  RigidBody "{51DAA09FECF52BBF}" {
+   Mass 4800
+   CenterOfMass 0 0.85 -0.15
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   DoorInfoList {
+    SCR_CompartmentDoorInfo "{50B8D5DDA17EB35D}" {
+     AIEntryPositionInfo PointInfo "{62CCBA18C77F90AE}" {
+      Offset -1.35 0 0.45
+     }
+     AIJumpTargetPositionInfo PointInfo "{62CCBA1647D6BA63}" {
+      Offset -1.35 0 0.45
+     }
+     ExitTeleportPositionInfo PointInfo "{6718A6D2A22B081E}" {
+      PivotID "driver_get_in"
+      Offset 0 0 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     OpenDoorAction SCR_OpenVehicleDoorUserAction "{613CDD1F868BF900}" {
+      ParentContextList {
+       "sk_no_context"
+      }
+     }
+     CloseDoorAction SCR_CloseVehicleDoorUserAction "{613CDD1F8F7AEA35}" {
+      ParentContextList {
+       "sk_no_context"
+      }
+     }
+    }
+    CompartmentDoorInfo "{50B8D5DD7BC767A1}" {
+     EntryPositionInfo PointInfo "{50B8D5DD78963937}" {
+      PivotID "codriver_getin"
+     }
+     AIEntryPositionInfo PointInfo "{62CCBA17C80279C0}" {
+      Offset 1.35 0 -0.4
+     }
+     AIJumpTargetPositionInfo PointInfo "{62CCBA17C74BF9E1}" {
+      Offset 1.35 0 -0.4
+     }
+     ExitPositionInfo PointInfo "{50CCBE05CC872053}" {
+      PivotID "codriver_getin"
+     }
+     ExitTeleportPositionInfo PointInfo "{6718A6D2A5A2A9F9}" {
+      PivotID "codriver_getin"
+      Offset 0 0 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     OpenDoorAction SCR_OpenVehicleDoorUserAction "{61446BF3179BA145}" {
+      ParentContextList {
+       "sk_no_context"
+      }
+     }
+     CloseDoorAction SCR_CloseVehicleDoorUserAction "{61446BF3199BCDC0}" {
+      ParentContextList {
+       "sk_no_context"
+      }
+     }
+    }
+    CompartmentDoorInfo "{534B000000002003}" {
+     EntryPositionInfo PointInfo "{534B000000002004}" {
+      Offset -1.55 0.05 1.45
+      Angles 0 90 0
+     }
+     ExitPositionInfo PointInfo "{534B000000002005}" {
+      Offset -1.55 0.05 1.45
+     }
+     ExitTeleportPositionInfo PointInfo "{534B000000002006}" {
+      Offset -1.55 0.05 1.45
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     GetOutAligningTeleport 1
+     AccessibilitySettings CompartmentAccessibilityContext "{534B000000002007}" {
+      BBHalfExtents 0.4 0.9 0.3
+      TraceOffset 0 0.9 0
+     }
+    }
+    CompartmentDoorInfo "{534B000000002013}" {
+     EntryPositionInfo PointInfo "{534B000000002014}" {
+      Offset 1.55 0.05 1.45
+      Angles 0 -90 0
+     }
+     ExitPositionInfo PointInfo "{534B000000002015}" {
+      Offset 1.55 0.05 1.45
+     }
+     ExitTeleportPositionInfo PointInfo "{534B000000002016}" {
+      Offset 1.55 0.05 1.45
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     GetOutAligningTeleport 1
+     AccessibilitySettings CompartmentAccessibilityContext "{534B000000002017}" {
+      BBHalfExtents 0.4 0.9 0.3
+      TraceOffset 0 0.9 0
+     }
+    }
+    CompartmentDoorInfo "{534B000000002023}" {
+     EntryPositionInfo PointInfo "{534B000000002024}" {
+      Offset -1.55 0.05 -1.45
+      Angles 0 90 0
+     }
+     ExitPositionInfo PointInfo "{534B000000002025}" {
+      Offset -1.55 0.05 -1.45
+     }
+     ExitTeleportPositionInfo PointInfo "{534B000000002026}" {
+      Offset -1.55 0.05 -1.45
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     GetOutAligningTeleport 1
+     AccessibilitySettings CompartmentAccessibilityContext "{534B000000002027}" {
+      BBHalfExtents 0.4 0.9 0.3
+      TraceOffset 0 0.9 0
+     }
+    }
+    CompartmentDoorInfo "{534B000000002033}" {
+     EntryPositionInfo PointInfo "{534B000000002034}" {
+      Offset 1.55 0.05 -1.45
+      Angles 0 -90 0
+     }
+     ExitPositionInfo PointInfo "{534B000000002035}" {
+      Offset 1.55 0.05 -1.45
+     }
+     ExitTeleportPositionInfo PointInfo "{534B000000002036}" {
+      Offset 1.55 0.05 -1.45
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+     GetOutAligningTeleport 1
+     AccessibilitySettings CompartmentAccessibilityContext "{534B000000002037}" {
+      BBHalfExtents 0.4 0.9 0.3
+      TraceOffset 0 0.9 0
+     }
+    }
+   }
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      PivotID "driver_idle"
+      Offset 0 -0.17 0.13
+      Angles 13 0 0
+     }
+    }
+    CargoCompartmentSlot Passenger {
+     CompartmentAction SCR_GetInUserAction "{5086DB209BDE8253}" {
+      ParentContextList {
+       "sk_rider_fl"
+      }
+      UIInfo SCR_ActionUIInfo "{6264A101D770A218}" {
+       Name "Climb On"
+      }
+      VisibilityRange 2
+     }
+     GetOutAction SCR_GetOutAction "{509D56667AFC4BD5}" {
+      ParentContextList {
+       "sk_rider_fl"
+      }
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{509D56667885A8DC}" {
+      ParentContextList {
+       "sk_rider_fl"
+      }
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{5D528254D8CE5491}" {
+       ParentContextList {
+        "sk_no_context"
+       }
+      }
+      SCR_RemoveCasualtyUserAction "{61089D5E93B44D65}" {
+       ParentContextList {
+        "sk_rider_fl"
+       }
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{A1CB25848A3D93A8}" {
+      PivotID ""
+      Offset -0.85 1.1 1.45
+      Angles 0 -90 0
+     }
+     ForcedFreeLook 1
+     SkipCharacterDoorAnimationsFromSeat 1
+     SeatType 4
+     DoorInfoList {
+      4
+     }
+     UIInfo SCR_ActionUIInfo "{50870A1DC44BA836}" {
+      Name "Rider (Front Left)"
+      m_sIconName "passenger"
+     }
+     BaseCoverage 0
+     ContextName "sk_rider_fl"
+     m_bIsWaterTight 0
+    }
+    CargoCompartmentSlot Rider_fr {
+     CompartmentUniqueName "sk_rider_fr"
+     CompartmentAction SCR_GetInUserAction "{534B000000002110}" {
+      ParentContextList {
+       "sk_rider_fr"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002111}" {
+       Name "Climb On"
+       m_sIconName "passenger"
+      }
+      VisibilityRange 2
+      "Sort Priority" 9
+     }
+     GetOutAction SCR_GetOutAction "{534B000000002112}" {
+      ParentContextList {
+       "sk_rider_fr"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002113}" : "{6B098766DC92FCA3}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetOut.conf" {
+      }
+      VisibilityRange 2
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{534B000000002114}" {
+      UIInfo SCR_ActionUIInfo "{534B000000002115}" {
+       Name "#AR-Keybind_Eject"
+       m_sIconName "getOutCommand"
+      }
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{534B000000002116}" {
+      ParentContextList {
+       "sk_rider_fr"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002117}" : "{DE16A921564FEEE1}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetInPassenger.conf" {
+      }
+      VisibilityRange 5
+      Duration 0.5
+      "Sort Priority" 12
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{534B000000002118}" {
+       ParentContextList {
+        "sk_rider_fr"
+       }
+       UIInfo SCR_ActionUIInfo "{534B000000002119}" {
+        Name "#AR-UserAction_RemoveCasualty"
+        m_sIconName "use"
+       }
+       VisibilityRange 2
+       Duration 1
+       "Sort Priority" 8
+       m_bExteriorOnly 1
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{534B000000002018}" {
+      PivotID ""
+      Offset 0.85 1.1 1.45
+      Angles 0 90 0
+     }
+     ForcedFreeLook 1
+     SkipCharacterDoorAnimationsFromSeat 1
+     SeatType 4
+     DoorInfoList {
+      5
+     }
+     UIInfo SCR_ActionUIInfo "{534B000000002019}" {
+      Name "Rider (Front Right)"
+      m_sIconName "passenger"
+     }
+     BaseCoverage 0
+     ContextName "sk_rider_fr"
+    }
+    CargoCompartmentSlot Rider_rl {
+     CompartmentUniqueName "sk_rider_rl"
+     CompartmentAction SCR_GetInUserAction "{534B000000002210}" {
+      ParentContextList {
+       "sk_rider_rl"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002211}" {
+       Name "Climb On"
+       m_sIconName "passenger"
+      }
+      VisibilityRange 2
+      "Sort Priority" 9
+     }
+     GetOutAction SCR_GetOutAction "{534B000000002212}" {
+      ParentContextList {
+       "sk_rider_rl"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002213}" : "{6B098766DC92FCA3}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetOut.conf" {
+      }
+      VisibilityRange 2
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{534B000000002214}" {
+      UIInfo SCR_ActionUIInfo "{534B000000002215}" {
+       Name "#AR-Keybind_Eject"
+       m_sIconName "getOutCommand"
+      }
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{534B000000002216}" {
+      ParentContextList {
+       "sk_rider_rl"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002217}" : "{DE16A921564FEEE1}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetInPassenger.conf" {
+      }
+      VisibilityRange 5
+      Duration 0.5
+      "Sort Priority" 12
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{534B000000002218}" {
+       ParentContextList {
+        "sk_rider_rl"
+       }
+       UIInfo SCR_ActionUIInfo "{534B000000002219}" {
+        Name "#AR-UserAction_RemoveCasualty"
+        m_sIconName "use"
+       }
+       VisibilityRange 2
+       Duration 1
+       "Sort Priority" 8
+       m_bExteriorOnly 1
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{534B000000002028}" {
+      PivotID ""
+      Offset -0.88 1.02 -1.45
+      Angles 0 -90 0
+     }
+     ForcedFreeLook 1
+     SkipCharacterDoorAnimationsFromSeat 1
+     SeatType 4
+     DoorInfoList {
+      6
+     }
+     UIInfo SCR_ActionUIInfo "{534B000000002029}" {
+      Name "Rider (Rear Left)"
+      m_sIconName "passenger"
+     }
+     BaseCoverage 0
+     ContextName "sk_rider_rl"
+    }
+    CargoCompartmentSlot Rider_rr {
+     CompartmentUniqueName "sk_rider_rr"
+     CompartmentAction SCR_GetInUserAction "{534B000000002310}" {
+      ParentContextList {
+       "sk_rider_rr"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002311}" {
+       Name "Climb On"
+       m_sIconName "passenger"
+      }
+      VisibilityRange 2
+      "Sort Priority" 9
+     }
+     GetOutAction SCR_GetOutAction "{534B000000002312}" {
+      ParentContextList {
+       "sk_rider_rr"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002313}" : "{6B098766DC92FCA3}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetOut.conf" {
+      }
+      VisibilityRange 2
+      "Sort Priority" 12
+     }
+     JumpOutAction SCR_JumpOutAction "{534B000000002314}" {
+      UIInfo SCR_ActionUIInfo "{534B000000002315}" {
+       Name "#AR-Keybind_Eject"
+       m_sIconName "getOutCommand"
+      }
+      "Sort Priority" 12
+     }
+     SwitchSeatAction SCR_SwitchSeatAction "{534B000000002316}" {
+      ParentContextList {
+       "sk_rider_rr"
+      }
+      UIInfo SCR_ActionUIInfo "{534B000000002317}" : "{DE16A921564FEEE1}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/ActionUIInfo_GetInPassenger.conf" {
+      }
+      VisibilityRange 5
+      Duration 0.5
+      "Sort Priority" 12
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{534B000000002318}" {
+       ParentContextList {
+        "sk_rider_rr"
+       }
+       UIInfo SCR_ActionUIInfo "{534B000000002319}" {
+        Name "#AR-UserAction_RemoveCasualty"
+        m_sIconName "use"
+       }
+       VisibilityRange 2
+       Duration 1
+       "Sort Priority" 8
+       m_bExteriorOnly 1
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{534B000000002038}" {
+      PivotID ""
+      Offset 0.88 1.02 -1.45
+      Angles 0 90 0
+     }
+     ForcedFreeLook 1
+     SkipCharacterDoorAnimationsFromSeat 1
+     SeatType 4
+     DoorInfoList {
+      7
+     }
+     UIInfo SCR_ActionUIInfo "{534B000000002039}" {
+      Name "Rider (Rear Right)"
+      m_sIconName "passenger"
+     }
+     BaseCoverage 0
+     ContextName "sk_rider_rr"
+    }
+   }
+  }
+  VehicleAnimationComponent "{50B803EAA459B0AF}" {
+   AnimInjection AnimationAttachmentInfo "{50B803EA8AD25BC8}" {
+    AnimInstance "{{ref:Assets/Vehicles/Wheeled/SdKfz222/Anims/SK222_player.asi}}"
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "Sd.Kfz. 222"
+    Description "Leichter Panzerspaehwagen (2 cm). Light armoured scout car, crew of two."
+    m_Image "{{ref:UI/Textures/EditorPreviews/SdKfz222_Preview_UI.edds}}"
+    m_aAuthoredLabels {
+     ENTITYTYPE_VEHICLE TRAIT_ARMOR TRAIT_ARMED TRAIT_PASSENGERS_SMALL VEHICLE_APC
+    }
+    m_aOccupantFillCompartmentTypes {
+     PILOT TURRET
+    }
+   }
+  }
+  SCR_MotorExhaustEffectGeneralComponent "{58F8DC78283E1EED}" {
+   EffectPosition EntitySlotInfo "{54A2A290B157C017}" {
+    PivotID "v_exhaust_L"
+    Offset 0 0 0
+   }
+  }
+  SCR_VehicleBuoyancyComponent "{5ECC936F0C77E390}" {
+   Enabled 0
+  }
+  BaseLightManagerComponent "{51E210F17D2534F7}" {
+   LightSlots {
+    SCR_LightSlot "{51E210F3BEAB0401}" {
+     LightPrefab ""
+    }
+    SCR_LightSlot "{51E210F3A1E9D264}" {
+     LightPrefab ""
+    }
+   }
+  }
+  SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+   "Additional hit zones" {
+    SCR_FlammableHitZone Hull {
+     m_pDestructionHandler SCR_DestructionBaseHandler "{5584C42C773FDFBF}" {
+      m_sWreckModel "{{ref:Assets/Vehicles/Wheeled/SdKfz222/SK222.xob}}"
+     }
+     m_vParticleOffset 0 1 0
+    }
+   }
+  }
+  VehicleWheeledSimulation "{731B26FCA2F19855}" {
+   Simulation Wheeled "{4D8B26DEA5F25978}" {
+    Engine Engine Engine : "{{ref:Prefabs/Vehicles/Core/Configs/Engines/Engine_GAZ41.conf}}" {
+     MaxPower 190
+     MaxTorque 560
+    }
+    Axles {
+     Axle "{4D8B26DF957A8E1C}" {
+      Differential Differential Diff_01 : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationDiff_BRDM2.conf}}" {
+       Ratio 4.5
+      }
+      Suspension Suspension "{4D8B26DFF8859A7B}" : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationSuspension_BRDM2.conf}}" {
+       MaxSteeringAngle 36
+      }
+      Tyre Tyre "{55A54B49B3B43E77}" : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationTire_BRDM2.conf}}" {
+       LateralFriction 2.8
+      }
+      Wheel Wheel "{4D8B26DFFE211745}" : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationWheel_BRDM2.conf}}" {
+       Radius 0.4493
+      }
+      WheelPositions {
+       WheelPosition Wheel_L01 {
+        PivotID "sk_wheel_L01"
+       }
+       WheelPosition Wheel_R01 {
+        PivotID "sk_wheel_R01"
+       }
+      }
+     }
+     Axle "{4D8B26DF8CF2F3D8}" {
+      Differential Differential Diff_02 : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationDiff_BRDM2.conf}}" {
+       Ratio 4.5
+      }
+      Suspension Suspension "{4D8B26DF2B10AE05}" : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationSuspension_BRDM2.conf}}" {
+      }
+      Tyre Tyre "{55A54B49B6930E8E}" : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationTire_BRDM2.conf}}" {
+       LateralFriction 2.8
+      }
+      Wheel Wheel "{4D8B26DF30A4E4D7}" : "{{ref:Prefabs/Vehicles/Wheeled/BRDM2/Configs/VehicleSimulationWheel_BRDM2.conf}}" {
+       Radius 0.4493
+      }
+      WheelPositions {
+       WheelPosition Wheel_L02 {
+        PivotID "sk_wheel_L02"
+       }
+       WheelPosition Wheel_R02 {
+        PivotID "sk_wheel_R02"
+       }
+      }
+     }
+    }
+    Aerodynamics Aerodynamics "{5562A82E3F4CE5C2}" {
+     ReferenceArea 1.5
+    }
+   }
+  }
+  CarProcAnimComponent "{A201E6A6F82F2CDA}" {
+   Parameters {
+    ProcAnimParams "{534B000000000900}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "sk_wheel_L01" "sk_susp_L01" "sk_rot_L01"
+     }
+    }
+    ProcAnimParams "{534B000000000901}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "sk_wheel_R01" "sk_susp_R01" "sk_rot_R01"
+     }
+    }
+    ProcAnimParams "{534B000000000902}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "sk_wheel_L02" "sk_susp_L02"
+     }
+    }
+    ProcAnimParams "{534B000000000903}" {
+     ResourceName "{{ref:anims/proc/wheel_suspension.pap}}"
+     BoneNames {
+      "sk_wheel_R02" "sk_susp_R02"
+     }
+    }
+    ProcAnimParams "{534B000000000910}" {
+     ResourceName "{{ref:anims/proc/steering_wheel_placeholder.pap}}"
+     BoneNames {
+      "sk_steering_wheel"
+     }
+    }
+   }
+  }
+  BaseVehicleNodeComponent "{20FB66C5B2237133}" {
+   components {
+    SCR_CarControllerComponent "{20FB66C5BC92275B}" {
+     AirIntakes {
+      PointInfo "{58F8DC78283E1F6D}" {
+       Offset 0 1.45 -1.84
+      }
+      PointInfo "{58F8DC78283E1F6F}" {
+       Offset -0.5 1.45 -1.84
+      }
+      PointInfo "{58F8DC78283E1F6E}" {
+       Offset 0.5 1.45 -1.84
+      }
+     }
+    }
+   }
+  }
+  SCR_VehiclePerceivableComponent "{566CD04B8A6107DD}" {
+   "Additional aim points" {
+    AimPoint "{5A448CE484C5A9D6}" {
+     AimPointPosition AttachPoint "{5A449D943A64878C}" {
+      Offset 0 1.0 0
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Turret.et}}"
+    }
+    RegisteringComponentSlotInfo CommanderTurret {
+     Enabled 0
+    }
+    SCR_WheelSlotInfo Wheel_small_1 {
+     Enabled 0
+    }
+    SCR_WheelSlotInfo Wheel_small_2 {
+     Enabled 0
+    }
+    SCR_WheelSlotInfo Wheel_small_3 {
+     Enabled 0
+    }
+    SCR_WheelSlotInfo Wheel_small_4 {
+     Enabled 0
+    }
+    SCR_WheelSlotInfo Wheel_Front_Left {
+     PivotID "sk_wheel_L01"
+     Angles 0 0 0
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Wheel_L01.et}}"
+    }
+    SCR_WheelSlotInfo Wheel_Front_Right {
+     PivotID "sk_wheel_R01"
+     Angles 0 0 0
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Wheel_R01.et}}"
+    }
+    SCR_WheelSlotInfo Wheel_Rear_Left {
+     PivotID "sk_wheel_L02"
+     Angles 0 0 0
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Wheel_L02.et}}"
+    }
+    SCR_WheelSlotInfo Wheel_Rear_Right {
+     PivotID "sk_wheel_R02"
+     Angles 0 0 0
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Wheel_R02.et}}"
+    }
+    EntitySlotInfo ShadowAO {
+     Enabled 0
+    }
+    RegisteringComponentSlotInfo AmmoStorage {
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_AmmoStorage.et}}"
+    }
+    EntitySlotInfo SteeringWheel {
+     PivotID "sk_steering_wheel"
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_SteeringWheel.et}}"
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "{627CD0BD4151C718}" {
+     Position PointInfo "{58F8DC78283E1E75}" {
+      PivotID "Scene_Root"
+      Offset -1.05 1.2 0.45
+     }
+     Radius 0.6
+    }
+    UserActionContext "{6672B03550B48DEA}" {
+     Position PointInfo "{6672B03550B48E10}" {
+      PivotID "Scene_Root"
+      Offset -0.2411 1.243 0.8061
+     }
+     Radius 0.25
+    }
+    UserActionContext "{58F8DC78283E1DDE}" {
+     Position PointInfo "{58F8DC78283E1DD9}" {
+      PivotID "Scene_Root"
+      Offset -0.2411 1.243 0.8061
+     }
+     Radius 0.25
+    }
+    UserActionContext "{58F8DC78283E1E7B}" {
+     Position PointInfo "{58F8DC78283E1E75}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{627CD0BD208FB11C}" {
+     Position PointInfo "{58F8DC78283E1E75}" {
+      PivotID "Scene_Root"
+      Offset 1.05 1.35 -0.4
+     }
+     Radius 0.6
+    }
+    UserActionContext "{6672B0355D7E4960}" {
+     Position PointInfo "{6672B0355D7E49B7}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1DDB}" {
+     Position PointInfo "{58F8DC78283E1DDA}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E77}" {
+     Position PointInfo "{58F8DC78283E1E71}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E35}" {
+     Position PointInfo "{58F8DC78283E1E37}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E36}" {
+     Position PointInfo "{58F8DC78283E1E31}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E3D}" {
+     Position PointInfo "{58F8DC78283E1E3F}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E3E}" {
+     Position PointInfo "{58F8DC78283E1E38}" {
+      PivotID "Scene_Root"
+      Offset 0 -6 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E0E}" {
+     Position PointInfo "{58F8DC78283E1E09}" {
+      PivotID "Socket_turret"
+      Offset 0 0.25 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E0B}" {
+     Position PointInfo "{58F8DC78283E1E05}" {
+      PivotID "Scene_Root"
+      Offset -0.62 1.05 -1.75
+     }
+    }
+    UserActionContext "{58F8DC78283E1E07}" {
+     Position PointInfo "{58F8DC78283E1E06}" {
+      PivotID "Scene_Root"
+      Offset 0.62 1.05 -1.75
+     }
+    }
+    UserActionContext "{58F8DC78283E1E01}" {
+     Position PointInfo "{58F8DC78283E1E00}" {
+      PivotID "Scene_Root"
+      Offset -0.8 1.2 -1.7
+     }
+    }
+    UserActionContext "{58F8DC78283E1E02}" {
+     Position PointInfo "{58F8DC78283E1E1D}" {
+      PivotID "sk_wheel_L01"
+      Offset -0.18 0 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E1F}" {
+     Position PointInfo "{58F8DC78283E1E1E}" {
+      PivotID "sk_wheel_R01"
+      Offset 0.18 0 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E18}" {
+     Position PointInfo "{58F8DC78283E1E1B}" {
+      PivotID "sk_wheel_L02"
+      Offset -0.18 0 0
+     }
+    }
+    UserActionContext "{58F8DC78283E1E1A}" {
+     Position PointInfo "{58F8DC78283E1E15}" {
+      PivotID "sk_wheel_R02"
+      Offset 0.18 0 0
+     }
+    }
+    UserActionContext "{629CB462EE9F2642}" {
+     Position PointInfo "{629CB462E617A30A}" {
+      PivotID "Scene_Root"
+      Offset 0 0.62 2.4
+     }
+    }
+    UserActionContext "{629EA75932BD61F5}" {
+     Position PointInfo "{629CB462E617A30A}" {
+      PivotID "Scene_Root"
+      Offset 0 0.9 -2.45
+     }
+    }
+    UserActionContext "{534B000000002000}" {
+     UIInfo SCR_ActionContextUIInfo "{534B000000002001}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "sk_rider_fl"
+     Position PointInfo "{534B000000002002}" {
+      Offset -1.05 1.25 1.45
+     }
+     Radius 0.5
+     Omnidirectional 1
+    }
+    UserActionContext "{534B000000002010}" {
+     UIInfo SCR_ActionContextUIInfo "{534B000000002011}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "sk_rider_fr"
+     Position PointInfo "{534B000000002012}" {
+      Offset 1.05 1.25 1.45
+     }
+     Radius 0.5
+     Omnidirectional 1
+    }
+    UserActionContext "{534B000000002020}" {
+     UIInfo SCR_ActionContextUIInfo "{534B000000002021}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "sk_rider_rl"
+     Position PointInfo "{534B000000002022}" {
+      Offset -1.08 1.17 -1.45
+     }
+     Radius 0.5
+     Omnidirectional 1
+    }
+    UserActionContext "{534B000000002030}" {
+     UIInfo SCR_ActionContextUIInfo "{534B000000002031}" : "{7CD00B230573CAC6}Prefabs/Vehicles/Core/Configs/Actions/ActionUIInfo/SCR_ActionContextUIInfo.conf" {
+     }
+     ContextName "sk_rider_rr"
+     Position PointInfo "{534B000000002032}" {
+      Offset 1.08 1.17 -1.45
+     }
+     Radius 0.5
+     Omnidirectional 1
+    }
+   }
+  }
+ }
+}

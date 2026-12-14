@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{{ref:Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Body_BCR.edds}}"
+ NMOMap "{{ref:Assets/Vehicles/Wheeled/SdKfz222/Data/SK222_Body_NMO.edds}}"
+}

@@ -1,0 +1,14 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Turret.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{59BA9CCCB82D651B}" {
+      m_sDefaultOccupantPrefab "{{ref:Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et}}"
+     }
+    }
+   }
+  }
+ }
+}

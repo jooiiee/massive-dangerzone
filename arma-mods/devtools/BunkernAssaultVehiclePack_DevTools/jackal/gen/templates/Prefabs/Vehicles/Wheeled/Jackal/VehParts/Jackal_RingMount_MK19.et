@@ -1,0 +1,98 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/M998/M1025_gun_mount_Mk19_fixed.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal_RingTurret.xob}}"
+  }
+  RigidBody "{51ACD09C423F175F}" {
+   Static 0
+   Kinematic 0
+  }
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   DoorInfoList {
+    CompartmentDoorInfo "{60F6E79ABD1B5BFD}" {
+     EntryPositionInfo PointInfo "{62A0B694F034D697}" {
+      PivotID ""
+      Offset 0 -0.931 -0.287
+     }
+     ExitPositionInfo PointInfo "{60F6E79A42A5EE0A}" {
+      PivotID ""
+      Offset 0 0.069 -0.287
+     }
+     ExitTeleportPositionInfo PointInfo "{671EA6C41A759478}" {
+      PivotID ""
+      Offset -1.45 -2.324 0
+      Angles 0 -90 0
+     }
+     GetInTeleport 1
+     GetOutTeleport 1
+    }
+   }
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     GetOutAction SCR_GetOutAction "{509D56664FF79DDB}" {
+      ParentContextList {
+       "exit_l02" "exit_r02"
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      PivotID "gunner_idle"
+      Offset 0 0 -0.287
+     }
+     UIInfo SCR_ActionUIInfo "{4A4B000000000411}" {
+      Name "Mk19"
+     }
+     m_DefaultOccupantData SCR_DefaultOccupantData "{59C895971731BBD2}" {
+      m_sDefaultOccupantPrefab "{26A9756790131354}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et"
+     }
+    }
+   }
+  }
+  UniversalInventoryStorageComponent "{54C8A16E6F5ADEDE}" {
+   InitialStorageSlots {
+    InventoryStorageSlot Magazine1 {
+     Prefab "{{ref:Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et}}"
+    }
+    InventoryStorageSlot Magazine2 {
+     Prefab "{{ref:Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et}}"
+    }
+    InventoryStorageSlot Magazine3 {
+     Prefab "{{ref:Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et}}"
+    }
+    InventoryStorageSlot Magazine4 {
+     Prefab "{{ref:Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et}}"
+    }
+    InventoryStorageSlot Magazine5 {
+     Prefab "{{ref:Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et}}"
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   WeaponTemplate "{{ref:Prefabs/Weapons/HeavyWeapons/JMK_HGL_Mk19_Pintle.et}}"
+  }
+  ActionsManagerComponent "{51ACD09C7181BA0B}" {
+   ActionContexts {
+    UserActionContext "{51ACFBB064390C6E}" {
+     Position PointInfo "{51ACFBB061993925}" {
+      PivotID ""
+      Offset 0 -0.45 -0.287
+     }
+    }
+    UserActionContext "{5556DCEB8FAC3FB9}" {
+     Position PointInfo "{5556DCEB8C455280}" {
+      PivotID ""
+      Offset 0 0.2 0
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{4A4B000000000401}" {
+   Slots {
+    EntitySlotInfo RingVisual {
+     PivotID "v_turret_01"
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Ring.et}}"
+    }
+   }
+  }
+ }
+}

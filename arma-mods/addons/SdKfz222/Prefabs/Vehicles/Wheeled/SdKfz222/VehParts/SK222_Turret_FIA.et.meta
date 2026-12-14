@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DE97D34177BE63E2}Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Turret_FIA.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

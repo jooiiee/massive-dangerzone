@@ -1,0 +1,22 @@
+GameProject {
+ ID "BunkernAssaultVehiclePack"
+ GUID "56E9F72098FEB393"
+ TITLE "Bunkern Assault Vehicle Pack"
+ Dependencies {
+  "58D0FB3206B6F859" "60AABE9BEC5FD178"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

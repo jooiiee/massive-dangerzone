@@ -1,0 +1,8 @@
+GenericEntity : "{677DDAF7F9AE1765}Prefabs/Items/Equipment/Tents/Tent_Deployable_FIA.et" {
+ ID "BC0A000000000002"
+ components {
+  SCR_RestrictedDeployableSpawnPointComponent "{5EA4A89F0D06E1A8}" {
+   m_FactionKey "US"
+  }
+ }
+}

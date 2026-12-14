@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{98CDCF4E88B09F2A}Assets/Vehicles/Wheeled/S1203/Data/BVM_S1203Body_Black_int.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

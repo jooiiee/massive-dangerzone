@@ -1,0 +1,16 @@
+GenericEntity : "{{ref:Prefabs/Weapons/AircraftWeapons/A29/BombRack_Mk82.et}}" {
+ ID "{{id}}"
+ components {
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SCR_RocketEjectorMuzzleComponent "{61A6977B6DC1FE72}" {
+     ProjectilePositions {
+      InventoryStorageSlot bomb01 {
+       Prefab "{{ref:Prefabs/Weapons/Ammo/A29/Ammo_Bomb_Mk82.et}}"
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{DB0C61E2AA4C3E9F}Prefabs/Vehicles/Wheeled/ChenowthFAV/VehParts/ChenowthFAV_Wheel.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

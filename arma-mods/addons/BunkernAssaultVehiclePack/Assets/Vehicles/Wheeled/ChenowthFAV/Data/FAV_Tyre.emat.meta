@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{A42500839C8257ED}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Tyre.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,14 @@
+GenericEntity : "{{ref:Prefabs/Vehicles/Core/Vehicle_Part_Base.et}}" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{{ref:Assets/Props/Furniture/Stool_02/Stool_02.xob}}"
+  }
+  SCR_DamageManagerComponent "{3EBB276D48AFFF41}" {
+   "Additional hit zones" {
+    SCR_DestructibleHitzone Default : "{{ref:Prefabs/Vehicles/Core/Configs/HitZones/VehiclePart_HZ.conf}}" {
+    }
+   }
+  }
+ }
+}

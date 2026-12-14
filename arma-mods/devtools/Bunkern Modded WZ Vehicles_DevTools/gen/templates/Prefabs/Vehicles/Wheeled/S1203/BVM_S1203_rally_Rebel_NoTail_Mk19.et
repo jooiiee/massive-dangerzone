@@ -1,0 +1,39 @@
+Vehicle : "{{ref:Prefabs/Vehicles/Wheeled/S1203/BVM_S1203_rally_Rebel_NoTail.et}}" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "S1203 Rally Rebel No-Tail Mk19"
+    m_Image "{40F8B9A9DE4767AD}UI/Textures/EditorPreviews/Vehicles/Wheeled/BVM_S1203NoTailMk19_UI.edds"
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{607097C321D5128E}" {
+   MaxCumulativeVolume 330000
+   MultiSlots {
+    MultiSlotConfiguration "{6A840E7100000913}" {
+     NumSlots 15
+    }
+    MultiSlotConfiguration "{6A840E7100000921}" {
+     SlotTemplate InventoryStorageSlot BoxesMk19 {
+      Prefab "{{ref:Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et}}"
+     }
+     NumSlots 25
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo BVM_GunnerMG {
+     Offset 0.449 1.3733 2.0549
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/S1203/VehParts/BVM_S1203_MG_Mount_Mk19.et}}"
+    }
+    EntitySlotInfo BVM_GunPlate {
+     Offset 0.449 1.227 2.0139
+     Angles 0 0 0
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/S1203/VehParts/BVM_Prop_GunPlate.et}}"
+     DisablePhysicsInteraction 1
+    }
+   }
+  }
+ }
+}

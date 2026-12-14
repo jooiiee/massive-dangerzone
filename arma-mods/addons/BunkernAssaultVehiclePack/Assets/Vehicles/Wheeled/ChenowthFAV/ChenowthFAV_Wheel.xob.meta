@@ -1,0 +1,57 @@
+MetaFileClass {
+ Name "{71A38084AF3A8F44}Assets/Vehicles/Wheeled/ChenowthFAV/ChenowthFAV_Wheel.xob"
+ Configurations {
+  FBXResourceClass PC {
+   ExportSceneHierarchy 0
+   MaterialAssigns {
+    MaterialAssignClass "{6A9777E6887553E9}" {
+     SourceMaterial "FAV_Frame"
+     AssignedMaterial "{AFA0F75CC8350F71}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Frame.emat"
+    }
+    MaterialAssignClass "{6A9777E6887553AE}" {
+     SourceMaterial "FAV_Tyre"
+     AssignedMaterial "{A42500839C8257ED}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Tyre.emat"
+    }
+   }
+   MeshParams {
+    MeshParam wheel {
+    }
+   }
+   GeometryParams {
+    GeometryParam UCX_wheel {
+     LayerPreset "FireGeo"
+     SurfaceProperties {
+      "{FF2E0B286EC56463}Common/Materials/Game/RubberTire/rubber_tire_8mm_min.gamemat"
+     }
+     Mass 0
+     Margin 0
+    }
+   }
+   Common TXOCommonClass "{6A94F0D0F88C5F55}" : "{0877E7C4BB2B2C9A}Configs/System/ResourceTypes/PC/MeshObjectCommon.conf" {
+   }
+   ApplicationVendor "Blender Foundation"
+   ApplicationName "Blender (stable FBX IO)"
+   ApplicationVersion "4.5.10 LTS"
+  }
+  FBXResourceClass XBOX_ONE : PC {
+   Common TXOCommonClass "{6A94F0D0F88C5ECE}" : "{9D5B6207F7628CE2}Configs/System/ResourceTypes/XBOX_ONE/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass XBOX_SERIES : PC {
+   Common TXOCommonClass "{6A94F0D0F88C5EEE}" : "{DD9F02115C764647}Configs/System/ResourceTypes/XBOX_SERIES/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS4 : PC {
+   Common TXOCommonClass "{6A94F0D0F88C5E83}" : "{53EC476BC921D99A}Configs/System/ResourceTypes/PS4/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass PS5 : PC {
+   Common TXOCommonClass "{6A94F0D0F88C5EA5}" : "{F62AA8E7B8EA9D26}Configs/System/ResourceTypes/PS5/MeshObjectCommon.conf" {
+   }
+  }
+  FBXResourceClass HEADLESS : PC {
+   Common TXOCommonClass "{6A94F0D0F88C5E59}" : "{3A5B3356978039E8}Configs/System/ResourceTypes/HEADLESS/MeshObjectCommon.conf" {
+   }
+  }
+ }
+}

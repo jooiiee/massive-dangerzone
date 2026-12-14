@@ -1,0 +1,73 @@
+MatPBRMulti {
+ Cull none
+ GlobalMCRMap "{346C9A2F92BF3B0E}Assets/Structures/Military/Camps/TentSmallFIA_01/Data/TentSmallFIA_01_MCR.edds"
+ OverlayWhitePower 0.2
+ UVSrcGlobalMaps "UV set 2"
+ MaskMap "{126BFCE6994C2E21}Assets/Structures/Military/Camps/TentSmallFIA_01/Data/TentSmallFIA_01_GLOBAL_MASK.edds"
+ MaskBlueScale 0.5
+ VFXMap "{80ADAE8465524822}Assets/Structures/Military/Camps/TentSmallFIA_01/Data/TentSmallFIA_01_VFX.edds"
+ NormalPower 1.2
+ GlobalNMOMap "{086A69DEB683D83D}Assets/Structures/Military/Camps/TentSmallFIA_01/Data/TentSmallFIA_01_NMO.edds"
+ UVSrcGlobNormal "UV set 2"
+ MudOpacity 0.978
+ MudColor 0.084 0.077 0.067 1
+ MudRoughness 2
+ MudMetalness 0
+ MudBCRMap "{15A4D0147C0F3804}Assets/_SharedData/Plaster/ST_Plaster_Damaged_01_BCR.edds"
+ MudNMOMap "{96EF3CD8C8E643BA}Assets/_SharedData/Dirt/ST_Mud_01_NMO.edds"
+ MudMaskMap "{816ABEBED1A52FF3}Assets/_SharedData/DetailMask/ST_Mud_01_Mask.edds"
+ MudUVTransform MatUVTransform "{55B0A2DB39189013}" {
+  TilingU 7
+  TilingV 7
+ }
+ DirtOpacity 0.57
+ DirtLayerSharpness 2.168
+ DirtColor 0.117 0.097 0.073 1
+ DirtRoughness 2
+ DirtBCRMap "{366028E90066FC57}Assets/_SharedData/Dirt/ST_Dirt_Sand_BCR.edds"
+ DirtMaskMap "{8A50472D717443E4}Assets/_SharedData/DetailMask/ST_Dirt_02_Mask1.edds"
+ DirtUVTransform MatUVTransform "{55B0A2D880E2E082}" {
+  TilingU 12
+  TilingV 12
+ }
+ Enabled_4 1
+ Color_4 0.047 0.045 0.04 1
+ BCR_4 "{AA5CBBA49E90B60B}Assets/_SharedData/Plastic/ST_PlasticCanvas_01_BCR.edds"
+ NMO_4 "{64211A7D764DAF95}Assets/_SharedData/Fabric/ST_Burlap_01_N.edds"
+ MaskOffset_4 0.239
+ Mask_4 "{DE18086A9CA88FBA}Assets/_SharedData/DetailMask/ST_Dirt_04_Mask1.edds"
+ UVTransform_4 MatUVTransform "{5A1E9A55C8EB1024}" {
+  TilingU 15
+  TilingV 15
+ }
+ DetNormal_4 2
+ Roughness_4 2
+ Metalness_4 0
+ Enabled_3 1
+ Color_3 0.397 0.397 0.397 1
+ BCR_3 "{6D8FCF72B491F7C5}Assets/_SharedData/Fabric/ST_Rope_BW_BCR.edds"
+ NMO_3 "{555774E06DE6A55B}Assets/_SharedData/Fabric/ST_Rope_BW_NMO.edds"
+ UVTransform_3 MatUVTransform "{55B0A2E4EE278298}" {
+  TilingU 35
+  TilingV 30
+ }
+ Roughness_3 2.618
+ Metalness_3 0
+ Enabled_2 1
+ Color_2 0.141 0.141 0.141 1
+ BCR_2 "{AA5CBBA49E90B60B}Assets/_SharedData/Plastic/ST_PlasticCanvas_01_BCR.edds"
+ NMO_2 "{086A69DEB683D83D}Assets/Structures/Military/Camps/TentSmallFIA_01/Data/TentSmallFIA_01_NMO.edds"
+ UVTransform_2 MatUVTransform "{55B0A2E5B301C737}" {
+ }
+ Roughness_2 2
+ Color_1 1 1 1 1
+ BCR_1 "{0348C29BB0C137A8}Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentCamo_BCR.edds"
+ NMO_1 "{61DE3875B9DBD343}Assets/_SharedData/Fabric/ST_FabricWrinkles_1m_01_NMO.edds"
+ UVTransform_1 MatUVTransform "{55AE256239315873}" {
+  TilingU 4.2
+  TilingV 4.2
+  Rotation 90
+ }
+ DetNormal_1 0.5
+ Roughness_1 1.515
+}

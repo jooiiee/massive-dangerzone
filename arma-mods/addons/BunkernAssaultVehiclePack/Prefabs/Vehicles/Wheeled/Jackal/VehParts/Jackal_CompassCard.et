@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{F1A1C064BAF41D67}"
+ components {
+  MeshObject "{8C242BF7ABD47351}" {
+   Object "{D2DE8CCCB614ACFA}Assets/Vehicles/Wheeled/Jackal/Jackal_CompassCard.xob"
+  }
+  Hierarchy "{85112E86B717FB38}" {
+  }
+ }
+}

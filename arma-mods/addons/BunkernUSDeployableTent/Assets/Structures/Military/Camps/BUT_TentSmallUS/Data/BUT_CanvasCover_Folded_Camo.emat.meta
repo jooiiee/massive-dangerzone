@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{0B8A269BF0BFCA10}Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_CanvasCover_Folded_Camo.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,14 @@
+SCR_DestructibleEntity : "{CCCEDBEC2D04349D}PrefabsEditable/Auto/Structures/Signs/Forest/FastropeItem.et" {
+ ID "0E34E993C0CEDC6A"
+ components {
+  ActionsManagerComponent "{66903B1A1A924B7A}" {
+   ActionContexts {
+    UserActionContext "{66903B1A1B8F0F4C}" {
+     Position PointInfo "{66903B1A63A3985B}" {
+      Offset -0.09 3.4317 0.18
+     }
+    }
+   }
+  }
+ }
+}

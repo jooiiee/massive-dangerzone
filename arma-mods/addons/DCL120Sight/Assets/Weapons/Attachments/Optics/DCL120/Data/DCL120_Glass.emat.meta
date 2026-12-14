@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{61FE0F38CF159D15}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Glass.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

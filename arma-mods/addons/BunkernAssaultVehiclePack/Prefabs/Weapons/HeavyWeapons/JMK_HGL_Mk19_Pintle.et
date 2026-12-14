@@ -1,0 +1,160 @@
+GenericEntity : "{9CF19D872D4D1C00}Prefabs/Weapons/HeavyWeapons/HMG_M2HB_pintle.et" {
+ ID "476AE74DE20E1061"
+ components {
+  WeaponSoundComponent "{5A8685198A9AEEDD}" {
+   Filenames {
+    "{1A619AD876DD71BE}Sounds/Weapons/Attachments/Underbarrel/M203/Weapons_Attch_Underbarrel_M203_Shot.acp" "{6616B1A0537FC180}Sounds/Vehicles/Wheeled/M151A2/Vehicles_M151A2_Turret.acp" "{EC7E8631CBC17F15}Sounds/Weapons/HeavyWeapons/M2/Weapons_HeavyWeapons_M2_Handling.acp"
+   }
+  }
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{A6505AB7C1F5B78A}Assets/Models/Mk19.xob"
+   Materials {
+    MaterialAssignClass "{4A4B000000000740}" {
+     SourceMaterial "Mk_19_Sight"
+     AssignedMaterial "{8FBC3A6E946F056E}Common/Materials/Default_Transparent.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{4A4B000000000741}" {
+   Slots {
+    EntitySlotInfo FrontSight {
+     PivotID "w_turret_vertical"
+     Prefab "{E0702FB12B8A956E}Prefabs/Weapons/HeavyWeapons/JMK_Mk19_FrontSight.et"
+    }
+   }
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    ItemDisplayName WeaponUIInfo "{5222CB07E1D123E9}" {
+     Name "Mk19"
+     Description "Mk19 Automatic Grenade Launcher"
+    }
+   }
+  }
+  TurretComponent "{6D6D283BE816D8C3}" {
+   components {
+    SightsComponent "{4A4B000000000711}" {
+     SightsPosition PointInfo "{4A4B000000000712}" {
+      PivotID "w_turret_vertical"
+      Offset 0 0.150 -0.539
+     }
+     SightsRanges {
+      SightRangeInfo "{4A4B000000000713}" {
+       Range 0.5 800
+      }
+     }
+     SightsPointFront PointInfo "{4A4B000000000714}" {
+      PivotID "w_turret_vertical"
+      Offset 0 0.1407 0.1185
+     }
+     SightsPointRear PointInfo "{4A4B000000000715}" {
+      PivotID "w_turret_vertical"
+      Offset 0 0.1472 -0.339
+     }
+     ADSTime 0.4
+    }
+   }
+   CameraAdsAttachment PointInfo "{56B4E2BA9BEFA450}" {
+   }
+  }
+  ProcAnimComponent "{506CDB95EAFBAE76}" {
+   Parameters {
+    ProcAnimParams "{506CDB95E8872FA5}" {
+     ResourceName "{F41BA441BB78161D}anims/proc/turret.pap"
+     BoneNames {
+      "w_root" "w_turret_vertical"
+     }
+     SimulationDistance 1000
+     AlwaysSimulateOwner 1
+    }
+    ProcAnimParams "{4A4B000000000730}" {
+     ResourceName "{62DA2E645FA32183}Assets/Weapons/JMK/JMK_Mk19_LeafFold.pap"
+     BoneNames {
+      "w_sight_slider" "w_sight"
+     }
+     SimulationDistance 1000
+     AlwaysSimulateOwner 1
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    SightsComponent "{BB23A637957CFFF8}" {
+     Enabled 1
+     SightsPosition PointInfo "{BB23A63796688E69}" {
+      PivotID "w_turret_vertical"
+      Offset 0 0.150 -0.539
+     }
+     SightsRanges {
+      SightRangeInfo "{61C4D9FE143B3B55}" {
+       Range 0.5 800
+      }
+     }
+     SightsPointFront PointInfo "{61C4D9F6C6D9F543}" {
+      PivotID "w_turret_vertical"
+      Offset 0 0.1407 0.1185
+     }
+     SightsPointRear PointInfo "{61C4D9F6AB70DAAD}" {
+      PivotID "w_turret_vertical"
+      Offset 0 0.1472 -0.339
+     }
+    }
+    WeaponAnimationComponent "{60B4EA76EB15F6E0}" {
+     AnimVariables {
+      AnimationVariable "{6538B75BD5FA5D2C}" {
+       VariableName "AimX"
+       SignalName "AimTurnTurret"
+      }
+      AnimationVariable "{6538B75BD49BD2C4}" {
+       VariableName "AimY"
+       SignalName "AimElevationTurret"
+      }
+      AnimationVariable "{4A4B000000000720}" {
+       VariableName "SightElevation"
+       SignalName "JMK_Mk19LeafSightFolded"
+      }
+     }
+    }
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     components {
+      CaseEjectingEffectComponent "{5122AAD190FCA21D}" {
+       ParticleEffect "{CF2C245B4373FD86}Particles/Weapon/Casing_GrenadeLauncher.ptc"
+      }
+      CaseEjectingEffectComponent "{52D4A6D19FE1F420}" {
+       ParticleEffect "{2062FCAF09834699}Particles/Weapon/Smoke_M203.ptc"
+      }
+      CaseEjectingEffectComponent "{56D2FD459B34A0B8}" {
+       ParticleEffect "{CF2C245B4373FD86}Particles/Weapon/Casing_GrenadeLauncher.ptc"
+      }
+      SCR_MuzzleEffectComponent "{C9B3271BB22CDB68}" {
+       ParticleEffect "{2062FCAF09834699}Particles/Weapon/Smoke_M203.ptc"
+      }
+     }
+     FireModes {
+      BaseFireMode "{B80A64F4A8EF8333}" : "{A512F292D96BCB9F}Prefabs/Weapons/Core/Configs/FireModes/FireMode_Auto.conf" {
+       RoundsPerMinute 325
+      }
+     }
+     MagazineWell JMK_MagazineWellMk19 "{476AE746AB0E8948}" {
+     }
+     UIInfo MuzzleUIInfo "{2FBBA72C906C627E}" {
+      m_sCaliber "40mm HE"
+     }
+     OutOfADSWhileReloading 1
+     MagazinePosition InventoryStorageSlot "{B80A64F4C834E9CB}" {
+      PivotID "w_turret_vertical"
+      Offset -0.2817 -0.1469 0.1155
+      Angles 0 0 17.9
+     }
+     MagazineTemplate "{AAB6A7B10E7C74C6}Prefabs/Weapons/Magazines/JMK_Box_40x53_Mk19_32rnd.et"
+    }
+   }
+   WeaponType GrenadeLauncher
+   UIInfo WeaponUIInfo "{CC3BA6A2C42F09F4}" {
+    Name "MK19"
+    Description "MK19 Automatic Grenade Launcher"
+   }
+  }
+ }
+ scale 1.3
+}

@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "6A840E7100000B02"
+ components {
+  MeshObject "{6A840E7100000B21}" {
+   Object "{6F3FEAE828193F05}Assets/Vehicles/Wheeled/S1203/Compass/BVM_CompassCard.xob"
+  }
+  Hierarchy "{6A840E7100000B22}" {
+  }
+ }
+}

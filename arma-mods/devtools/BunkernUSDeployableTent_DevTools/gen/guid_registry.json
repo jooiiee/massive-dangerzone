@@ -1,0 +1,9 @@
+{
+ "Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_CanvasCover_Folded_Camo.emat": "0B8A269BF0BFCA10",
+ "Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentSmallUS.emat": "FA79FD4B98C246D5",
+ "Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentSmallUS_MLOD.emat": "CC14AD3F20F27CF2",
+ "Configs/EntityCatalog/US/InventoryItems_EntityCatalog_US.conf": "5F7EC52FC40A03E2",
+ "Prefabs/Items/Equipment/Tents/BUT_Tent_Deployable_US.et": "9AC45254C989EC1E",
+ "Prefabs/Systems/DeployableRadios/BUT_DeployableSpawnPointTent_US.et": "14B5D8FE358F1114",
+ "Prefabs/Systems/DeployableRadios/BUT_TentSmallUS_Dst.et": "34058DE180F680FC"
+}

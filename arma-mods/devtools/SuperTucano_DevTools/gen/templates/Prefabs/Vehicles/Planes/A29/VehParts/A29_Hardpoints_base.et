@@ -1,0 +1,333 @@
+Turret : "{{ref:Prefabs/Vehicles/Core/Aircraft_hardpoint_base.et}}" {
+ ID "{{id}}"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{{ref:Assets/Weapons/AircraftWeapons/A29/A29_Hardpoints.xob}}"
+  }
+  SCR_FireModeManagerComponent "{{id}}" {
+   m_aWeaponGroups {
+    SCR_WeaponGroup "{{id}}" {
+     m_sWeaponGroupName "Guns - 2x M3P .50"
+     m_aWeaponsGroupIds {
+      0 1
+     }
+     m_eFireMode SALVO
+    }
+    SCR_WeaponGroup "{{id}}" {
+     m_sWeaponGroupName "Rockets - Hydra 70"
+     m_aWeaponsGroupIds {
+      2 3
+     }
+     m_eFireMode RIPPLE
+     m_aRippleFireQuantities {
+      1 2 4 7 14
+     }
+    }
+    SCR_WeaponGroup "{{id}}" {
+     m_sWeaponGroupName "Bombs - Mk 82"
+     m_aWeaponsGroupIds {
+      4 5
+     }
+     m_eFireMode RIPPLE
+     m_aRippleFireQuantities {
+      1 2
+     }
+    }
+   }
+  }
+  TurretControllerComponent "{51ACD09C61C183E4}" {
+   GetUpdateEventsWhenEmpty 1
+   CanBeOverridden 1
+   UniqueTurretName "A29Hardpoints"
+  }
+  TurretComponent "{61A689C2DC700896}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{{id}}" {
+    signalsSuffix "Turret"
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   useAimingType Weapon
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    Offset -2.53 1.48 1.06
+    DisablePhysicsInteraction 1
+    UpdateReplicationParent 1
+   }
+   WeaponTemplate "{{ref:Prefabs/Weapons/AircraftWeapons/A29/A29_MG_M3P.et}}"
+  }
+  WeaponSlotComponent "{A29A000000000101}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{{id}}" {
+    signalsSuffix "Turret"
+   }
+   AttachType InventoryStorageSlot GunR {
+    Offset 2.53 1.48 1.06
+    DisablePhysicsInteraction 1
+    UpdateReplicationParent 1
+   }
+   WeaponTemplate "{{ref:Prefabs/Weapons/AircraftWeapons/A29/A29_MG_M3P.et}}"
+   WeaponSlotIndex 1
+  }
+  WeaponSlotComponent "{A29A000000000102}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{{id}}" {
+    signalsSuffix "Turret"
+   }
+   AttachType InventoryStorageSlot PylonOuterL {
+    Offset -3.641 1.117 0.121
+    DisablePhysicsInteraction 1
+    UpdateReplicationParent 1
+   }
+   WeaponSlotIndex 2
+  }
+  WeaponSlotComponent "{A29A000000000103}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{{id}}" {
+    signalsSuffix "Turret"
+   }
+   AttachType InventoryStorageSlot PylonOuterR {
+    Offset 3.641 1.117 0.121
+    DisablePhysicsInteraction 1
+    UpdateReplicationParent 1
+   }
+   WeaponSlotIndex 3
+  }
+  WeaponSlotComponent "{A29A000000000104}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{{id}}" {
+    signalsSuffix "Turret"
+   }
+   AttachType InventoryStorageSlot PylonInnerL {
+    Offset -2.585 1.21 0.352
+    DisablePhysicsInteraction 1
+    UpdateReplicationParent 1
+   }
+   WeaponSlotIndex 4
+  }
+  WeaponSlotComponent "{A29A000000000105}" {
+   SignalsSourceAccess SignalsSourceAccessClass "{{id}}" {
+    signalsSuffix "Turret"
+   }
+   AttachType InventoryStorageSlot PylonInnerR {
+    Offset 2.585 1.21 0.352
+    DisablePhysicsInteraction 1
+    UpdateReplicationParent 1
+   }
+   WeaponSlotIndex 5
+  }
+  ActionsManagerComponent "{51ACD09C7181BA0B}" {
+   ActionContexts {
+    UserActionContext "{{id}}" {
+     UIInfo SCR_ActionContextUIInfo "{{id}}" {
+     }
+     ContextName "weapons_panel"
+     Position PointInfo "{{id}}" {
+      Offset 0 2.05 1.25
+     }
+     Radius 0.15
+     Height 0
+     Omnidirectional 0
+     VisibilityAngle 110
+    }
+    UserActionContext "{{id}}" {
+     ContextName "Pylon2"
+     Position PointInfo "{{id}}" {
+      Offset -3.641 1.15 0.121
+     }
+     Radius 0.8
+    }
+    UserActionContext "{{id}}" {
+     ContextName "Pylon3"
+     Position PointInfo "{{id}}" {
+      Offset 3.641 1.15 0.121
+     }
+     Radius 0.8
+    }
+    UserActionContext "{{id}}" {
+     ContextName "Pylon4"
+     Position PointInfo "{{id}}" {
+      Offset -2.585 1.05 0.352
+     }
+     Radius 0.8
+    }
+    UserActionContext "{{id}}" {
+     ContextName "Pylon5"
+     Position PointInfo "{{id}}" {
+      Offset 2.585 1.05 0.352
+     }
+     Radius 0.8
+    }
+    UserActionContext "{{id}}" {
+     ContextName "GunL"
+     Position PointInfo "{{id}}" {
+      Offset -2.53 1.45 1.3
+     }
+     Radius 0.6
+    }
+    UserActionContext "{{id}}" {
+     ContextName "GunR"
+     Position PointInfo "{{id}}" {
+      Offset 2.53 1.45 1.3
+     }
+     Radius 0.6
+    }
+   }
+   additionalActions {
+    SCR_VehicleWeaponGroupSelectAction "{{id}}" {
+     ParentContextList {
+      "weapons_panel"
+     }
+     UIInfo UIInfo "{{id}}" {
+      Name "#AR-UserAction_Helicopter_WeaponStation"
+     }
+     ActionTitle "Select weapon"
+     m_sActionSoundEvent "SOUND_WEAPONS_GROUP"
+    }
+    SCR_VehicleWeaponFireModeSwitchAction "{{id}}" {
+     ParentContextList {
+      "weapons_panel"
+     }
+     UIInfo UIInfo "{{id}}" {
+      Name "#AR-UserAction_Helicopter_FireMode"
+     }
+     ActionTitle "Firemode switch"
+     "Sort Priority" 1
+     m_sActionSoundEvent "SOUND_FIREMODE"
+    }
+    SCR_RippleFireQuantityAction "{{id}}" {
+     ParentContextList {
+      "weapons_panel"
+     }
+     UIInfo UIInfo "{{id}}" {
+      Name "#AR-UserAction_Helicopter_RippleQuantity"
+     }
+     CanAggregate 1
+     "Sort Priority" 3
+     m_bPilotOnly 1
+     m_sActionSoundEvent "SOUND_RIPPLE_QUANTITY"
+    }
+    SCR_RippleFireIntervalAction "{{id}}" {
+     UIInfo UIInfo "{{id}}" {
+      Name "#AR-UserAction_Helicopter_RippleInterval"
+     }
+     Duration -1
+     CanAggregate 1
+     PerformPerFrame 1
+     "Sort Priority" 11
+     "Signal name" "ripple_interval"
+     "Max value" 2000
+     "Min value" 200
+     m_fAdjustmentStep 200
+     m_bManualAdjustment 1
+     m_sMovementSoundEvent "SOUND_RIPPLE_INTERVAL"
+     m_sMovementStopSoundEvent "SOUND_RIPPLE_INTERVAL"
+     m_bPilotOnly 1
+    }
+    SCR_AttachPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/AttachPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon2"
+     }
+     ActionTitle "Attach rocket pod (left)"
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{{id}}" {
+      m_sItemPrefab "{{ref:Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_M260.et}}"
+     }
+     m_iPylonIndex 2
+    }
+    SCR_AttachPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/AttachPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon3"
+     }
+     ActionTitle "Attach rocket pod (right)"
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{{id}}" {
+      m_sItemPrefab "{{ref:Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_M260.et}}"
+     }
+     m_iPylonIndex 3
+    }
+    SCR_AttachPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/AttachPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon4"
+     }
+     ActionTitle "Attach bomb rack (left)"
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{{id}}" {
+      m_sItemPrefab "{{ref:Prefabs/Weapons/AircraftWeapons/A29/BombRack_Mk82.et}}"
+     }
+     m_iPylonIndex 4
+    }
+    SCR_AttachPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/AttachPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon5"
+     }
+     ActionTitle "Attach bomb rack (right)"
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{{id}}" {
+      m_sItemPrefab "{{ref:Prefabs/Weapons/AircraftWeapons/A29/BombRack_Mk82.et}}"
+     }
+     m_iPylonIndex 5
+    }
+    SCR_RefundPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/RefundPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon2"
+     }
+     ActionTitle "Refund pylon 2"
+     m_iPylonIndex 2
+    }
+    SCR_RefundPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/RefundPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon3"
+     }
+     ActionTitle "Refund pylon 3"
+     m_iPylonIndex 3
+    }
+    SCR_RefundPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/RefundPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon4"
+     }
+     ActionTitle "Refund pylon 4"
+     m_iPylonIndex 4
+    }
+    SCR_RefundPylonSupportStationAction "{{id}}" : "{{ref:Prefabs/Vehicles/Helicopters/Mi8MT/VehParts/WeapSystems/RefundPylonAction.conf}}" {
+     ParentContextList {
+      "Pylon5"
+     }
+     ActionTitle "Refund pylon 5"
+     m_iPylonIndex 5
+    }
+    SCR_ResupplyTurretBeltSupportStationAction "{{id}}" {
+     ParentContextList {
+      "GunL"
+     }
+     UIInfo SCR_ActionUIInfo "{{id}}" {
+      Name "#AR-SupportStation_Resupply_Vehicle_Weapon_ActionName"
+      m_sIconName "rearm"
+     }
+     ActionTitle "Rearm left M3P"
+     Duration -0.5
+     CanAggregate 1
+     PerformPerFrame 1
+     m_fLoopActionHoldDuration 0.1
+     m_bLowerWeaponOnUse 1
+     m_iWeaponSlotID 0
+     m_iAddBulletsAmount 25
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{{id}}" {
+      m_sItemPrefab "{{ref:Prefabs/Weapons/Magazines/A29/Box_127x99_M3P_250rnd.et}}"
+     }
+    }
+    SCR_ResupplyTurretBeltSupportStationAction "{{id}}" {
+     ParentContextList {
+      "GunR"
+     }
+     UIInfo SCR_ActionUIInfo "{{id}}" {
+      Name "#AR-SupportStation_Resupply_Vehicle_Weapon_ActionName"
+      m_sIconName "rearm"
+     }
+     ActionTitle "Rearm right M3P"
+     Duration -0.5
+     CanAggregate 1
+     PerformPerFrame 1
+     m_fLoopActionHoldDuration 0.1
+     m_bLowerWeaponOnUse 1
+     m_iWeaponSlotID 1
+     m_iAddBulletsAmount 25
+     m_ResupplyData SCR_ResupplyItemSupportStationData "{{id}}" {
+      m_sItemPrefab "{{ref:Prefabs/Weapons/Magazines/A29/Box_127x99_M3P_250rnd.et}}"
+     }
+    }
+   }
+   AllowCrossHierarchy 1
+  }
+ }
+}

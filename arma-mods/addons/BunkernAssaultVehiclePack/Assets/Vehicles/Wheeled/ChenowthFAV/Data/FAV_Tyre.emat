@@ -1,0 +1,11 @@
+MatPBRBasic {
+ Color 0.08 0.08 0.08 1
+ RoughnessScale 1.3
+ MetalnessScale 0
+ BCRMap "{0236DEFDB2549ADB}Assets/_SharedData/Plastic/ST_PlasticBase_03_BCR.edds"
+ NMOMap "{3AEE656F6B23C845}Assets/_SharedData/Plastic/ST_PlasticBase_03_NMO.edds"
+ GlobalMapsUVTransform MatUVTransform "{DD7E8FB010C4FFAE}" {
+  TilingU 2
+  TilingV 2
+ }
+}

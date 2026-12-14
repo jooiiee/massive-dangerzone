@@ -1,0 +1,12 @@
+{
+ "Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Body.emat": "CE76D96C0FD648EB",
+ "Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Collimator.emat": "5FAAA707F7DEE625",
+ "Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_Glass.emat": "61FE0F38CF159D15",
+ "Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_PrintWhite.emat": "5E517998ACE39155",
+ "Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_PrintYellow.emat": "E2EAE5CD490297EC",
+ "Configs/EntityCatalog/FIA/InventoryItems_EntityCatalog_FIA.conf": "E908001749419691",
+ "Configs/EntityCatalog/US/InventoryItems_EntityCatalog_US.conf": "5F7EC52FC40A03E2",
+ "Configs/EntityCatalog/USSR/InventoryItems_EntityCatalog_USSR.conf": "C53421647C3D0D2E",
+ "Prefabs/Weapons/Attachments/Optics/DCL120/Optic_DCL120.et": "AD19DE381257B85B",
+ "Prefabs/Weapons/Core/Weapon_Base.et": "E1F14DB52DBFBC57"
+}

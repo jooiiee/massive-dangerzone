@@ -1,0 +1,680 @@
+{
+ "scale": 0.31768762791431615,
+ "shift": [
+  -0.043191611766815186,
+  -0.14153540134429932,
+  0.0
+ ],
+ "bones": {
+  "body": {
+   "sk_susp_L01": {
+    "pivot": [
+     -0.8542,
+     0.4493,
+     1.434
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "sk_rot_L01": {
+    "pivot": [
+     -0.8542,
+     0.4493,
+     1.434
+    ],
+    "parent": "sk_susp_L01",
+    "frame": null
+   },
+   "sk_wheel_L01": {
+    "pivot": [
+     -0.8542,
+     0.4493,
+     1.434
+    ],
+    "parent": "sk_rot_L01",
+    "frame": null
+   },
+   "sk_susp_R01": {
+    "pivot": [
+     0.8542,
+     0.4493,
+     1.434
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "sk_rot_R01": {
+    "pivot": [
+     0.8542,
+     0.4493,
+     1.434
+    ],
+    "parent": "sk_susp_R01",
+    "frame": null
+   },
+   "sk_wheel_R01": {
+    "pivot": [
+     0.8542,
+     0.4493,
+     1.434
+    ],
+    "parent": "sk_rot_R01",
+    "frame": null
+   },
+   "sk_susp_L02": {
+    "pivot": [
+     -0.8542,
+     0.4493,
+     -1.434
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "sk_wheel_L02": {
+    "pivot": [
+     -0.8542,
+     0.4493,
+     -1.434
+    ],
+    "parent": "sk_susp_L02",
+    "frame": null
+   },
+   "sk_susp_R02": {
+    "pivot": [
+     0.8542,
+     0.4493,
+     -1.434
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "sk_wheel_R02": {
+    "pivot": [
+     0.8542,
+     0.4493,
+     -1.434
+    ],
+    "parent": "sk_susp_R02",
+    "frame": null
+   },
+   "Socket_turret": {
+    "pivot": [
+     0.0031,
+     1.5348,
+     -0.3912
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_steering_wheel": {
+    "pivot": [
+     -0.1951,
+     1.113,
+     1.0261
+    ],
+    "parent": null,
+    "frame": [
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0.8660254037844386,
+      0.5000000000000001
+     ]
+    ]
+   },
+   "sk_steering_wheel": {
+    "pivot": [
+     -0.1951,
+     1.113,
+     1.0261
+    ],
+    "parent": null,
+    "frame": [
+     [
+      0,
+      0.8660254037844386,
+      0.5000000000000001
+     ],
+     [
+      0,
+      0.5000000000000001,
+      -0.8660254037844386
+     ]
+    ]
+   },
+   "driver_idle": {
+    "pivot": [
+     -0.2411,
+     0.693,
+     0.7561
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "driver_get_in": {
+    "pivot": [
+     -1.25,
+     0.0,
+     0.4561
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "codriver_getin": {
+    "pivot": [
+     1.25,
+     0.0,
+     -0.3912
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "codriver_idle": {
+    "pivot": [
+     1.25,
+     0.0,
+     -0.3912
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "passenger_idle": {
+    "pivot": [
+     0.3,
+     0.708,
+     0.7061
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "Light_Front_L": {
+    "pivot": [
+     -0.53,
+     0.99,
+     2.02
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "Light_Front_R": {
+    "pivot": [
+     0.53,
+     0.99,
+     2.02
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "Indicator_Front_L": {
+    "pivot": [
+     -0.5,
+     0.83,
+     1.93
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "Indicator_Front_R": {
+    "pivot": [
+     0.5,
+     0.83,
+     1.93
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "Light_back_L": {
+    "pivot": [
+     -0.4,
+     1.02,
+     -2.2
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "Light_back_R": {
+    "pivot": [
+     0.42,
+     1.02,
+     -2.2
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_exhaust_L": {
+    "pivot": [
+     -0.57,
+     0.68,
+     -1.95
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_exhaust_R": {
+    "pivot": [
+     0.57,
+     0.68,
+     -1.95
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_handbrake": {
+    "pivot": [
+     -0.5011,
+     0.968,
+     0.9661
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_starter_button": {
+    "pivot": [
+     -0.0111,
+     1.143,
+     1.2561
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_starter_switch": {
+    "pivot": [
+     -0.0111,
+     1.143,
+     1.2561
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_gearshift": {
+    "pivot": [
+     0.0189,
+     1.048,
+     0.9261
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "int_Light_socket": {
+    "pivot": [
+     0.0,
+     1.5048,
+     0.5588
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_dashboard_lights_switch": {
+    "pivot": [
+     -0.0111,
+     1.143,
+     1.2561
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_light_switch": {
+    "pivot": [
+     0.1089,
+     1.143,
+     1.2561
+    ],
+    "parent": null,
+    "frame": null
+   }
+  },
+  "turret": {
+   "v_turret_01": {
+    "pivot": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_gun_01": {
+    "pivot": [
+     0.0003,
+     0.1655,
+     0.694
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "gunner_idle": {
+    "pivot": [
+     -0.3,
+     -0.41,
+     -0.05
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_turret_controler_handle_01": {
+    "pivot": [
+     -0.11,
+     0.07,
+     0.37
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "v_turret_controler_handle_02": {
+    "pivot": [
+     -0.56,
+     0.22,
+     0.15
+    ],
+    "parent": null,
+    "frame": null
+   }
+  },
+  "gun": {
+   "barrel_muzzle": {
+    "pivot": [
+     0.0,
+     0.0,
+     1.1849
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "barrel_chamber": {
+    "pivot": [
+     0.0,
+     0.0,
+     -0.5416
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "slot_magazine": {
+    "pivot": [
+     -0.05,
+     -0.45,
+     -0.1
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "eye": {
+    "pivot": [
+     -0.15,
+     0.08,
+     -0.7416
+    ],
+    "parent": null,
+    "frame": null
+   }
+  },
+  "coax": {
+   "barrel_muzzle": {
+    "pivot": [
+     0.3206,
+     0.2954,
+     0.9311
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "barrel_chamber": {
+    "pivot": [
+     0.3206,
+     0.2954,
+     -0.1916
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "slot_magazine": {
+    "pivot": [
+     0.3206,
+     0.0154,
+     -0.3416
+    ],
+    "parent": null,
+    "frame": null
+   },
+   "eye": {
+    "pivot": [
+     0.3206,
+     0.3754,
+     -0.4416
+    ],
+    "parent": null,
+    "frame": null
+   }
+  }
+ },
+ "points": {
+  "turret_pivot": [
+   0.0031,
+   1.5348,
+   -0.3912
+  ],
+  "trunnion": [
+   0.0034,
+   1.7004,
+   0.3028
+  ],
+  "muzzle": [
+   0.0034,
+   1.7004,
+   1.4877
+  ],
+  "mg_muzzle": [
+   0.324,
+   1.6957,
+   0.9839
+  ],
+  "driver": [
+   -0.2411,
+   0.693,
+   0.7561
+  ],
+  "driver_eye": [
+   -0.2411,
+   1.373,
+   0.8561
+  ],
+  "steering": [
+   -0.1951,
+   1.113,
+   1.0261
+  ],
+  "gunner": [
+   -0.2969,
+   1.1248,
+   -0.4412
+  ],
+  "gunner_eye": [
+   -0.2969,
+   1.8048,
+   -0.3412
+  ],
+  "visor": [
+   -0.2411,
+   1.413,
+   1.0561
+  ],
+  "wheel_L01": [
+   -0.8542,
+   0.4493,
+   1.434
+  ],
+  "wheel_R01": [
+   0.8542,
+   0.4493,
+   1.434
+  ],
+  "wheel_L02": [
+   -0.8542,
+   0.4493,
+   -1.434
+  ],
+  "wheel_R02": [
+   0.8542,
+   0.4493,
+   -1.434
+  ],
+  "handle_01": [
+   -0.1069,
+   1.6048,
+   -0.0212
+  ],
+  "handle_02": [
+   -0.5569,
+   1.7548,
+   -0.2412
+  ],
+  "dash": [
+   -0.0111,
+   1.143,
+   1.2561
+  ],
+  "gear": [
+   0.0189,
+   0.608,
+   0.9761
+  ],
+  "handbrake": [
+   -0.5011,
+   0.608,
+   0.9061
+  ]
+ },
+ "models": {
+  "body": {
+   "colliders": [
+    "UCX_VS_Body_front_slot_lo",
+    "UCX_VS_Body_front_slot_hi",
+    "UCX_VS_Body_front_slot_l",
+    "UCX_VS_Body_front_slot_r",
+    "UCX_VS_Body_mid",
+    "UCX_VS_Body_mid_slot_lo",
+    "UCX_VS_Body_mid_slot_hi",
+    "UCX_VS_Body_mid_slot_l",
+    "UCX_VS_Body_mid_slot_r",
+    "UCX_VS_Body_rear",
+    "UCX_FG_Engine",
+    "UCX_FG_FuelTank_L",
+    "UCX_FG_FuelTank_R",
+    "UCX_FG_Gearbox",
+    "UBX_FG_Battery",
+    "UCX_FG_differential_01",
+    "UCX_FG_differential_02",
+    "UCL_FG_driveshaft_01",
+    "UCL_FG_driveshaft_02",
+    "UCL_FG_driveshaft_03"
+   ]
+  },
+  "turret": {
+   "colliders": [
+    "UCX_turret_wall_0",
+    "UCX_turret_wall_1",
+    "UCX_turret_wall_2",
+    "UCX_turret_wall_3",
+    "UCX_turret_wall_4",
+    "UCX_turret_wall_5",
+    "UCX_turret_wall_6",
+    "UCX_turret_wall_7"
+   ]
+  },
+  "gun": {
+   "colliders": [
+    "UCX_gun"
+   ]
+  },
+  "wheel": {
+   "colliders": [
+    "UCX_wheel"
+   ]
+  }
+ },
+ "wheel_radius": 0.4493,
+ "steering_r": 0.15,
+ "steering_tilt": 60,
+ "clearance": {
+  "driver_eye": {
+   "up": 0.161,
+   "fwd": null,
+   "back": 2.517,
+   "left": 0.339,
+   "right": 0.828,
+   "down": 0.777
+  },
+  "gunner_eye": {
+   "up": null,
+   "fwd": null,
+   "back": 0.552,
+   "left": null,
+   "right": null,
+   "down": 0.243
+  },
+  "steering": {
+   "up": 0.373,
+   "fwd": 0.683,
+   "back": 3.362,
+   "left": 0.477,
+   "right": 0.873,
+   "down": 0.516
+  },
+  "driver_seat": {
+   "up": 0.841,
+   "fwd": 1.332,
+   "back": 3.114,
+   "left": 0.26,
+   "right": 0.749,
+   "down": 0.097
+  }
+ },
+ "iron_sight": {
+  "height": 0.09,
+  "rear": -0.3,
+  "front": 0.6
+ },
+ "floor_z": 0.6079891705513001,
+ "y_bulk": -1.2912339210510253,
+ "model_materials": {
+  "SK222.fbx": [
+   "SK222_Body",
+   "SK222_Dash",
+   "SK222_Interior",
+   "SK222_Metal",
+   "SK222_Seat"
+  ],
+  "SK222_Turret.fbx": [
+   "SK222_Body",
+   "SK222_Interior",
+   "SK222_Metal",
+   "SK222_Seat"
+  ],
+  "SK222_Gun.fbx": [
+   "SK222_Body",
+   "SK222_Metal"
+  ],
+  "SK222_SteeringWheel.fbx": [
+   "SK222_Metal"
+  ],
+  "SK222_Coax.fbx": [
+   "SK222_Metal"
+  ],
+  "SK222_Wheel_L01.fbx": [
+   "SK222_Body"
+  ],
+  "SK222_Wheel_R01.fbx": [
+   "SK222_Body"
+  ],
+  "SK222_Wheel_L02.fbx": [
+   "SK222_Body"
+  ],
+  "SK222_Wheel_R02.fbx": [
+   "SK222_Body"
+  ]
+ }
+}

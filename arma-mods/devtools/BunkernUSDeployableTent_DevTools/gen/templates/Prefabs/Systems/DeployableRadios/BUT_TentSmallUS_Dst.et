@@ -1,0 +1,17 @@
+SCR_BaseDebrisSmallEntity : "{{ref:Prefabs/Systems/DeployableRadios/TentSmallFIA_01_Dst.et}}" {
+ ID "692CC5C590F2282A"
+ components {
+  MeshObject "{692CC5C5896E3FDE}" {
+   Materials {
+    MaterialAssignClass "{{{id}}}" {
+     SourceMaterial "TentSmallFIA_01_US"
+     AssignedMaterial "{{ref:Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentSmallUS.emat}}"
+    }
+    MaterialAssignClass "{{{id}}}" {
+     SourceMaterial "TentSmallFIA_01_MLOD"
+     AssignedMaterial "{{ref:Assets/Structures/Military/Camps/BUT_TentSmallUS/Data/BUT_TentSmallUS_MLOD.emat}}"
+    }
+   }
+  }
+ }
+}

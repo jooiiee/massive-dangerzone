@@ -1,0 +1,19 @@
+GenericEntity : "{{ref:Prefabs/Weapons/HeavyWeapons/HMG_KPVT.et}}" {
+ ID "534B000000000201"
+ components {
+  MeshObject "{CFBAA4B701F95D69}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/SdKfz222/SK222_Gun.xob}}"
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    MuzzleComponent "{50F64C4591CD7AA6}" {
+     MagazinePosition InventoryStorageSlot "{B80A64F4C834E9CB}" {
+      PivotID "slot_magazine"
+      Offset 0 0 0
+     }
+     MagazineTemplate "{{ref:Prefabs/Weapons/Magazines/SKZ_Box_KwK30_150rnd.et}}"
+    }
+   }
+  }
+ }
+}

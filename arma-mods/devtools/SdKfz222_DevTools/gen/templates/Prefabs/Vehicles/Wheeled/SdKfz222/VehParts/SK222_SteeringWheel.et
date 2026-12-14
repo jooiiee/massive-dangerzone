@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "534B000000000101"
+ components {
+  MeshObject "{534B000000000102}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/SdKfz222/SK222_SteeringWheel.xob}}"
+  }
+  Hierarchy "{534B000000000103}" {
+  }
+ }
+}

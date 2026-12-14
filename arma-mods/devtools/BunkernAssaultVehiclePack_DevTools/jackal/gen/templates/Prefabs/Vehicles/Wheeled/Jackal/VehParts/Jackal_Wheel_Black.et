@@ -1,0 +1,13 @@
+GenericEntity : "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Wheel.et}}" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Materials {
+    MaterialAssignClass "{{{id}}}" {
+     SourceMaterial "Jackal_B"
+     AssignedMaterial "{{ref:Assets/Vehicles/Wheeled/Jackal/Data/Jackal_B_Black.emat}}"
+    }
+   }
+  }
+ }
+}

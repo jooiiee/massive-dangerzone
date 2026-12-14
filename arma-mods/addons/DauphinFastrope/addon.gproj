@@ -1,0 +1,14 @@
+GameProject {
+ ID "DauphinFastrope"
+ GUID "349F039FE10FC150"
+ TITLE "AS365 Dauphin Fastroping"
+ Dependencies {
+  "58D0FB3206B6F859" "6A8954E518255852" "668D4E5839894782"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

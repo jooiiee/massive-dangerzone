@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "061FB784FBE272CE"
+ components {
+  MeshObject "{84CAE1BD6BD8E194}" {
+   Object "{DE5A290F62889616}Assets/Vehicles/Planes/A29/A29_Part_airbrake_bone.xob"
+  }
+  Hierarchy "{9A59563205EAA62C}" {
+  }
+ }
+}

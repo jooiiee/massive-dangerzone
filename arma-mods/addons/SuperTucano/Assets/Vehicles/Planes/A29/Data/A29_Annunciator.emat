@@ -1,0 +1,4 @@
+MatPBRBasic {
+ Cull none
+ BCRMap "{5825D2AFBC279270}Assets/Vehicles/Planes/A29/Data/A29_Annunciator_BCR.edds"
+}

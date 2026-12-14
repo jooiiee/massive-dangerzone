@@ -1,0 +1,49 @@
+Vehicle : "{E5B08B3231DE17BA}Prefabs/Vehicles/Wheeled/SdKfz222/SdKfz222_base.et" {
+ ID "BBCBA43A9778AE21"
+ components {
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     m_DefaultOccupantData SCR_DefaultOccupantData "{62F6EC99F0A046DC}" {
+      m_sDefaultOccupantPrefab "{641AD7731E23454B}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_Crew.et"
+     }
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    IconSetName "FIA"
+    m_sFaction "FIA"
+    m_aAutoLabels {
+     FACTION_FIA SIZE_M
+    }
+   }
+  }
+  SCR_UniversalInventoryStorageComponent "{607E9AA3D83AA29D}" {
+   MultiSlots {
+    MultiSlotConfiguration "{534B000000001001}" {
+     SlotTemplate InventoryStorageSlot kpvt {
+      Prefab "{5BBA6652DCEED8E9}Prefabs/Weapons/Magazines/SKZ_Box_KwK30_150rnd.et"
+     }
+     NumSlots 4
+    }
+    MultiSlotConfiguration "{534B000000001002}" {
+     SlotTemplate InventoryStorageSlot pkt {
+      Prefab "{CCA2D8AA04730044}Prefabs/Weapons/Magazines/SKZ_Box_MG34_750rnd.et"
+     }
+     NumSlots 2
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    RegisteringComponentSlotInfo Turret {
+     Prefab "{DE97D34177BE63E2}Prefabs/Vehicles/Wheeled/SdKfz222/VehParts/SK222_Turret_FIA.et"
+    }
+   }
+  }
+  SCR_VehicleFactionAffiliationComponent "{5882CBD9AC741CEC}" {
+   "faction affiliation" "FIA"
+  }
+ }
+}

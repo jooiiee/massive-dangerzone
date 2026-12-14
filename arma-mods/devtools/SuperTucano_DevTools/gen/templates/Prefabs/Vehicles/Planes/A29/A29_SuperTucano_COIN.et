@@ -1,0 +1,68 @@
+Aeroplane : "{{ref:Prefabs/Vehicles/Planes/A29/A29_SuperTucano_base.et}}" {
+ ID "{{id}}"
+ components {
+  RigidBody "{51DAA09FECF52BBF}" {
+   Mass 4360
+  }
+  SCR_BaseCompartmentManagerComponent "{20FB66C5DCB8DF72}" {
+   CompartmentSlots {
+    PilotCompartmentSlot PilotCompartment {
+     AutoConnectToTurret "A29Hardpoints"
+     AutoConnectContextIndices 0x8 0
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "A-29 Super Tucano (COIN)"
+    Description "A-29 Super Tucano in light attack / counter-insurgency configuration: 2x internal 12.7 mm FN M3P (250 rnd each), 2x M260 pods with 7 Hydra 70 HE rockets, 2x Mk 82 500 lb bombs."
+    m_EntityBudgetCost {
+     SCR_EntityBudgetValue "{5EDC86E4AF8908B6}" {
+      m_Value 1500
+     }
+     SCR_EntityBudgetValue "{{id}}" {
+      m_BudgetType RANK_CAPTAIN
+      m_Value 5
+     }
+    }
+   }
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    SCR_WeaponRackSlotInfo A29Hardpoints {
+     MergePhysics 0
+     Prefab "{{ref:Prefabs/Vehicles/Planes/A29/VehParts/A29_Hardpoints_COIN.et}}"
+     RegisterCompartments 1
+     DisablePhysicsInteraction 1
+     m_sDefaultWeapon "{{ref:Prefabs/Vehicles/Planes/A29/VehParts/A29_Hardpoints_COIN.et}}"
+    }
+   }
+  }
+  BaseVehicleNodeComponent "{20FB66C5B2237133}" {
+   components {
+    SCR_BaseHUDComponent "{37C2676694790BC7}" {
+     InfoDisplays {
+      SCR_WeaponInfo_MultiWeaponTurret "{{id}}" {
+       m_LayoutPath "{{ref:UI/layouts/HUD/WeaponInfo/WeaponInfo_MultiWeaponTurret.layout}}"
+       m_aHandlers {
+        SCR_InfoDisplaySlotHandler "{{id}}" {
+         m_bCanUpdate 1
+         m_sSlotName "Slot_WeaponInfo"
+        }
+       }
+       m_sInterfaceSettingName "m_bShowWeaponInfo"
+       m_sTurretSlot "A29Hardpoints"
+       m_aShowQuantityIndicator {
+        RIPPLE
+       }
+       m_FiremodeIconsConfig GroupWeaponFiremode "{{id}}" : "{{ref:Configs/VehicleHUD/VehicleWeaponInfo_GroupWeaponFiremodes.conf}}" {
+       }
+       m_AmmoTypeIcons SCR_AmmoTypeInfoConfig "{{id}}" : "{{ref:Configs/Inventory/ItemHints/MagazineAmmoType.conf}}" {
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

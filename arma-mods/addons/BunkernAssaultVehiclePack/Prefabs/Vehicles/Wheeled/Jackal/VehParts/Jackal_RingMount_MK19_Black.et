@@ -1,0 +1,20 @@
+Turret : "{C0227E309DB293FA}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_RingMount_MK19.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{3A8A8EFCC084C86B}" {
+     SourceMaterial "Jackal_A"
+     AssignedMaterial "{91AB0A3BE0E93182}Assets/Vehicles/Wheeled/Jackal/Data/Jackal_A_Black.emat"
+    }
+   }
+  }
+  SlotManagerComponent "{4A4B000000000401}" {
+   Slots {
+    EntitySlotInfo RingVisual {
+     Prefab "{075004090F2620D5}Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_Ring_Black.et"
+    }
+   }
+  }
+ }
+}

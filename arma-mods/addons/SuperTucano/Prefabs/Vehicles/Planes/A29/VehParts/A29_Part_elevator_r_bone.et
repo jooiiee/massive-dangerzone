@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "A399DB32C7C5C4DD"
+ components {
+  MeshObject "{D5F5270623E92E37}" {
+   Object "{22A88A58D0BFD905}Assets/Vehicles/Planes/A29/A29_Part_elevator_r_bone.xob"
+  }
+  Hierarchy "{3288C7ED7DBAAEC6}" {
+  }
+ }
+}

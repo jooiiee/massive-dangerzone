@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{B9B29DC3E3A32E62}Configs/Weapons/Ammo/JMK_Ammo_40x53_Mk19.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

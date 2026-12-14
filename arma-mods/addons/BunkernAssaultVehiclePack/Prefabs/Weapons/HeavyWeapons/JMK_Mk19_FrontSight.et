@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{317FD35D72D9F9EF}"
+ components {
+  MeshObject "{18B1C9D958AE3723}" {
+   Object "{20399EB82145A548}Assets/Weapons/JMK/JMK_Mk19_FrontSight.xob"
+  }
+  Hierarchy "{76510D48E059AE58}" {
+  }
+ }
+}

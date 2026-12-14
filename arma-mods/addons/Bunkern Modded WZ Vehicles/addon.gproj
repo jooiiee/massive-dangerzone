@@ -1,0 +1,22 @@
+GameProject {
+ ID "BunkernVehicleMods"
+ GUID "6A840E71B978C01D"
+ TITLE "Bunkern Vehicle Mods"
+ Dependencies {
+  "617AC5E57EF1D9E3" "611ABE2F73802440" "58D0FB3206B6F859" "65AD60E204191D37" "629B2BA37EFFD577" "68F0286BB2B783E4" "68F37454AC705E90" "68F6439E04A3E9A1" "56E9F72098FEB393"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}

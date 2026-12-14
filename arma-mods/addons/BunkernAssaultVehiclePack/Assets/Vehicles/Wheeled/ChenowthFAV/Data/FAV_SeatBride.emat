@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{CF992E25ED260487}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_SeatBride_BCR.edds"
+ MetalnessScale 0
+}

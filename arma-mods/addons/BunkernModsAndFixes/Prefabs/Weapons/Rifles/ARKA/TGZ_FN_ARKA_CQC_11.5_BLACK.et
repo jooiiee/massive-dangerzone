@@ -1,0 +1,45 @@
+GenericEntity {
+ ID "CFBAA4B725411E45"
+ components {
+  AFW_BipodControllerComponent "{B3F0000000000001}" {
+   m_sStabilizerBoneName "barrel_chamber.001"
+  }
+  SCR_WeaponAttachmentsStorageComponent "{51F080D5CE45A1A2}" {
+   Attributes SCR_ItemAttributeCollection "{51F080D5C64F12C5}" {
+    CustomAttributes {
+     AimingModifierAttributes "{566C7D15A071B88E}" {
+      DeploymentPoints {
+       PivotPointInfoItem "{5A8ABE3D0B1123A8}" {
+        "Point info" DeploymentPointInfo dp {
+         PivotID "Scene_Root"
+         Offset 0 0.087 0.335
+        }
+        StabilizationSize 0.05 0.12 0.37
+        StabilizationPoints {
+         DeploymentPointInfo bmf_bipod_stabilizer {
+          PivotID "barrel_chamber.001"
+          Offset 0 -0.0512 0.1889
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+  WeaponComponent "{CFBAA4B706BA66E8}" {
+   components {
+    BMF_ExclusiveAttachmentSlotComponent "{B3F0000000000002}" {
+     AttachmentSlot InventoryStorageSlot BMF_Bipod {
+      PivotID "slot_front_grip"
+      Offset 0 -0.03 0
+      InspectionWidgetOffset 0 0.03 0.3072
+     }
+     AttachmentType AFW_AttachmentRISBipod "{B3F0000000000003}" {
+     }
+     ShowInInspection 1
+    }
+   }
+  }
+ }
+}

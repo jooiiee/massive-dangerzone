@@ -1,0 +1,24 @@
+SCR_ChimeraCharacter : "{1C78331E156A3D65}Prefabs/Characters/Factions/OPFOR/USSR_Army/Character_USSR_AT.et" {
+ ID "FE0B61F677735F68"
+ components {
+  SCR_CharacterAnimationComponent "{520EA1D2F659C994}" {
+   LinkingDefault LinkingConfig "{649C9A0C1004D08E}" {
+    MaxVelocityErect 120
+    MaxVelocityCrouch 120
+    MaxVelocityProne 120
+    MaxAccelerationHorizontalErect 15
+    MaxAccelerationHorizontalCrouch 15
+    MaxAccelerationHorizontalProne 15
+    MaxAccelerationUpErect 25
+    MaxAccelerationUpCrouch 25
+    MaxAccelerationUpProne 25
+    MaxAccelerationDownErect 15
+    MaxAccelerationDownCrouch 15
+    MaxAccelerationDownProne 15
+    MaxParentAngleErect 45
+    MaxParentAngleCrouch 45
+    MaxParentAngleProne 45
+   }
+  }
+ }
+}

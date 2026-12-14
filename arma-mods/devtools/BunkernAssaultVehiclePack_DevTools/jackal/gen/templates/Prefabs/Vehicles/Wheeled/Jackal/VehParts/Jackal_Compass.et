@@ -1,0 +1,19 @@
+GenericEntity {
+ ID "{{{id}}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/Jackal/Jackal_CompassHousing.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+  SlotManagerComponent "{4A4B000000000902}" {
+   Slots {
+    EntitySlotInfo Card {
+     Prefab "{{ref:Prefabs/Vehicles/Wheeled/Jackal/VehParts/Jackal_CompassCard.et}}"
+    }
+   }
+  }
+  JMK_CompassComponent "{4A4B000000000901}" {
+  }
+ }
+}

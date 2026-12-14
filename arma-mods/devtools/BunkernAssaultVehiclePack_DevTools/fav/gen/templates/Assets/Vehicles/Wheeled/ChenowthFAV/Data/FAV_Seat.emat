@@ -1,0 +1,11 @@
+MatPBRBasic {
+ Color 0.42 0.45 0.28 1
+ RoughnessScale 1
+ MetalnessScale 0
+ BCRMap "{{ref:Assets/_SharedData/Fabric/ST_Fabric_RoughAligned01_25cm_BCR.edds}}"
+ NMOMap "{{ref:Assets/_SharedData/Fabric/ST_Fabric_RoughAligned01_25cm_NMO.edds}}"
+ GlobalMapsUVTransform MatUVTransform "{{{id}}}" {
+  TilingU 6
+  TilingV 6
+ }
+}

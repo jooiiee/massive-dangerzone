@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{F7BB0509ED0CC433}"
+ components {
+  MeshObject "{FA5C2CAB290235FE}" {
+   Object "{22EAA5108802B344}Assets/Vehicles/Wheeled/ChenowthFAV/FAV_Extinguisher.xob"
+  }
+  Hierarchy "{2EBCCD945761B225}" {
+  }
+ }
+}

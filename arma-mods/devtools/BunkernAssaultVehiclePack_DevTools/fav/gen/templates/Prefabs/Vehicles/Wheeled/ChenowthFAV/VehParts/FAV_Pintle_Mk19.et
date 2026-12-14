@@ -1,0 +1,101 @@
+Turret : "{{ref:Prefabs/Vehicles/Wheeled/UAZ469/VehParts/WeapMounts/UAZ469_weapon_mount_6T5_base.et}}" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Object "{{ref:Assets/Vehicles/Wheeled/ChenowthFAV/FAV_PintleMk19.xob}}"
+  }
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   DoorInfoList {
+    CompartmentDoorReference "{647098CB38083D01}" {
+     AnimDoorIndex 2
+    }
+    CompartmentDoorReference "{647098CEE152C0D4}" {
+     AnimDoorIndex 3
+    }
+   }
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     CompartmentAction SCR_GetInUserAction "{5086CC2CFDD3A05A}" {
+      ParentContextList {
+       "door_l02" "door_r02" "gunner" "default"
+      }
+     }
+     GetOutAction SCR_GetOutAction "{509D56664FF79DDB}" {
+      ParentContextList {
+       "gunner"
+      }
+     }
+     AdditionalActions {
+      SCR_RemoveCasualtyUserAction "{61089D59F48D7BD2}" {
+       ParentContextList {
+        "door_l02" "door_r02" "gunner"
+       }
+      }
+      SCR_RemoveCasualtyUserAction "{5D56867A46DBE769}" {
+       ParentContextList {
+        "gunner"
+       }
+      }
+     }
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      PivotID ""
+      Offset 0 -0.6223 -0.9849
+     }
+     DoorInfoList {
+      0 1
+     }
+     SeatType 1
+     SkipCharacterDoorAnimationsFromSeat 0
+     CharactersCanFallOutOnFlip 1
+     UIInfo SCR_ActionUIInfo "{4641000000000311}" {
+      Name "Mk19"
+     }
+     m_DefaultOccupantData SCR_DefaultOccupantData "{5EA68282D1F94D39}" {
+      m_sDefaultOccupantPrefab "{26A9756790131354}Prefabs/Characters/Factions/BLUFOR/US_Army/Character_US_Rifleman.et"
+     }
+    }
+   }
+  }
+  CompartmentAnimationComponent "{5242E42C7B4B2CEE}" {
+   AnimGraph "{{ref:Assets/Vehicles/Wheeled/S105/workspace/S105.agr}}"
+   AnimInstance "{{ref:Assets/Vehicles/Wheeled/S105/workspace/S105_vehicle.asi}}"
+   AnimInjection AnimationAttachmentInfo "{5242E42C74AC2BF7}" {
+    AnimGraph "{{ref:Assets/Vehicles/Wheeled/S105/workspace/S105.agr}}"
+    AnimInstance "{{ref:Assets/Vehicles/Wheeled/S105/workspace/S105_player.asi}}"
+   }
+  }
+  SCR_TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsHoriz -110 110
+   LimitsVert -25 35
+  }
+  TurretComponent "{609096442AD20C22}" {
+   components {
+    SightsComponent "{609A9358BB1FBBF7}" {
+     SightsPosition PointInfo "{609A9358BA451E13}" {
+      PivotID "v_mount_pitch"
+      Offset 0 0.0712 -0.5765
+     }
+    }
+   }
+   ikTargets {
+    AnimationIKTargetInfo "{609096442AD20C24}" {
+     PositionInfo PointInfo "{609096442AD20C5B}" {
+      PivotID "snap_hand_left_gl"
+     }
+    }
+    AnimationIKTargetInfo "{609096442AD20C59}" {
+     PositionInfo PointInfo "{609096442AD26F85}" {
+      PivotID "snap_hand_right_gl"
+     }
+    }
+   }
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    PivotID "v_mount_pitch"
+    Offset 0 -0.3293 0.031
+   }
+   WeaponTemplate "{{ref:Prefabs/Weapons/HeavyWeapons/JMK_HGL_Mk19_Pintle.et}}"
+  }
+ }
+}

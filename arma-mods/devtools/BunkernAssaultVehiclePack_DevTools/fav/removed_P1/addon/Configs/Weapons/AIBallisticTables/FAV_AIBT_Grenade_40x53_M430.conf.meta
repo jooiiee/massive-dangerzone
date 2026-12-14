@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{8667D500F2060E00}Configs/Weapons/AIBallisticTables/FAV_AIBT_Grenade_40x53_M430.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

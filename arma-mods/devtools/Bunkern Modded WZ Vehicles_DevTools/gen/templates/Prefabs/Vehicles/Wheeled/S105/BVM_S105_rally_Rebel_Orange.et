@@ -1,0 +1,23 @@
+Vehicle : "{{ref:Prefabs/Vehicles/Wheeled/S105/BVM_S105_rally_Rebel.et}}" {
+ ID "BBCBA43A9778AE21"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{65173863D694D0EB}" {
+     SourceMaterial "S105Body_mat"
+     AssignedMaterial "{{ref:Assets/Vehicles/Wheeled/S105/Data/BVM_S105Body_Orange.emat}}"
+    }
+    MaterialAssignClass "{6A840E7100000501}" {
+     SourceMaterial "S105Body_mat_int_FC800CBC7671EDFD"
+     AssignedMaterial "{{ref:Assets/Vehicles/Wheeled/S105/Data/BVM_S105Body_Orange_int.emat}}"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "S105 Rally Rebel (Orange)"
+    m_Image "{8EC2ED022E676A0D}UI/Textures/EditorPreviews/Vehicles/Wheeled/BVM_S105RebelOrange_UI.edds"
+   }
+  }
+ }
+}

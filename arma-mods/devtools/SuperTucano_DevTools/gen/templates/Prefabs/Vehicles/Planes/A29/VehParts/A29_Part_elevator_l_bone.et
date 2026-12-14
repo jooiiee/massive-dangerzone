@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "{{id}}"
+ components {
+  MeshObject "{{{id}}}" {
+   Object "{{ref:Assets/Vehicles/Planes/A29/A29_Part_elevator_l_bone.xob}}"
+  }
+  Hierarchy "{{{id}}}" {
+  }
+ }
+}

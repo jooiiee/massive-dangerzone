@@ -1,0 +1,17 @@
+Turret : "{BA0CD2DF453C2724}Prefabs/Vehicles/Planes/A29/VehParts/A29_Hardpoints_base.et" {
+ ID "FD824D2B43D41C3D"
+ components {
+  WeaponSlotComponent "{A29A000000000102}" {
+   WeaponTemplate "{34061D40BE3AC345}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_M260_Loaded_HE_M229.et"
+  }
+  WeaponSlotComponent "{A29A000000000103}" {
+   WeaponTemplate "{34061D40BE3AC345}Prefabs/Weapons/AircraftWeapons/RocketPods/Pod_M260_Loaded_HE_M229.et"
+  }
+  WeaponSlotComponent "{A29A000000000104}" {
+   WeaponTemplate "{21545A7FFFAEC8CC}Prefabs/Weapons/AircraftWeapons/A29/BombRack_Mk82_Loaded.et"
+  }
+  WeaponSlotComponent "{A29A000000000105}" {
+   WeaponTemplate "{21545A7FFFAEC8CC}Prefabs/Weapons/AircraftWeapons/A29/BombRack_Mk82_Loaded.et"
+  }
+ }
+}

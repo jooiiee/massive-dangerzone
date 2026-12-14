@@ -1,0 +1,4 @@
+MatPBRBasic {
+ BCRMap "{E6322CEBF758DC7C}Assets/Vehicles/Wheeled/ChenowthFAV/Data/FAV_Extinguisher_BCR.edds"
+ MetalnessScale 0.4
+}

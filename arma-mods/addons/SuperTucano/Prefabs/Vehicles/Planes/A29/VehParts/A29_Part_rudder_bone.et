@@ -1,0 +1,10 @@
+GenericEntity {
+ ID "BF949886B450F084"
+ components {
+  MeshObject "{12B0615508BBEE45}" {
+   Object "{70D6A7024A1628C9}Assets/Vehicles/Planes/A29/A29_Part_rudder_bone.xob"
+  }
+  Hierarchy "{4FB573AFA7DEE681}" {
+  }
+ }
+}

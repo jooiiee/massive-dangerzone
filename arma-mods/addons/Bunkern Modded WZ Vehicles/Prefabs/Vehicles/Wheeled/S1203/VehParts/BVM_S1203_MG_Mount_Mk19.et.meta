@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{9502D2B3ACDB4AEE}Prefabs/Vehicles/Wheeled/S1203/VehParts/BVM_S1203_MG_Mount_Mk19.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

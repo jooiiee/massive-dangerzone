@@ -1,0 +1,8 @@
+GenericEntity : "{218531A8F51A30DD}Prefabs/Vehicles/Wheeled/BRDM2/VehParts/Wheels/BRDM2_wheel_R01.et" {
+ ID "4B42E71698F5739C"
+ components {
+  MeshObject "{4B42E716914465B9}" {
+   Object "{54ADD1E9D06C0E39}Assets/Vehicles/Wheeled/SdKfz222/SK222_Wheel_R01.xob"
+  }
+ }
+}

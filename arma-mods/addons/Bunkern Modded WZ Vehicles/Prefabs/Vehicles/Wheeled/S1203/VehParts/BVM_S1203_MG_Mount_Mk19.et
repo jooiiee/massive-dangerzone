@@ -1,0 +1,48 @@
+Turret : "{1E30A4023E7ECA8E}Prefabs/Vehicles/Wheeled/S1203/VehParts/BVM_S1203_MG_Mount_M249.et" {
+ ID "51ACD0965653D003"
+ components {
+  MeshObject "{51ACD09C4E0B7D16}" {
+   Materials {
+    MaterialAssignClass "{6A840E7100000E00}" {
+     SourceMaterial "body_4DCA5160040E0F0D"
+     AssignedMaterial "{8FBC3A6E946F056E}Common/Materials/Default_Transparent.emat"
+    }
+    MaterialAssignClass "{6A840E7100000E01}" {
+     SourceMaterial "welds_3093B434F2900050"
+     AssignedMaterial "{8FBC3A6E946F056E}Common/Materials/Default_Transparent.emat"
+    }
+    MaterialAssignClass "{6A840E7100000E02}" {
+     SourceMaterial "Tripod_6T5"
+     AssignedMaterial "{8FBC3A6E946F056E}Common/Materials/Default_Transparent.emat"
+    }
+    MaterialAssignClass "{6A840E7100000E03}" {
+     SourceMaterial "Color_palette_01_BF1BC94A0DE4398F"
+     AssignedMaterial "{8FBC3A6E946F056E}Common/Materials/Default_Transparent.emat"
+    }
+   }
+  }
+  SCR_BaseCompartmentManagerComponent "{51ACFBB07A14CFA6}" {
+   CompartmentSlots {
+    TurretCompartmentSlot TurretCompartment {
+     PassengerPositionInfo EntitySlotInfo "{B1CB25848A3D93A8}" {
+      PivotID ""
+      Offset 0.001 -0.4733 -0.9549
+     }
+     UIInfo SCR_ActionUIInfo "{6A840E7100000201}" {
+      Name "Mk19"
+     }
+    }
+   }
+  }
+  SCR_TurretControllerComponent "{51ACD09C61C183E4}" {
+   LimitsVert -30 10
+  }
+  WeaponSlotComponent "{51ACD09C6BFEEE6A}" {
+   AttachType InventoryStorageSlot "{0AACE7470E421D82}" {
+    PivotID "v_mount_pitch"
+    Offset 0 -0.2393 0
+   }
+   WeaponTemplate "{45EFE9459DDD56A2}Prefabs/Weapons/HeavyWeapons/JMK_HGL_Mk19_Pintle.et"
+  }
+ }
+}

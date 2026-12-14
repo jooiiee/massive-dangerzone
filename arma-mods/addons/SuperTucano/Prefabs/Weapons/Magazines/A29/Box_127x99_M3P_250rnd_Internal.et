@@ -1,0 +1,8 @@
+GenericEntity : "{44677EEC1AA95DED}Prefabs/Weapons/Magazines/A29/Box_127x99_M3P_250rnd.et" {
+ ID "A7CB8DA1C6FE51DB"
+ components {
+  MeshObject "{CA6BE4D6A23F8EF0}" {
+   Object ""
+  }
+ }
+}

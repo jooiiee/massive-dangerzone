@@ -1,0 +1,77 @@
+Vehicle : "{CBD8C2393BE87581}Prefabs/Vehicles/Core/Helicopter_Base.et" {
+ ID "57DA6675519A417B"
+ components {
+  ICR_FastropeSystem "{68E7221B166E9A45}" {
+   m_fastropeObject "{811D51060F4BB5B2}Prefabs/Props/Core/Fastrope_Hookup_Base.et"
+  }
+  SlotManagerComponent "{55BCE45E438E4CFF}" {
+   Slots {
+    EntitySlotInfo fastropeR_visual {
+     Offset 1.49 -7.7293 2.67
+     Prefab "{3A66F3FBFF9F7159}Prefabs/Props/NHFR/NHFR_FastropeVisual.et"
+    }
+    RegisteringComponentSlotInfo fastropeR {
+     Offset 1.49 -1.5317 2.67
+     MergePhysics 1
+     Prefab "{5834EAF3CF125A83}Prefabs/Props/NHFR/NHFR_Fastrope_R.et"
+     DisablePhysicsInteraction 1
+     RegisterActions 1
+     RegisterDamage 1
+     RegisterCompartments 1
+    }
+   }
+  }
+  ActionsManagerComponent "{C97BE5489221AE18}" {
+   ActionContexts {
+    UserActionContext "{68E7221A42053063}" {
+     ContextName "fastroper"
+     Position PointInfo "{68E7221A70D611F5}" {
+      Offset 1.49 2.6 2.67
+     }
+    }
+    UserActionContext "{68E726F061E6EF96}" {
+     ContextName "fastropel"
+     Position PointInfo "{68E726F061E92070}" {
+      Offset -1.3577 2.6842 3.1274
+     }
+    }
+    UserActionContext "{68E726F03DFE490B}" {
+     ContextName "fries"
+     Position PointInfo "{68E726F0254DECDB}" {
+      Offset -0.006 1.5546 6.7642
+     }
+    }
+   }
+   additionalActions {
+    ICR_DeployRopes "{68E726F0FC905D04}" {
+     ParentContextList {
+      "fastroper"
+     }
+     UIInfo SCR_ActionUIInfo "{68E726F0E3721A57}" {
+     }
+    }
+    ICR_PrepareFRIES "{68E726F083C3FDFF}" {
+     ParentContextList {
+      "fries"
+     }
+     UIInfo SCR_ActionUIInfo "{68E726F08BF5C15B}" {
+     }
+    }
+    ICR_CutRopes "{68E726F0A031B7A7}" {
+     ParentContextList {
+      "fries"
+     }
+     UIInfo SCR_ActionUIInfo "{68E726F0A97EE632}" {
+     }
+    }
+    ICR_RetractFRIES "{68E726F15FD7D2DA}" {
+     ParentContextList {
+      "fries"
+     }
+     UIInfo SCR_ActionUIInfo "{68E726F1475C2B96}" {
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+GenericEntity {
+ ID "6A840E7100000B01"
+ components {
+  MeshObject "{6A840E7100000B11}" {
+   Object "{07AC20A4E17D859E}Assets/Vehicles/Wheeled/S1203/Compass/BVM_CompassHousing.xob"
+  }
+  Hierarchy "{6A840E7100000B12}" {
+  }
+  SlotManagerComponent "{6A840E7100000B13}" {
+   Slots {
+    EntitySlotInfo Card {
+     Prefab "{D1F37A8FD3464797}Prefabs/Vehicles/Wheeled/S1203/VehParts/BVM_CompassCard.et"
+    }
+   }
+  }
+  BVM_CompassComponent "{6A840E7100000B14}" {
+  }
+ }
+}

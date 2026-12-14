@@ -1,0 +1,10 @@
+# A-29: needs the user's input or action
+
+Test screenshots: [A-29 test screenshots](file:///C:/Users/onlin/Documents/My%20Games/ArmaReforgerWorkbench/SuperTucano_DevTools/testprofile/profile/) - `C:\Users\onlin\Documents\My Games\ArmaReforgerWorkbench\SuperTucano_DevTools\testprofile\profile\`
+Review images: [A-29 review images](file:///C:/Users/onlin/Documents/My%20Games/ArmaReforgerWorkbench/SuperTucano_DevTools/review/) - `C:\Users\onlin\Documents\My Games\ArmaReforgerWorkbench\SuperTucano_DevTools\review\`
+
+
+- 2026-10-16: the automated basic-flight test on Aviation Toolkit passes (engine start, take-off, gear and flaps, climb, roll/pitch/yaw response). NEXT is step 8, your manual flight test: say "run now" when you are at the PC and I start the A-29 on the Everon runway with you in the pilot seat (local Workbench build, single-player). Keys: hold R = start, Ctrl+R = stop, Shift/Ctrl = throttle (or the joystick throttle axis), W/S A/D Q/E = stick and rudder, N = gear, F = flaps (0/15/30), Space = brakes, double Space = parking brake (set on a new aircraft). Known and not tuned yet: it needs full back stick to lift off early, top speed is about 387 km/h (target ~350), the airbrake has no drag yet, rudder feels strong at high speed. Please also check the rudder pedal direction (left pedal = yaw left). Still NOT for publishing.
+- Joystick rudder pedals (when we resume): the new binding is corrected so that the left pedal yaws left, with no script reversal. Please confirm with your pedals in the manual test.
+- Flight framework switch (2026-10-14): PFC is stripped out; Aviation Toolkit (Workshop 69B307004DF5C417) is downloaded and the local build depends on it. Archive of the PFC version: [A-29 archive](file:///C:/Users/onlin/Documents/My%20Games/ArmaReforgerWorkbench/SuperTucano_DevTools/archive/) - `C:\Users\onlin\Documents\My Games\ArmaReforgerWorkbench\SuperTucano_DevTools\archive\` - A29_PFC_full_2026-10-14.zip. Plan and progress: `SuperTucano_DevTools\MIGRATION_AVTK.md`.
+- #44 (get-in straight into the seat) is in the local build too; the DEV checks of #39-#44 now wait for the new flight framework.

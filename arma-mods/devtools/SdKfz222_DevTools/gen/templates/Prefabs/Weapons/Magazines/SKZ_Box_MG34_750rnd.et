@@ -1,0 +1,8 @@
+GenericEntity : "{{ref:Prefabs/Weapons/Magazines/Box_762x54_PK_250rnd_4Ball_1Tracer.et}}" {
+ ID "527AEA6AB91238E7"
+ components {
+  MagazineComponent "{CA6BE4D6B4DAFD69}" {
+   MaxAmmo 750
+  }
+ }
+}

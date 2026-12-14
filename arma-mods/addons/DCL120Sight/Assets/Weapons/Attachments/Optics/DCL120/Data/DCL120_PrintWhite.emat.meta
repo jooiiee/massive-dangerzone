@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{5E517998ACE39155}Assets/Weapons/Attachments/Optics/DCL120/Data/DCL120_PrintWhite.emat"
+ Configurations {
+  EMATResourceClass PC {
+  }
+  EMATResourceClass XBOX_ONE : PC {
+  }
+  EMATResourceClass XBOX_SERIES : PC {
+  }
+  EMATResourceClass PS4 : PC {
+  }
+  EMATResourceClass PS5 : PC {
+  }
+  EMATResourceClass HEADLESS : PC {
+  }
+ }
+}

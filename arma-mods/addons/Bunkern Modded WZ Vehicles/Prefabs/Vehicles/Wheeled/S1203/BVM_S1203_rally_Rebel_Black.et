@@ -1,0 +1,21 @@
+Vehicle : "{959CBCC4BC699DD7}Prefabs/Vehicles/Wheeled/S1203/BVM_S1203_rally_Rebel.et" {
+ ID "0000000000000001"
+ components {
+  MeshObject "{51DAA09FEFBFC0E7}" {
+   Materials {
+    MaterialAssignClass "{6A840E7100000601}" {
+     AssignedMaterial "{3EBC093A3C45DF26}Assets/Vehicles/Wheeled/S1203/Data/BVM_S1203Body_Black.emat"
+    }
+    MaterialAssignClass "{6A840E7100000602}" {
+     AssignedMaterial "{98CDCF4E88B09F2A}Assets/Vehicles/Wheeled/S1203/Data/BVM_S1203Body_Black_int.emat"
+    }
+   }
+  }
+  SCR_EditableVehicleComponent "{50DEB7C26B5EB312}" {
+   m_UIInfo SCR_EditableVehicleUIInfo "{5298E609432D192D}" {
+    Name "S1203 Rally Rebel (Black)"
+    m_Image "{E96CFF29AE214275}UI/Textures/EditorPreviews/Vehicles/Wheeled/BVM_S1203RebelBlack_UI.edds"
+   }
+  }
+ }
+}
