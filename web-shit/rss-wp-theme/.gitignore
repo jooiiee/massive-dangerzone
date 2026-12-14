@@ -1,0 +1,3 @@
+# Built theme zips (python tools/build_zip.py)
+dist/
+__pycache__/

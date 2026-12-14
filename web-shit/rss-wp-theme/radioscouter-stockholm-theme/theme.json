@@ -1,0 +1,188 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {
+          "slug": "rss-purple",
+          "color": "#621388",
+          "name": "RadioScouter Lila (Profilfärg)"
+        },
+        {
+          "slug": "rss-rust",
+          "color": "#882813",
+          "name": "Roströd (Komplement)"
+        },
+        {
+          "slug": "rss-green",
+          "color": "#398813",
+          "name": "Scoutgrön (Komplement)"
+        },
+        {
+          "slug": "rss-teal",
+          "color": "#137388",
+          "name": "Petrolblå (Komplement)"
+        },
+        {
+          "slug": "rss-black",
+          "color": "#111111",
+          "name": "Svart"
+        },
+        {
+          "slug": "rss-dark",
+          "color": "#1f2937",
+          "name": "Mörkgrå"
+        },
+        {
+          "slug": "rss-light",
+          "color": "#f9fafb",
+          "name": "Ljusgrå"
+        },
+        {
+          "slug": "rss-white",
+          "color": "#ffffff",
+          "name": "Vit"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "'RSS Rubrik', 'Raleway', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+          "name": "Raleway (Extra Bold - Rubriker)",
+          "slug": "raleway"
+        },
+        {
+          "fontFamily": "'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+          "name": "Roboto (Regular - Grundtypsnitt)",
+          "slug": "roboto"
+        },
+        {
+          "fontFamily": "'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+          "name": "Roboto (Thin - Citat & Kontrast)",
+          "slug": "roboto-thin"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Rubrik 5 (Extra Bold)",
+          "size": "10px",
+          "slug": "rubrik-5"
+        },
+        {
+          "name": "Rubrik 4 (Extra Bold)",
+          "size": "12px",
+          "slug": "rubrik-4"
+        },
+        {
+          "name": "Rubrik 3 / Liten (Extra Bold)",
+          "size": "16px",
+          "slug": "rubrik-3"
+        },
+        {
+          "name": "Normal Brödtext",
+          "size": "16px",
+          "slug": "normal"
+        },
+        {
+          "name": "Rubrik 2 / Mellan",
+          "size": "24px",
+          "slug": "rubrik-2"
+        },
+        {
+          "name": "Undertitel (Roboto Thin)",
+          "size": "24px",
+          "slug": "undertitel"
+        },
+        {
+          "name": "Rubrik 1 (Extra Bold)",
+          "size": "28px",
+          "slug": "rubrik-1"
+        },
+        {
+          "name": "Titel (Extra Bold Stor)",
+          "size": "36px",
+          "slug": "titel"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "840px",
+      "wideSize": "1200px"
+    },
+    "blocks": {
+      "core/image": {
+        "lightbox": {
+          "enabled": true,
+          "allowEditing": true
+        }
+      }
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--rss-white)",
+      "text": "var(--wp--preset--color--rss-black)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--roboto)",
+      "fontSize": "16px",
+      "lineHeight": "1.6"
+    },
+    "elements": {
+      "h1": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--raleway)",
+          "fontWeight": "800",
+          "fontSize": "var(--wp--preset--font-size--rubrik-1)"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--raleway)",
+          "fontWeight": "800",
+          "fontSize": "var(--wp--preset--font-size--rubrik-2)"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--raleway)",
+          "fontWeight": "800",
+          "fontSize": "var(--wp--preset--font-size--rubrik-3)"
+        }
+      },
+      "quote": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--roboto-thin)",
+          "fontWeight": "100"
+        },
+        "border": {
+          "left": {
+            "color": "var(--wp--preset--color--rss-purple)",
+            "width": "4px"
+          }
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var(--wp--preset--color--rss-purple)",
+          "text": "#ffffff"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--raleway)",
+          "fontWeight": "800"
+        },
+        "border": {
+          "radius": "8px"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--rss-purple)"
+        }
+      }
+    }
+  }
+}

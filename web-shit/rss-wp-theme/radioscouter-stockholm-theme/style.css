@@ -1,0 +1,1494 @@
+/*
+Theme Name: RadioScouter Stockholm
+Theme URI: https://radioscouter.se
+Author: Johan Mäki & RadioScouter i Stockholm
+Author URI: https://radioscouter.se
+Description: WordPress-tema för Föreningen RadioScouter i Stockholm - SCØUT, byggt enligt föreningens grafiska profil (v1.1): profilfärgen lila (#621388), komplementfärgerna roströd, scoutgrön och petrolblå, samt typsnitten Raleway Extra Bold och Roboto. Alla texter redigeras under Utseende → Anpassa → RadioScouter-temat.
+Version: 1.7.2
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: radioscouter
+Tags: blog, one-column, custom-menu, featured-images, translation-ready, block-styles, wide-blocks
+*/
+
+/* ==========================================================================
+   1. VARIABLER – GRAFISK PROFIL v1.1 (2025-02-14)
+   ========================================================================== */
+:root {
+	/* Profilfärg och komplementfärger */
+	--rss-purple: #621388;      /* RGB 98, 19, 136   | CMYK 28, 86, 0, 47 */
+	--rss-purple-dark: #450c60;
+	--rss-purple-deep: #2a053c;
+	--rss-purple-tint: #f3e8ff;
+	--rss-rust: #882813;        /* RGB 136, 40, 19   | CMYK 0, 71, 86, 47 */
+	--rss-green: #398813;       /* RGB 57, 136, 19   | CMYK 58, 0, 86, 47 */
+	--rss-teal: #137388;        /* RGB 19, 115, 136  | CMYK 86, 15, 0, 47 */
+
+	/* Neutrala toner */
+	--rss-black: #111111;
+	--rss-charcoal: #222222;
+	--rss-text: #1f2937;
+	--rss-muted: #4b5563;
+	--rss-subtle: #6b7280;
+	--rss-border: #e5e7eb;
+	--rss-border-light: #f3f4f6;
+	--rss-page: #ffffff;
+	--rss-white: #ffffff;
+
+	/* Typsnitt: Roboto regular (bröd), Raleway extra bold (rubriker), Roboto Thin (kontrast/citat) */
+	--font-heading: 'RSS Rubrik', 'Raleway', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	--font-body: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	--font-contrast: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+	/* Rubrikstorlekar från wordmallen (grafiska profilen s. 3) */
+	--size-title: 36px;
+	--size-subtitle: 24px;
+	--size-h1: 28px;
+	--size-h2: 24px;
+	--size-h3: 16px;
+	--size-h4: 12px;
+	--size-h5: 10px;
+	--size-body: 16px;
+	--size-quote: 1.35rem;
+
+	/* Layout */
+	--container-max: 1200px;
+	--content-max: 840px;
+	--gutter: clamp(1rem, 4vw, 1.5rem);
+	--radius-sm: 4px;
+	--radius-md: 8px;
+	--radius-lg: 12px;
+	--shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+	--shadow-md: 0 10px 25px rgba(0, 0, 0, 0.08);
+	--shadow-lg: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   2. BAS & TYPOGRAFI
+   ========================================================================== */
+*, *::before, *::after {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-padding-top: 7rem; /* Ankarlänkar hamnar inte under det fasta sidhuvudet */
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-body);
+	font-weight: 400;
+	font-size: var(--size-body);
+	line-height: 1.6;
+	color: var(--rss-black);
+	background-color: var(--rss-page);
+	-webkit-font-smoothing: antialiased;
+}
+
+img, video {
+	max-width: 100%;
+	height: auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-family: var(--font-heading);
+	font-weight: 800;
+	color: var(--rss-black);
+	line-height: 1.25;
+	margin-top: 1.5em;
+	margin-bottom: 0.6em;
+	letter-spacing: -0.02em;
+}
+
+h1, .rubrik-1 { font-size: var(--size-h1); }
+h2, .rubrik-2 { font-size: var(--size-h2); }
+h3, .rubrik-3 { font-size: var(--size-h3); }
+h4, .rubrik-4 { font-size: var(--size-h4); }
+h5, .rubrik-5 { font-size: var(--size-h5); }
+
+.page-title,
+.entry-title,
+.title-large {
+	font-size: clamp(1.75rem, 4vw, var(--size-title));
+	line-height: 1.2;
+	margin-top: 0;
+}
+
+.subtitle,
+.page-subtitle {
+	font-family: var(--font-contrast);
+	font-size: clamp(1.15rem, 2.5vw, var(--size-subtitle));
+	font-weight: 100;
+	color: var(--rss-muted);
+	line-height: 1.35;
+	margin: 0.5rem 0 0;
+}
+
+/* Kontrast, citat etc: Roboto Thin */
+blockquote,
+.citat,
+.lead-quote {
+	font-family: var(--font-contrast);
+	font-weight: 100;
+	font-style: normal;
+	font-size: var(--size-quote);
+	line-height: 1.5;
+	color: var(--rss-text);
+	border-left: 4px solid var(--rss-purple);
+	padding: 1rem 1.5rem;
+	margin-top: 1.5rem;
+	margin-bottom: 1.5rem;
+	background-color: rgba(98, 19, 136, 0.04);
+	border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+blockquote p:last-child {
+	margin-bottom: 0;
+}
+
+a {
+	color: var(--rss-purple);
+	text-decoration: none;
+	transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+a:hover,
+a:focus {
+	color: var(--rss-purple-dark);
+	text-decoration: underline;
+}
+
+:focus-visible {
+	outline: 3px solid var(--rss-purple);
+	outline-offset: 2px;
+}
+
+.eyebrow {
+	color: var(--rss-purple);
+	font-weight: 800;
+	text-transform: uppercase;
+	font-size: 0.8rem;
+	letter-spacing: 0.05em;
+	margin: 0;
+}
+
+/* ==========================================================================
+   3. TILLGÄNGLIGHET
+   ========================================================================== */
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+.screen-reader-text:focus {
+	background-color: var(--rss-white);
+	border-radius: var(--radius-sm);
+	box-shadow: 0 0 2px 2px rgba(0, 0, 0, 0.6);
+	clip: auto !important;
+	clip-path: none;
+	color: var(--rss-purple);
+	display: block;
+	font-weight: 700;
+	height: auto;
+	left: 6px;
+	padding: 1rem 1.5rem;
+	text-decoration: none;
+	top: 6px;
+	width: auto;
+	z-index: 100000;
+}
+
+/* ==========================================================================
+   4. LAYOUT
+   ========================================================================== */
+.container {
+	width: 100%;
+	max-width: calc(var(--container-max) + 2 * var(--gutter));
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: var(--gutter);
+	padding-right: var(--gutter);
+}
+
+.container--narrow {
+	max-width: calc(var(--content-max) + 2 * var(--gutter));
+}
+
+.site-main {
+	display: block;
+	padding-top: 3rem;
+}
+
+.home .site-main {
+	padding-top: 0;
+}
+
+.page-header {
+	margin-bottom: 2.5rem;
+	padding-bottom: 1.25rem;
+	border-bottom: 2px solid var(--rss-border);
+}
+
+/* ==========================================================================
+   5. KNAPPAR
+   ========================================================================== */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5rem;
+	font-family: var(--font-heading);
+	font-weight: 800;
+	font-size: 0.95rem;
+	line-height: 1.2;
+	padding: 0.75rem 1.5rem;
+	border-radius: var(--radius-md);
+	border: 2px solid transparent;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover,
+.btn:focus {
+	text-decoration: none;
+}
+
+.btn-primary {
+	background-color: var(--rss-purple);
+	color: var(--rss-white);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background-color: var(--rss-purple-dark);
+	color: var(--rss-white);
+	transform: translateY(-1px);
+	box-shadow: 0 4px 12px rgba(98, 19, 136, 0.25);
+}
+
+.btn-green { background-color: var(--rss-green); color: var(--rss-white); }
+.btn-teal  { background-color: var(--rss-teal);  color: var(--rss-white); }
+.btn-rust  { background-color: var(--rss-rust);  color: var(--rss-white); }
+
+.btn-green:hover, .btn-teal:hover, .btn-rust:hover,
+.btn-green:focus, .btn-teal:focus, .btn-rust:focus {
+	color: var(--rss-white);
+	filter: brightness(0.9);
+}
+
+/* På mörk/lila bakgrund */
+.btn-light {
+	background-color: var(--rss-white);
+	color: var(--rss-purple);
+}
+
+.btn-light:hover,
+.btn-light:focus {
+	background-color: var(--rss-purple-tint);
+	color: var(--rss-purple-dark);
+}
+
+.btn-outline-light {
+	border-color: rgba(255, 255, 255, 0.7);
+	color: var(--rss-white);
+}
+
+.btn-outline-light:hover,
+.btn-outline-light:focus {
+	background-color: rgba(255, 255, 255, 0.12);
+	border-color: var(--rss-white);
+	color: var(--rss-white);
+}
+
+/* ==========================================================================
+   6. SIDHUVUD & NAVIGATION (lila på alla sidor)
+   ========================================================================== */
+.site-header {
+	background: var(--rss-purple);
+	color: var(--rss-white);
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* På startsidan går sidhuvudet ihop med toppsektionen. */
+.home .site-header {
+	box-shadow: none;
+}
+
+.site-header :focus-visible {
+	outline-color: var(--rss-white);
+}
+
+.admin-bar .site-header {
+	top: 32px;
+}
+
+@media (max-width: 782px) {
+	.admin-bar .site-header {
+		top: 46px;
+	}
+}
+
+@media (max-width: 600px) {
+	.admin-bar .site-header {
+		top: 0;
+	}
+}
+
+.header-inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+}
+
+.site-branding {
+	display: flex;
+	align-items: center;
+	margin-right: auto;
+}
+
+/* Flagglänk till den engelska sidan (Anpassa → Sidhuvud).
+   Skrivbord: till höger om menyn. Mobil: till vänster om hamburgermenyn. */
+.lang-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 44px;
+	height: 44px;
+	padding: 0 6px;
+	border-radius: var(--radius-sm);
+	text-decoration: none;
+}
+
+.lang-link .flag-icon {
+	display: block;
+	width: 32px;
+	height: 16px;
+	border-radius: 2px;
+	box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6);
+	transition: box-shadow 0.15s ease;
+}
+
+.lang-link:hover .flag-icon,
+.lang-link:focus-visible .flag-icon,
+.lang-link[aria-current="page"] .flag-icon {
+	box-shadow: 0 0 0 2px var(--rss-white);
+}
+
+@media (min-width: 900px) {
+	.primary-navigation { order: 1; }
+	.lang-link          { order: 2; }
+}
+
+@media (max-width: 899px) {
+	.lang-link          { order: 1; }
+	.menu-toggle        { order: 2; }
+	.primary-navigation { order: 3; }
+
+	/* Logotypen/namnet får krympa så att flagga och meny alltid ligger på samma rad. */
+	.site-branding {
+		flex: 1 1 0;
+		min-width: 0;
+	}
+}
+
+.site-logo-link {
+	display: inline-flex;
+	align-items: center;
+	text-decoration: none;
+}
+
+.site-logo-link:hover,
+.site-logo-link:focus {
+	text-decoration: none;
+}
+
+.rss-logo {
+	display: block;
+	height: 52px;
+	width: auto;
+	max-width: 100%;
+}
+
+.site-title {
+	font-family: var(--font-heading);
+	font-weight: 800;
+	font-size: 1.35rem;
+	color: var(--rss-white);
+}
+
+/* Hamburgermeny (mobil) */
+.menu-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	background: transparent;
+	border: 2px solid rgba(255, 255, 255, 0.6);
+	border-radius: var(--radius-md);
+	color: var(--rss-white);
+	cursor: pointer;
+}
+
+.menu-toggle:hover,
+.menu-toggle:focus-visible {
+	border-color: var(--rss-white);
+	background: rgba(255, 255, 255, 0.1);
+}
+
+.menu-toggle-icon,
+.menu-toggle-icon::before,
+.menu-toggle-icon::after {
+	display: block;
+	width: 20px;
+	height: 2px;
+	background: currentColor;
+	border-radius: 2px;
+	transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.menu-toggle-icon {
+	position: relative;
+}
+
+.menu-toggle-icon::before,
+.menu-toggle-icon::after {
+	content: "";
+	position: absolute;
+	left: 0;
+}
+
+.menu-toggle-icon::before { top: -6px; }
+.menu-toggle-icon::after  { top: 6px; }
+
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon {
+	background: transparent;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon::before {
+	transform: translateY(6px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] .menu-toggle-icon::after {
+	transform: translateY(-6px) rotate(-45deg);
+}
+
+/* Menyn (både wp_nav_menu och reservmenyn wp_page_menu) */
+.primary-navigation {
+	display: flex;
+	align-items: center;
+}
+
+.primary-navigation ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.primary-navigation .menu,
+.primary-navigation div.menu > ul {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 1.75rem;
+}
+
+.primary-navigation li {
+	position: relative;
+}
+
+.primary-navigation a {
+	display: inline-block;
+	color: var(--rss-white);
+	font-family: var(--font-heading);
+	font-weight: 800;
+	font-size: 0.95rem;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	padding: 0.5rem 0;
+	border-bottom: 2px solid transparent;
+	text-decoration: none;
+}
+
+.primary-navigation a:hover,
+.primary-navigation a:focus,
+.primary-navigation .current-menu-item > a,
+.primary-navigation .current_page_item > a,
+.primary-navigation .current-menu-ancestor > a,
+.primary-navigation .current_page_ancestor > a {
+	color: var(--rss-white);
+	border-bottom-color: var(--rss-white);
+}
+
+/* Menypunkter med CSS-klassen "knapp" visas som knappar. */
+.primary-navigation .knapp > a {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.5rem 1.1rem;
+	background-color: var(--rss-white);
+	color: var(--rss-purple);
+	border-bottom: 0;
+	border-radius: var(--radius-md);
+	text-transform: none;
+	letter-spacing: 0;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.primary-navigation .knapp > a:hover,
+.primary-navigation .knapp > a:focus,
+.primary-navigation .knapp.current-menu-item > a {
+	background-color: var(--rss-purple-tint);
+	color: var(--rss-purple-dark);
+}
+
+/* Undermenyer – skrivbord */
+@media (min-width: 900px) {
+	.primary-navigation .sub-menu,
+	.primary-navigation .children {
+		position: absolute;
+		top: 100%;
+		left: -1rem;
+		min-width: 220px;
+		padding: 0.5rem 0;
+		background: var(--rss-white);
+		border: 1px solid var(--rss-border);
+		border-radius: var(--radius-md);
+		box-shadow: var(--shadow-md);
+		opacity: 0;
+		visibility: hidden;
+		transform: translateY(6px);
+		transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+		z-index: 10;
+	}
+
+	.primary-navigation li:hover > .sub-menu,
+	.primary-navigation li:focus-within > .sub-menu,
+	.primary-navigation li:hover > .children,
+	.primary-navigation li:focus-within > .children {
+		opacity: 1;
+		visibility: visible;
+		transform: translateY(0);
+	}
+
+	.primary-navigation .sub-menu a,
+	.primary-navigation .children a {
+		display: block;
+		padding: 0.5rem 1rem;
+		color: var(--rss-charcoal);
+		border-bottom: 0;
+		text-transform: none;
+		letter-spacing: 0;
+	}
+
+	.primary-navigation .sub-menu a:hover,
+	.primary-navigation .sub-menu a:focus,
+	.primary-navigation .children a:hover,
+	.primary-navigation .children a:focus {
+		background: var(--rss-border-light);
+		color: var(--rss-purple);
+	}
+
+	.primary-navigation .sub-menu :focus-visible,
+	.primary-navigation .children :focus-visible {
+		outline-color: var(--rss-purple);
+	}
+}
+
+/* Mobil */
+@media (max-width: 899px) {
+	.menu-toggle {
+		display: inline-flex;
+	}
+
+	.no-js .menu-toggle {
+		display: none;
+	}
+
+	.primary-navigation {
+		flex-basis: 100%;
+		flex-direction: column;
+		align-items: stretch;
+		padding: 0.5rem 0 1rem;
+		border-top: 1px solid rgba(255, 255, 255, 0.2);
+	}
+
+	.js .primary-navigation {
+		display: none;
+	}
+
+	.js .primary-navigation.is-open {
+		display: flex;
+	}
+
+	.primary-navigation .menu,
+	.primary-navigation div.menu > ul {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0;
+	}
+
+	.primary-navigation a {
+		display: block;
+		padding: 0.75rem 0;
+	}
+
+	.primary-navigation .sub-menu,
+	.primary-navigation .children {
+		padding-left: 1rem;
+	}
+
+	.primary-navigation .sub-menu a,
+	.primary-navigation .children a {
+		text-transform: none;
+		letter-spacing: 0;
+		font-size: 0.9rem;
+		padding: 0.5rem 0;
+	}
+
+	.primary-navigation .knapp > a {
+		display: inline-flex;
+		margin-top: 0.5rem;
+		padding: 0.6rem 1.1rem;
+	}
+
+	.rss-logo {
+		height: 42px;
+	}
+}
+
+/* ==========================================================================
+   7. STARTSIDA – TOPPSEKTION
+   ========================================================================== */
+.hero-scout {
+	background:
+		radial-gradient(ellipse at 85% 0%, rgba(255, 255, 255, 0.08), transparent 60%),
+		linear-gradient(180deg, var(--rss-purple) 0%, var(--rss-purple-dark) 100%);
+	color: var(--rss-white);
+	padding: 3rem 0 6rem;
+	position: relative;
+	overflow: hidden;
+}
+
+.hero-scout::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+	background-size: 24px 24px;
+	opacity: 0.4;
+}
+
+.hero-inner {
+	position: relative;
+	z-index: 2;
+}
+
+.hero-title {
+	color: var(--rss-white);
+	font-size: clamp(2.25rem, 5vw, 3.75rem);
+	margin-top: 0;
+	margin-bottom: 0.5rem;
+	line-height: 1.1;
+}
+
+.hero-subtitle {
+	font-family: var(--font-contrast);
+	font-weight: 100;
+	font-size: clamp(1.25rem, 2.5vw, 1.85rem);
+	line-height: 1.4;
+	color: var(--rss-purple-tint);
+	margin: 0;
+	max-width: 720px;
+}
+
+/* Samma avstånd till knapparna med eller utan ingress. */
+.hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem;
+	margin-top: 2rem;
+}
+
+.scout-badge-group {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	list-style: none;
+	margin: 0 0 1.5rem;
+	padding: 0;
+}
+
+.scout-badge {
+	display: inline-flex;
+	align-items: center;
+	padding: 0.4rem 0.9rem;
+	border-radius: 9999px;
+	font-size: 0.85rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.03em;
+	background: rgba(255, 255, 255, 0.15);
+	color: var(--rss-white);
+	border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ==========================================================================
+   8. STARTSIDA – INFOKORT
+   ========================================================================== */
+.info-strip {
+	position: relative;
+	z-index: 10;
+	margin-top: -2.5rem;
+	margin-bottom: 1rem;
+}
+
+.info-strip-inner {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 1.5rem;
+	align-items: center;
+	background: var(--rss-white);
+	border: 1px solid var(--rss-border);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-md);
+	padding: 1.5rem 2rem;
+}
+
+.info-card {
+	border-left: 4px solid var(--card-color, var(--rss-purple));
+	padding-left: 1rem;
+}
+
+.info-card p {
+	margin: 0;
+}
+
+.info-card-label {
+	font-size: 0.75rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: var(--card-color, var(--rss-purple));
+}
+
+.info-card-value {
+	font-family: var(--font-heading);
+	font-weight: 800;
+	font-size: 1.5rem;
+	line-height: 1.25;
+}
+
+.info-card-text {
+	font-size: 0.85rem;
+	color: var(--rss-subtle);
+}
+
+.info-card-action .btn {
+	width: 100%;
+}
+
+/* ==========================================================================
+   9. SEKTIONER
+   ========================================================================== */
+.front-news {
+	margin-top: 4rem;
+	margin-bottom: 4rem;
+}
+
+.section-header {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: flex-end;
+	gap: 1rem;
+	margin-bottom: 2rem;
+	padding-bottom: 1rem;
+	border-bottom: 2px solid var(--rss-border);
+}
+
+.section-title {
+	margin: 0.25rem 0 0;
+	font-size: 1.75rem;
+}
+
+.section-link {
+	font-weight: 700;
+	font-size: 0.9rem;
+}
+
+.home .site-main {
+	overflow-x: clip; /* fullbreddsblock får inte ge horisontell rullning */
+}
+
+/* Startsidans eget innehåll: samma vänsterkant som nyheterna. */
+.front-content {
+	margin-top: 3rem;
+}
+
+.front-content .entry-content {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.front-content .entry-content > * {
+	margin-left: 0;
+	margin-right: auto;
+}
+
+.front-content .entry-content > .alignwide {
+	max-width: none;
+}
+
+.front-content .entry-content > .alignfull {
+	max-width: none;
+	margin-left: calc(50% - 50vw);
+	margin-right: calc(50% - 50vw);
+}
+
+.front-content .entry-content > .alignleft {
+	margin-left: 0;
+}
+
+.front-content .entry-content > .alignright {
+	margin-right: 0;
+}
+
+.front-content .entry-content > .aligncenter {
+	margin-left: auto;
+}
+
+/* ==========================================================================
+   10. INLÄGGSKORT
+   ========================================================================== */
+.is-color-purple { --card-color: var(--rss-purple); }
+.is-color-teal   { --card-color: var(--rss-teal); }
+.is-color-green  { --card-color: var(--rss-green); }
+.is-color-rust   { --card-color: var(--rss-rust); }
+
+.post-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+	gap: 2rem;
+}
+
+.post-card {
+	display: flex;
+	flex-direction: column;
+	background: var(--rss-white);
+	border: 1px solid var(--rss-border);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-sm);
+	overflow: hidden;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+	transform: translateY(-4px);
+	box-shadow: var(--shadow-lg);
+}
+
+.post-card-media {
+	display: block;
+}
+
+.post-card-media img {
+	display: block;
+	width: 100%;
+	height: 200px;
+	object-fit: cover;
+}
+
+.post-card-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 160px;
+	padding: 1rem;
+	background: linear-gradient(135deg, var(--rss-purple) 0%, var(--card-color, var(--rss-teal)) 100%);
+	color: var(--rss-white);
+	font-family: var(--font-heading);
+	font-weight: 800;
+	font-size: 1.25rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	text-align: center;
+}
+
+.post-card-placeholder.is-color-purple {
+	background: linear-gradient(135deg, var(--rss-purple) 0%, var(--rss-teal) 100%);
+}
+
+.post-card-content {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	padding: 1.5rem;
+}
+
+.post-category {
+	display: inline-block;
+	align-self: flex-start;
+	font-size: 0.75rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	padding: 0.25rem 0.6rem;
+	border-radius: var(--radius-sm);
+	color: var(--rss-white);
+	background-color: var(--card-color, var(--rss-purple));
+	margin-bottom: 0.75rem;
+}
+
+a.post-category:hover,
+a.post-category:focus {
+	color: var(--rss-white);
+	text-decoration: none;
+	filter: brightness(0.9);
+}
+
+.post-card-title {
+	margin: 0 0 0.5rem;
+	font-size: 1.25rem;
+	line-height: 1.3;
+}
+
+.post-card-title a {
+	color: var(--rss-black);
+}
+
+.post-card-title a:hover,
+.post-card-title a:focus {
+	color: var(--rss-purple);
+}
+
+.post-card-excerpt {
+	flex-grow: 1;
+	color: var(--rss-muted);
+	font-size: 0.95rem;
+	margin-bottom: 1.25rem;
+}
+
+.post-card-excerpt p {
+	margin: 0;
+}
+
+.post-card-meta {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	padding-top: 0.75rem;
+	border-top: 1px solid var(--rss-border-light);
+	font-size: 0.85rem;
+	color: var(--rss-subtle);
+}
+
+.post-card-more {
+	font-weight: 700;
+}
+
+.no-results {
+	max-width: var(--content-max);
+}
+
+/* ==========================================================================
+   11. INLÄGG & SIDOR
+   ========================================================================== */
+.entry-header {
+	margin-bottom: 2rem;
+}
+
+.entry-meta-top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 1rem;
+	font-size: 0.85rem;
+	color: var(--rss-subtle);
+}
+
+.entry-meta-top .post-category {
+	margin-bottom: 0;
+}
+
+.entry-byline {
+	margin: 0;
+	padding-bottom: 1.5rem;
+	border-bottom: 1px solid var(--rss-border);
+	font-size: 0.9rem;
+	color: var(--rss-subtle);
+}
+
+.entry-thumbnail {
+	margin-top: 0;
+	margin-bottom: 2rem;
+}
+
+.entry-thumbnail img {
+	display: block;
+	width: 100%;
+	border-radius: var(--radius-md);
+}
+
+.entry-footer {
+	margin-top: 3rem;
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--rss-border);
+	font-size: 0.9rem;
+	color: var(--rss-subtle);
+}
+
+/* ==========================================================================
+   12. BLOCKINNEHÅLL & WORDPRESS-KLASSER
+   ========================================================================== */
+.entry-content {
+	font-size: 1.05rem;
+	line-height: 1.8;
+	color: var(--rss-text);
+	padding-left: var(--gutter);
+	padding-right: var(--gutter);
+}
+
+.entry-content::after {
+	content: "";
+	display: table;
+	clear: both;
+}
+
+.entry-content > * {
+	max-width: var(--content-max);
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.entry-content > .alignwide {
+	max-width: var(--container-max);
+}
+
+.entry-content > .alignfull {
+	max-width: none;
+	margin-left: calc(-1 * var(--gutter));
+	margin-right: calc(-1 * var(--gutter));
+}
+
+.entry-content > .alignleft {
+	float: left;
+	margin-right: 1.5rem;
+	margin-left: max(0px, calc((100% - var(--content-max)) / 2));
+}
+
+.entry-content > .alignright {
+	float: right;
+	margin-left: 1.5rem;
+	margin-right: max(0px, calc((100% - var(--content-max)) / 2));
+}
+
+.alignleft {
+	float: left;
+	margin-right: 1.5rem;
+}
+
+.alignright {
+	float: right;
+	margin-left: 1.5rem;
+}
+
+.aligncenter {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+}
+
+.wp-caption,
+figure {
+	max-width: 100%;
+}
+
+.wp-caption-text,
+figcaption,
+.wp-element-caption {
+	font-size: 0.85rem;
+	color: var(--rss-subtle);
+	text-align: center;
+	margin-top: 0.5rem;
+}
+
+.sticky .post-card-title::before {
+	content: "★ ";
+	color: var(--rss-purple);
+}
+
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 1rem;
+}
+
+.page-links {
+	clear: both;
+	margin-top: 2rem;
+	font-weight: 700;
+}
+
+/* Media och text: texten linjerar med sidans övriga text och har luft bara mot
+   bilden (WordPress lägger annars 8 % marginal på båda sidor). Block med
+   bakgrundsfärg behåller marginalen så att texten inte går ända ut i kanten. */
+.wp-block-media-text:not(.has-background) > .wp-block-media-text__content {
+	padding-left: 0;
+	padding-right: 0;
+}
+
+.wp-block-media-text:not(.has-background):not(.has-media-on-the-right) > .wp-block-media-text__content {
+	padding-left: 2rem;
+}
+
+.wp-block-media-text:not(.has-background).has-media-on-the-right > .wp-block-media-text__content {
+	padding-right: 2rem;
+}
+
+@media (max-width: 600px) {
+	.wp-block-media-text.is-stacked-on-mobile:not(.has-background) > .wp-block-media-text__content {
+		padding: 1.25rem 0 0;
+	}
+}
+
+/* Förstorad bild vid klick (WordPress "Expandera vid klick", på som standard
+   i theme.json). Mörk bakgrund och vita knappar. WordPress sätter färgerna
+   inline, därför !important. */
+.wp-lightbox-overlay .scrim {
+	background-color: var(--rss-black) !important;
+}
+
+.wp-lightbox-overlay .wp-lightbox-close-button,
+.wp-lightbox-overlay .wp-lightbox-navigation-button {
+	fill: var(--rss-white) !important;
+	color: var(--rss-white);
+}
+
+.wp-lightbox-overlay button:focus-visible {
+	outline: 3px solid var(--rss-white);
+	outline-offset: 2px;
+}
+
+/* ==========================================================================
+   13. SIDNUMRERING & INLÄGGSNAVIGERING
+   ========================================================================== */
+.pagination {
+	margin-top: 3rem;
+}
+
+.pagination .nav-links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.5rem;
+}
+
+.pagination .page-numbers {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.5rem;
+	padding: 0.5rem 0.9rem;
+	border: 1px solid var(--rss-border);
+	border-radius: var(--radius-md);
+	background: var(--rss-white);
+	font-weight: 700;
+	color: var(--rss-charcoal);
+	text-decoration: none;
+}
+
+.pagination a.page-numbers:hover,
+.pagination a.page-numbers:focus {
+	border-color: var(--rss-purple);
+	color: var(--rss-purple);
+}
+
+.pagination .page-numbers.current {
+	background: var(--rss-purple);
+	border-color: var(--rss-purple);
+	color: var(--rss-white);
+}
+
+.pagination .page-numbers.dots {
+	border: 0;
+	background: transparent;
+}
+
+.post-navigation {
+	margin-top: 3rem;
+}
+
+.post-navigation .nav-links {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+	gap: 1rem;
+}
+
+.post-navigation a {
+	display: block;
+	height: 100%;
+	padding: 1rem 1.25rem;
+	background: var(--rss-white);
+	border: 1px solid var(--rss-border);
+	border-radius: var(--radius-md);
+	text-decoration: none;
+}
+
+.post-navigation a:hover,
+.post-navigation a:focus {
+	border-color: var(--rss-purple);
+}
+
+.post-navigation .nav-next {
+	text-align: right;
+}
+
+.post-navigation .nav-label {
+	display: block;
+	font-size: 0.75rem;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: var(--rss-subtle);
+}
+
+.post-navigation .nav-title {
+	display: block;
+	font-family: var(--font-heading);
+	font-weight: 800;
+	color: var(--rss-black);
+}
+
+/* ==========================================================================
+   14. SÖK & 404
+   ========================================================================== */
+.search-form {
+	display: flex;
+	gap: 0.5rem;
+	max-width: 520px;
+	margin-top: 1.5rem;
+}
+
+.search-field {
+	width: 100%;
+	padding: 0.7rem 0.9rem;
+	font: inherit;
+	color: var(--rss-black);
+	background: var(--rss-white);
+	border: 1px solid #d1d5db;
+	border-radius: var(--radius-md);
+}
+
+.search-field:focus {
+	border-color: var(--rss-purple);
+	outline: 2px solid rgba(98, 19, 136, 0.25);
+	outline-offset: 0;
+}
+
+.search-form .search-field {
+	flex: 1;
+}
+
+.search-term {
+	color: var(--rss-purple);
+}
+
+.error-404 {
+	padding-bottom: 2rem;
+}
+
+.error-404-home {
+	margin-top: 2rem;
+}
+
+/* ==========================================================================
+   15. SIDFOT (lila)
+   ========================================================================== */
+.site-footer {
+	background-color: var(--rss-purple);
+	color: rgba(255, 255, 255, 0.85);
+	padding: 4rem 0 2rem;
+	margin-top: 5rem;
+}
+
+.home .site-footer {
+	margin-top: 0;
+}
+
+.site-footer :focus-visible {
+	outline-color: var(--rss-white);
+}
+
+.footer-inner {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 3rem;
+}
+
+.footer-about .site-logo-link {
+	margin-bottom: 1rem;
+}
+
+.footer-about p {
+	font-size: 0.9rem;
+	line-height: 1.6;
+}
+
+.footer-heading {
+	color: var(--rss-white);
+	font-size: 1.1rem;
+	margin-top: 0;
+	margin-bottom: 1.25rem;
+}
+
+.footer-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	font-size: 0.9rem;
+	line-height: 2;
+}
+
+.site-footer strong {
+	color: var(--rss-white);
+}
+
+.site-footer a {
+	color: var(--rss-white);
+	text-decoration: underline;
+	text-decoration-color: rgba(255, 255, 255, 0.45);
+	text-underline-offset: 3px;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+	color: var(--rss-white);
+	text-decoration-color: var(--rss-white);
+}
+
+.site-footer .site-logo-link {
+	text-decoration: none;
+}
+
+/* Sociala medier (Anpassa → Kontakt & sidfot), enfärgade ikoner i vitt */
+.social-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	list-style: none;
+	margin: 1.25rem 0 0;
+	padding: 0;
+}
+
+.site-footer .social-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	border: 2px solid rgba(255, 255, 255, 0.5);
+	border-radius: 50%;
+	color: var(--rss-white);
+	text-decoration: none;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.site-footer .social-link:hover,
+.site-footer .social-link:focus {
+	background-color: rgba(255, 255, 255, 0.15);
+	border-color: var(--rss-white);
+}
+
+.social-link svg {
+	display: block;
+	width: 22px;
+	height: 22px;
+	fill: currentColor;
+}
+
+/* Formaterad text (Anpassa → Kontakt & sidfot → Text i sidfoten) */
+.footer-rich-text {
+	font-size: 0.9rem;
+	line-height: 1.7;
+}
+
+.footer-rich-text > :first-child {
+	margin-top: 0;
+}
+
+.footer-rich-text > :last-child {
+	margin-bottom: 0;
+}
+
+.footer-rich-text h3,
+.footer-rich-text h4 {
+	color: var(--rss-white);
+	font-size: 1.1rem;
+	margin: 0 0 0.75rem;
+}
+
+/* Rubrik 2 ser ut exakt som sidfotens övriga kolumnrubriker. */
+.footer-rich-text h2 {
+	color: var(--rss-white);
+	font-size: 1.1rem;
+	margin: 0 0 1.25rem;
+}
+
+.footer-rich-text p {
+	margin: 0 0 0.75rem;
+}
+
+.footer-rich-text ul,
+.footer-rich-text ol {
+	margin: 0 0 0.75rem;
+	padding-left: 1.2rem;
+}
+
+.footer-bottom {
+	margin-top: 3rem;
+	font-size: 0.85rem;
+}
+
+.footer-bottom p {
+	margin: 0;
+	padding-top: 1.5rem;
+	border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ==========================================================================
+   16. RÖRELSE
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		transition-duration: 0.01ms !important;
+		animation-duration: 0.01ms !important;
+	}
+
+	.post-card:hover,
+	.btn-primary:hover {
+		transform: none;
+	}
+}

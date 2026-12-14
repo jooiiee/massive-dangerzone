@@ -1,0 +1,63 @@
+/*
+ * Självhostade typsnitt enligt grafiska profilen – inga anrop till Google.
+ * Latin-urval (svenska, nordiska och övriga europeiska latinska tecken).
+ *
+ * Roboto 2.137 – Apache License 2.0 (LICENSE-Apache-2.0.txt)
+ * Raleway ExtraBold 4.026 – SIL Open Font License 1.1 (OFL.txt). Omdöpt till
+ * "RSS Rubrik" eftersom namnet Raleway är reserverat för oförändrade filer.
+ */
+@font-face {
+	font-family: 'RSS Rubrik';
+	font-style: normal;
+	font-weight: 800;
+	font-display: swap;
+	src: url('rss-rubrik-800.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 100;
+	font-display: swap;
+	src: url('roboto-100.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 100;
+	font-display: swap;
+	src: url('roboto-100-italic.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url('roboto-400.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 400;
+	font-display: swap;
+	src: url('roboto-400-italic.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url('roboto-700.woff') format('woff');
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: italic;
+	font-weight: 700;
+	font-display: swap;
+	src: url('roboto-700-italic.woff') format('woff');
+}
