@@ -1,0 +1,4 @@
+# Keep Windows line endings in the repo itself, so raw downloads from GitHub work
+bf2/*.cmd -text
+# Linux scripts must keep LF
+bf2/*.sh text eol=lf
