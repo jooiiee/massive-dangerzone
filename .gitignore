@@ -1,1 +1,8 @@
 Herm....
+
+# Syncthing and Claude Code folders
+.stfolder/
+.claude/
+
+# Holds the WISP API token and access key
+/web-shit/games.jooiiee.se/www/HetrixWispStatusProxy/config.php

@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply bg-white text-black antialiased overflow-x-hidden;
+  font-family: var(--font-sans);
+}
+
+* {
+  @apply transition-colors duration-200;
+  -webkit-tap-highlight-color: transparent;
+}

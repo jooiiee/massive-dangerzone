@@ -1,0 +1,6 @@
+{
+  "name": "FruktSamtal",
+  "description": "En jätteenkel videochatt för äldre med fruktiga namn.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server Mod List</title>
+<style>
+  /* Same look as the workshop search: dark, orange glow, translucent panels */
+  :root {
+    color-scheme: dark;
+    --panel: rgba(0, 0, 0, 0.25); --text: #ffffff; --muted: #a8a29e; --border: rgba(255, 255, 255, 0.05);
+    --border-strong: rgba(255, 255, 255, 0.12); --shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    --accent: #F04A0C; --accent-text: #ffffff; --field: rgba(0, 0, 0, 0.35);
+    --ok: #7fc48a; --fix: #8ab4ec; --warn: #e2b04a; --error: #f08b84; --info: #a8a29e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; color: var(--text);
+         font: 14px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif;
+         background: radial-gradient(circle at 50% 30%, #3a1a0f 0%, #121418 70%) fixed #121418; }
+  main { max-width: 1500px; margin: 0 auto; padding: 32px 16px; }
+  .logo-link { display: block; width: 100%; max-width: 320px; margin: 0 auto 24px; line-height: 0; border-radius: 12px; }
+  .logo { display: block; width: 100%; height: auto;
+          border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); transition: filter .2s ease; }
+  .logo-link:hover .logo { filter: brightness(1.15); }
+  h1 { margin: 0 0 8px; padding: 16px 12px; text-align: center;
+       background: var(--panel); border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--shadow);
+       font-weight: 700; font-size: clamp(1.2rem, 4.5vw, 1.8rem); line-height: 1.15; letter-spacing: 0.02em;
+       color: var(--accent); }
+  .sub { color: var(--muted); margin: 0 0 20px; text-align: center; }
+  code { color: var(--accent); }
+  .actions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .actions button { text-align: left; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border);
+                    background: var(--panel); color: var(--text); cursor: pointer; font: inherit;
+                    box-shadow: var(--shadow); transition: border-color .15s, background-color .15s; }
+  .actions button:hover { border-color: var(--accent); background: rgba(240, 74, 12, 0.08); }
+  .actions button b { display: block; font-size: 15px; }
+  .actions button span { color: var(--muted); font-size: 12.5px; }
+  .actions button .num { display: inline-block; min-width: 22px; height: 22px; line-height: 22px; text-align: center;
+                         border-radius: 11px; background: var(--accent); color: var(--accent-text); margin-right: 6px;
+                         font-size: 13px; }
+  .actions button:disabled { opacity: .5; cursor: wait; }
+  .opts { margin: 12px 0 14px; color: var(--muted); font-size: 13px; display: flex; gap: 18px; flex-wrap: wrap; }
+  .opts input { accent-color: var(--accent); }
+  #report { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px;
+            box-shadow: var(--shadow);
+            margin-bottom: 14px; min-height: 40px; max-height: 260px; overflow: auto; font-size: 13px; }
+  #report div { padding: 2px 0 2px 64px; text-indent: -64px; }
+  #report .tag { display: inline-block; width: 58px; text-indent: 0; font-weight: 600; margin-right: 6px;
+                 font-size: 11.5px; text-transform: uppercase; letter-spacing: .03em; }
+  .l-ok .tag { color: var(--ok); } .l-fix .tag { color: var(--fix); } .l-warn .tag { color: var(--warn); }
+  .l-error .tag { color: var(--error); } .l-info .tag { color: var(--info); }
+  .l-error { color: var(--error); }
+  .panes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pane { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+          box-shadow: var(--shadow); display: flex; flex-direction: column; min-width: 0; }
+  .pane header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  .pane header h2 { font-size: 15px; margin: 0 auto 0 0; color: var(--accent); }
+  .pane header small { color: var(--muted); }
+  .tool { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border-strong); background: var(--field);
+          color: var(--text); cursor: pointer; font: inherit; font-size: 13px; transition: border-color .15s, background-color .15s; }
+  .tool:hover { border-color: var(--accent); background: rgba(240, 74, 12, 0.12); }
+  textarea { width: 100%; height: 62vh; min-height: 300px; resize: vertical; background: var(--field); color: var(--text);
+             border: 1px solid var(--border-strong); border-radius: 10px; padding: 10px;
+             font: 12.5px/1.4 Consolas, "Cascadia Mono", monospace; white-space: pre; overflow: auto; tab-size: 4; }
+  textarea:focus { outline: none; border-color: var(--accent); }
+  textarea.drop { border-color: var(--accent); outline: 2px dashed var(--accent); }
+  ::selection { background: rgba(240, 74, 12, 0.45); }
+  @media (max-width: 900px) {
+    .actions { grid-template-columns: 1fr 1fr; }
+    .panes { grid-template-columns: 1fr; }
+    textarea { height: 40vh; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a href="https://games.jooiiee.se/" class="logo-link" title="Back to games.jooiiee.se">
+    <img src="logo.png" alt="games.jooiiee.se" class="logo">
+  </a>
+  <h1>Server Mod List</h1>
+  <p class="sub">Paste or open a server <code>config.json</code> or a mod table, then press a button.
+    Your file stays in your browser - only mod IDs are sent, to look them up on the Workshop.</p>
+
+  <div class="actions">
+    <button data-fn="validate"><b><span class="num">1</span>Validate config</b>
+      <span>Checks brackets, quotes and commas. Comma mistakes are fixed.</span></button>
+    <button data-fn="toCsv"><b><span class="num">2</span>Config → CSV</b>
+      <span>Mods block to a two-column table (Mod ID, Mod Name).</span></button>
+    <button data-fn="toJson"><b><span class="num">3</span>CSV → Config</b>
+      <span>Table, IDs or Workshop links to a mods block. Missing names are looked up.</span></button>
+    <button data-fn="tree"><b><span class="num">4</span>Dependency tree</b>
+      <span>Looks up every mod on the Workshop and shows what pulls in what.</span></button>
+  </div>
+  <div class="opts">
+    <label><input type="checkbox" id="fresh"> Fresh Workshop lookup (ignore the server's 6-hour cache)</label>
+  </div>
+
+  <div id="report"><div class="l-info"><span class="tag">info</span>Results and fixes show up here.</div></div>
+
+  <div class="panes">
+    <section class="pane">
+      <header>
+        <h2>Input</h2><small id="inName"></small>
+        <button class="tool" id="open">Open file…</button>
+        <button class="tool" id="clear">Clear</button>
+        <input type="file" id="file" accept=".json,.csv,.txt,.tsv,.conf" hidden>
+      </header>
+      <textarea id="input" spellcheck="false" placeholder="Paste config.json, a CSV, or drop a file here"></textarea>
+    </section>
+    <section class="pane">
+      <header>
+        <h2>Output</h2>
+        <button class="tool" id="copy">Copy</button>
+        <button class="tool" id="save">Save…</button>
+        <button class="tool" id="toInput">Use as input</button>
+      </header>
+      <textarea id="output" spellcheck="false" readonly></textarea>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+/* ============================================================== JSON checking / fixing
+   A small JSON parser that walks the tokens. Trailing commas and missing commas are fixed,
+   everything else (quotes, brackets, colons) is reported with its line number. */
+
+const WORKSHOP = "https://reforger.armaplatform.com/workshop/";
+const ID_IN_TEXT = /(?<![0-9A-Fa-f])([0-9A-Fa-f]{16})(?![0-9A-Fa-f])/;
+const VERSION_RE = /^\d+(\.\d+)+$/;
+const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
+
+function lineText(text, line) {
+  const lines = text.split("\n");
+  return line > 0 && line <= lines.length ? lines[line - 1].trim() : "";
+}
+
+function tokenize(text, msgs) {
+  const toks = [], n = text.length, WORD = /[^\s{}\[\]:,"]+/y;
+  const NUM_LIT = /^(-?\d+(\.\d+)?([eE][+-]?\d+)?|true|false|null)$/;
+  let i = 0, line = 1;
+  while (i < n) {
+    const c = text[i];
+    if (c === "\n") { line++; i++; }
+    else if (/\s/.test(c) || c === "﻿") i++;
+    else if ("{}[]:,".includes(c)) { toks.push({ kind: c, val: c, start: i, end: i + 1, line }); i++; }
+    else if (c === '"') {
+      let j = i + 1;
+      while (j < n && text[j] !== '"' && text[j] !== "\n")
+        j += text[j] === "\\" && j + 1 < n && text[j + 1] !== "\n" ? 2 : 1;
+      if (j >= n || text[j] !== '"') {
+        msgs.push(["error", `Line ${line}: a closing quote " is missing:   ${lineText(text, line)}`]);
+        toks.push({ kind: "str", val: text.slice(i + 1, j), start: i, end: j, line });
+        i = j;
+        continue;
+      }
+      const raw = text.slice(i, j + 1);
+      let val;
+      try { val = JSON.parse(raw); }
+      catch (e) { val = raw.slice(1, -1); msgs.push(["error", `Line ${line}: bad backslash escape in ${raw}`]); }
+      toks.push({ kind: "str", val, start: i, end: j + 1, line });
+      i = j + 1;
+    } else {
+      WORD.lastIndex = i;
+      const word = WORD.exec(text)[0];
+      if (NUM_LIT.test(word)) toks.push({ kind: "lit", val: word, start: i, end: i + word.length, line });
+      else {
+        msgs.push(["error", `Line ${line}: unexpected text '${word}' - missing quotes?   ${lineText(text, line)}`]);
+        toks.push({ kind: "bad", val: word, start: i, end: i + word.length, line });
+      }
+      i += word.length;
+    }
+  }
+  return toks;
+}
+
+/* Name of the mod just before token idx ("name": "X"), for readable messages. */
+function modHint(toks, idx) {
+  for (let k = Math.min(idx, toks.length - 1); k >= Math.max(idx - 12, 2); k--) {
+    if (toks[k].kind === "str" && toks[k - 1].kind === ":" && toks[k - 2].kind === "str" && toks[k - 2].val === "name")
+      return toks[k].val;
+  }
+  return null;
+}
+
+function checkStructure(text) {
+  const msgs = [];
+  const toks = tokenize(text, msgs);
+  let fatal = msgs.some((m) => m[0] === "error"), broke = false;
+  const fixes = [];                              // [position, "del" | "ins"]
+  const stack = [];                              // {tok, state, keys}
+  const top = { state: "value", lastEnd: null, lastComma: null };
+
+  const about = (idx) => { const nm = modHint(toks, idx); return nm ? ` (after "${nm}")` : ""; };
+  const valueDone = (t) => {
+    top.lastEnd = [t.end, t.line];
+    if (stack.length) stack[stack.length - 1].state = "after"; else top.state = "done";
+  };
+  const takeValue = (t) => {
+    if (t.kind === "{" || t.kind === "[") stack.push({ tok: t, state: "first", keys: new Set() });
+    else valueDone(t);
+  };
+  const keySeen = (frame, t) => {
+    if (frame.keys.has(t.val))
+      msgs.push(["warn", `Line ${t.line}: the key "${t.val}" appears twice in the same block - the server only uses the last one.`]);
+    frame.keys.add(t.val);
+  };
+  const missingComma = (idx) => {
+    const [pos, line] = top.lastEnd;
+    fixes.push([pos, "ins"]);
+    const where = toks[idx - 1].kind === "}" ? about(idx - 1) + "." : ` at the end of   ${lineText(text, line)}`;
+    msgs.push(["fix", `Line ${line}: added a missing comma${where}`]);
+  };
+  const trailingComma = (idx, t) => {
+    const c = top.lastComma;
+    fixes.push([c.start, "del"]);
+    msgs.push(["fix", `Line ${c.line}: removed the comma after the last item in the ${t.kind === "]" ? "list" : "block"}${about(idx - 2)}.`]);
+  };
+
+  for (let idx = 0; idx < toks.length; idx++) {
+    const t = toks[idx], k = t.kind;
+    const isValue = ["{", "[", "str", "lit", "bad"].includes(k);
+    if (!stack.length) {
+      if (top.state === "value" && isValue) { takeValue(t); continue; }
+      msgs.push(["error", top.state === "done"
+        ? `Line ${t.line}: extra text after the file's last closing bracket:   ${lineText(text, t.line)}`
+        : `Line ${t.line}: the file must start with {`]);
+      fatal = broke = true;
+      break;
+    }
+    const frame = stack[stack.length - 1], opener = frame.tok, state = frame.state;
+    let handled = true;
+    if (opener.kind === "{") {
+      if (state === "first" || state === "key") {
+        if (k === "str") { keySeen(frame, t); frame.state = "colon"; }
+        else if (k === "}") { if (state === "key") trailingComma(idx, t); stack.pop(); valueDone(t); }
+        else handled = false;
+      } else if (state === "colon") {
+        if (k === ":") frame.state = "value";
+        else {
+          msgs.push(["error", `Line ${t.line}: a colon : is missing after "${toks[idx - 1].val}".`]);
+          fatal = broke = true;
+          break;
+        }
+      } else if (state === "value") {
+        if (isValue) takeValue(t); else handled = false;
+      } else {                                   // after a value
+        if (k === ",") { frame.state = "key"; top.lastComma = t; }
+        else if (k === "}") { stack.pop(); valueDone(t); }
+        else if (k === "str") { missingComma(idx); keySeen(frame, t); frame.state = "colon"; }
+        else handled = false;
+      }
+    } else {                                     // inside [ ]
+      if (state === "first" || state === "val") {
+        if (isValue) takeValue(t);
+        else if (k === "]") { if (state === "val") trailingComma(idx, t); stack.pop(); valueDone(t); }
+        else handled = false;
+      } else {                                   // after a value
+        if (k === ",") { frame.state = "val"; top.lastComma = t; }
+        else if (k === "]") { stack.pop(); valueDone(t); }
+        else if (isValue) { missingComma(idx); takeValue(t); }
+        else handled = false;
+      }
+    }
+    if (!handled) {
+      const want = opener.kind === "{" ? "}" : "]";
+      if (k === "]" || k === "}")
+        msgs.push(["error", `Line ${t.line}: found '${k}' but the '${opener.kind}' opened on line ${opener.line} is still open - ` +
+                            `a '${want}' is missing there, or this '${k}' is one too many.`]);
+      else if (k === ",")
+        msgs.push(["error", `Line ${t.line}: unexpected comma (two commas in a row?):   ${lineText(text, t.line)}`]);
+      else
+        msgs.push(["error", `Line ${t.line}: unexpected '${t.val}':   ${lineText(text, t.line)}   - probably the '${want}' ` +
+                            `that closes the '${opener.kind}' from line ${opener.line} is missing just before this line.`]);
+      fatal = broke = true;
+      break;
+    }
+  }
+  if (!broke) {
+    if (stack.length) {
+      const o = stack[stack.length - 1].tok, want = o.kind === "{" ? "}" : "]";
+      msgs.push(["error", `Line ${o.line}: this '${o.kind}' is never closed - a '${want}' is missing ` +
+                          `(file ends while ${stack.length} bracket(s) are open).`]);
+      fatal = true;
+    } else if (top.state === "value") {
+      msgs.push(["error", "The input is empty."]);
+      fatal = true;
+    }
+  }
+
+  let fixed = text;
+  for (const [pos, kind] of fixes.sort((a, b) => b[0] - a[0]))
+    fixed = kind === "ins" ? fixed.slice(0, pos) + "," + fixed.slice(pos) : fixed.slice(0, pos) + fixed.slice(pos + 1);
+  return { fixed, msgs, fatal };
+}
+
+/* Check + fix any input: a full config, a '"mods": [...]' block or a bare [...] list. */
+function analyse(text) {
+  const body = text.trim();
+  const wrapped = body.startsWith('"');
+  let work = text, hadComma = false;
+  if (wrapped) {
+    hadComma = body.endsWith(",");
+    work = "{" + (hadComma ? body.slice(0, -1) : body) + "}";
+  }
+  let { fixed, msgs, fatal } = checkStructure(work);
+  let data = null;
+  if (!fatal) {
+    try { data = JSON.parse(fixed); }
+    catch (e) { msgs.push(["error", `Still not valid JSON: ${e.message}`]); fatal = true; }
+  }
+  if (wrapped) fixed = fixed.slice(1, -1) + (hadComma ? "," : "");
+  return { fixed, msgs, data, fatal };
+}
+
+function findMods(data) {
+  if (isObj(data)) {
+    if (isObj(data.game) && "mods" in data.game) return data.game.mods;
+    if ("mods" in data) return data.mods;
+  }
+  return Array.isArray(data) ? data : null;
+}
+
+/* Fallback when the file is too broken to parse: pick modId/name pairs per {...} chunk. */
+function modsByPattern(text) {
+  const out = [];
+  for (const chunk of text.split(/[{}]/)) {
+    const id = chunk.match(/"modId"\s*:\s*"([^"\n]*)"?/);
+    if (!id) continue;
+    const name = chunk.match(/"name"\s*:\s*"([^"\n]*)"?/), ver = chunk.match(/"version"\s*:\s*"([^"\n]*)"?/);
+    const m = { modId: id[1], name: name ? name[1] : "" };
+    if (ver) m.version = ver[1];
+    out.push(m);
+  }
+  return out;
+}
+
+function getMods(text, msgs) {
+  const res = analyse(text);
+  let mods = res.fatal ? null : findMods(res.data);
+  if (mods == null && text.includes('"modId"')) {
+    mods = modsByPattern(text);
+    msgs.push(...res.msgs.filter((m) => m[0] === "error" || m[0] === "fix"));
+    msgs.push(["warn", `The file has errors (see above), so the ${mods.length} mods were picked out by pattern. ` +
+                       "Run 1 Validate to fix the file itself."]);
+  } else if (mods != null) {
+    const nfix = res.msgs.filter((m) => m[0] === "fix").length;
+    if (nfix) msgs.push(["info", `The input had ${nfix} comma mistake(s); they were fixed before reading the mods ` +
+                                 "(run 1 Validate to get the fixed file)."]);
+  }
+  return mods;
+}
+
+function countBy(items) {
+  const c = new Map();
+  for (const x of items) c.set(x, (c.get(x) || 0) + 1);
+  return c;
+}
+
+function modLines(text, id) {
+  const lines = [], re = new RegExp(`"modId"\\s*:\\s*"${id}"`, "gi");
+  let m;
+  while ((m = re.exec(text))) lines.push(text.slice(0, m.index).split("\n").length);
+  return lines;
+}
+
+function checkMods(mods, text, msgs) {
+  if (!Array.isArray(mods)) { msgs.push(["error", '"mods" is not a list [ ... ].']); return; }
+  const ids = [];
+  mods.forEach((m, n) => {
+    if (!isObj(m)) { msgs.push(["error", `Mod #${n + 1} is not a { ... } block.`]); return; }
+    const label = `Mod #${n + 1} ("${m.name ?? "?"}")`;
+    if (typeof m.modId !== "string" || !/^[0-9A-Fa-f]{16}$/.test(m.modId))
+      msgs.push(["error", `${label}: modId ${JSON.stringify(m.modId)} is not a 16-character hex ID.`]);
+    else ids.push(m.modId.toUpperCase());
+    if (!m.name) msgs.push(["info", `${label}: no name (allowed, but harder to read).`]);
+    if ("version" in m) msgs.push(["info", `${label}: pinned to version ${m.version} instead of the latest.`]);
+    const extra = Object.keys(m).filter((k) => !["modId", "name", "version", "required"].includes(k));
+    if (extra.length) msgs.push(["warn", `${label}: unknown key(s) ${extra.join(", ")}.`]);
+  });
+  for (const [id, count] of countBy(ids)) {
+    if (count < 2) continue;
+    const names = [...new Set(mods.filter((m) => isObj(m) && String(m.modId ?? "").toUpperCase() === id).map((m) => m.name ?? ""))];
+    const lines = modLines(text, id);
+    msgs.push(["warn", `Duplicate: ${id} "${names.join(" / ")}" is listed ${count} times` +
+                       (lines.length ? ` (lines ${lines.join(", ")})` : "") + "."]);
+  }
+}
+
+/* ============================================================== the functions */
+
+function fnValidate(text) {
+  const res = analyse(text), msgs = res.msgs, data = res.data;
+  if (res.fatal) {
+    msgs.push(["error", "Could not finish the check - fix the error(s) above and run Validate again. " +
+                        "The output is the input with the comma fixes that were possible."]);
+    return { output: res.fixed, msgs, filename: "config.json" };
+  }
+  const mods = findMods(data);
+  if (mods == null) msgs.push(["warn", 'No "mods" list found.']);
+  else checkMods(mods, res.fixed, msgs);
+  if (isObj(data) && isObj(data.game)) {
+    const keys = Object.keys(data.game);
+    if (!keys.includes("scenarioId")) msgs.push(["warn", 'No "scenarioId" in the "game" block.']);
+    else if (keys.includes("mods") && keys.indexOf("scenarioId") < keys.indexOf("mods"))
+      msgs.push(["info", '"scenarioId" comes before "mods" (still valid JSON).']);
+  }
+  const nFix = msgs.filter((m) => m[0] === "fix").length;
+  const nWarn = msgs.filter((m) => m[0] === "warn" || m[0] === "error").length;
+  let head = "Valid JSON" + (nFix ? ` after ${nFix} fix(es) - the output is the fixed file` : ", nothing to fix");
+  if (mods != null && Array.isArray(mods)) head += `; ${mods.length} mod entries`;
+  msgs.unshift([nWarn ? "warn" : "ok", head + "."]);
+  return { output: res.fixed, msgs, filename: "config.json" };
+}
+
+const csvField = (s) => (/[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s);
+
+function fnToCsv(text) {
+  const msgs = [];
+  let mods = getMods(text, msgs);
+  if (!mods || !mods.length) {
+    msgs.push(["error", 'No mods found. Paste a config.json (or its "mods": [ ... ] block).']);
+    return { output: "", msgs };
+  }
+  mods = mods.filter(isObj);
+  checkMods(mods, text, msgs);
+  const withVersion = mods.some((m) => "version" in m);
+  const rows = [["Mod ID", "Mod Name"].concat(withVersion ? ["Version"] : [])];
+  for (const m of mods)
+    rows.push([String(m.modId ?? ""), String(m.name ?? "")].concat(withVersion ? [String(m.version ?? "")] : []));
+  msgs.unshift(["ok", `${mods.length} mods converted to CSV.`]);
+  return { output: rows.map((r) => r.map(csvField).join(",")).join("\n") + "\n", msgs, filename: "mods.csv" };
+}
+
+function csvSplit(line, delim) {
+  const out = [];
+  let cur = "", quoted = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (quoted) {
+      if (c === '"') { if (line[i + 1] === '"') { cur += '"'; i++; } else quoted = false; }
+      else cur += c;
+    } else if (c === '"' && cur.trim() === "") { quoted = true; cur = ""; }
+    else if (c === delim) { out.push(cur); cur = ""; }
+    else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+
+/* One row of CSV, TSV (pasted from Excel/Sheets), semicolon CSV or a markdown table. */
+function splitRow(line) {
+  if (line.includes("\t")) return line.split("\t").map((c) => c.trim());
+  if (line.trimStart().startsWith("|")) return line.trim().replace(/^\|+|\|+$/g, "").split("|").map((c) => c.trim());
+  const delim = line.includes(";") && !line.includes(",") ? ";" : ",";
+  return csvSplit(line, delim).map((c) => c.trim());
+}
+
+function parseTable(text, msgs) {
+  const rows = [];
+  text.split(/\r?\n/).forEach((line, k) => {
+    const n = k + 1;
+    if (!line.trim() || /^[\s|:\-+]+$/.test(line)) return;
+    const cells = splitRow(line);
+    const idCell = cells.findIndex((c) => ID_IN_TEXT.test(c));
+    if (idCell < 0) {
+      if (rows.length || n > 1) msgs.push(["warn", `Line ${n}: no mod ID found, skipped:   ${line.trim()}`]);
+      return;
+    }
+    const modId = cells[idCell].match(ID_IN_TEXT)[1].toUpperCase();
+    const rest = cells.filter((c, j) => j !== idCell && c);
+    const version = rest.find((c) => VERSION_RE.test(c)) || null;
+    const name = rest.find((c) => c !== version) || "";
+    rows.push({ modId, name, version, line: n });
+  });
+  return rows;
+}
+
+function renderModsBlock(rows) {
+  const out = ['        "mods": ['];
+  rows.forEach((r, k) => {
+    const fields = [`"modId": ${JSON.stringify(r.modId)}`, `"name": ${JSON.stringify(r.name)}`];
+    if (r.version) fields.push(`"version": ${JSON.stringify(r.version)}`);
+    out.push("            {");
+    out.push(fields.map((f) => "                " + f).join(",\n"));
+    out.push("            }" + (k < rows.length - 1 ? "," : ""));
+  });
+  out.push("        ],");
+  return out.join("\n");
+}
+
+async function fnToJson(text, fresh, progress) {
+  const msgs = [];
+  let rows;
+  if (text.includes('"modId"')) {
+    msgs.push(["warn", "This looks like a config, not a table - did you mean 2 Config → CSV? Reading the IDs anyway."]);
+    rows = (getMods(text, msgs) || []).filter(isObj)
+      .map((m) => ({ modId: String(m.modId ?? "").toUpperCase(), name: m.name || "", version: m.version || null }));
+  } else {
+    rows = parseTable(text, msgs);
+  }
+  if (!rows.length) {
+    msgs.push(["error", "No mod IDs found. Paste a CSV/table with Mod ID and Mod Name, or one ID / Workshop link per line."]);
+    return { output: "", msgs };
+  }
+  const missing = rows.filter((r) => !r.name);
+  if (missing.length) {
+    const { info } = await fetchMany(missing.map((r) => r.modId), fresh, false, progress);
+    for (const r of missing) {
+      const d = info[r.modId] || {};
+      if (d.found) {
+        r.name = d.name;
+        msgs.push(["fix", `Looked up ${r.modId}: "${d.name}".`]);
+      } else if (d.error) {
+        msgs.push(["error", `${r.modId}: lookup failed (${d.error}) - "name" is left empty. Check ${WORKSHOP}${r.modId}`]);
+      } else {
+        r.name = "UNKNOWN - not found on the Workshop";
+        msgs.push(["error", `${r.modId}: not found on the Workshop (wrong ID, deleted or private).`]);
+      }
+    }
+  }
+  for (const [id, count] of countBy(rows.map((r) => r.modId))) {
+    if (count < 2) continue;
+    const lines = rows.filter((r) => r.modId === id && r.line).map((r) => r.line);
+    msgs.push(["warn", `Duplicate: ${id} is listed ${count} times` + (lines.length ? ` (input lines ${lines.join(", ")})` : "") + "."]);
+  }
+  msgs.unshift(["ok", `${rows.length} mods converted. The block ends with "]," because "scenarioId" follows it; ` +
+                      "the last mod has no comma."]);
+  return { output: renderModsBlock(rows), msgs, filename: "mods_block.json" };
+}
+
+/* ============================================================== Workshop lookups
+   The browser may not read the Workshop itself (no CORS header), so ws.php next to this page
+   fetches one mod's page on the web server and returns its name and direct dependencies. */
+
+const LOOKUP_URL = "ws.php";
+const LOOKUP_PARALLEL = 4;
+
+async function fetchMod(id, fresh, state) {
+  if (state.down) return { id, found: false, error: state.down };
+  let r, body = null;
+  try {
+    r = await fetch(`${LOOKUP_URL}?id=${id}${fresh ? "&fresh=1" : ""}`, { credentials: "omit" });
+    body = await r.json();
+  } catch (e) {
+    body = null;
+  }
+  if (!r || !isObj(body)) {
+    state.down = !r ? `could not reach ${LOOKUP_URL}`
+      : r.status === 404 ? `${LOOKUP_URL} was not found next to this page`
+      : `${LOOKUP_URL} did not answer with JSON (HTTP ${r.status}) - is PHP enabled for this folder?`;
+    return { id, found: false, error: state.down };
+  }
+  if (!r.ok) {
+    const error = body.error || `HTTP ${r.status}`;
+    if (!state.ok && ++state.fails >= 4) state.down = error;   // the server cannot reach the Workshop at all
+    return { id, found: false, error };
+  }
+  state.ok = true;
+  return body;
+}
+
+async function fetchMany(ids, fresh, recursive, progress) {
+  const state = { ok: false, fails: 0, down: null }, info = {};
+  let todo = [...new Set(ids.map((i) => i.toUpperCase()))], done = 0;
+  while (todo.length) {
+    const queue = todo.slice();
+    await Promise.all(Array.from({ length: Math.min(LOOKUP_PARALLEL, queue.length) }, async () => {
+      while (queue.length) {
+        const id = queue.shift();
+        info[id] = await fetchMod(id, fresh, state);
+        if (progress) progress(++done);
+      }
+    }));
+    if (!recursive) break;
+    const next = new Set();
+    for (const id of todo) for (const d of info[id].deps || []) if (!(d.id in info)) next.add(d.id);
+    todo = [...next];
+  }
+  return { info, state };
+}
+
+function fmtSize(b) {
+  if (!b) return "?";
+  return b >= 2 ** 30 ? `${(b / 2 ** 30).toFixed(1)} GB` : `${(b / 2 ** 20).toFixed(0)} MB`;
+}
+
+async function fnTree(text, fresh, progress) {
+  const msgs = [];
+  let listed = text.includes('"modId"')
+    ? (getMods(text, msgs) || []).filter(isObj).map((m) => [String(m.modId ?? "").toUpperCase(), m.name || ""])
+    : parseTable(text, msgs).map((r) => [r.modId, r.name]);
+  listed = listed.filter(([i]) => /^[0-9A-F]{16}$/.test(i));
+  if (!listed.length) {
+    msgs.push(["error", "No mods found. Paste or open a config.json (or a CSV of mods)."]);
+    return { output: "", msgs };
+  }
+  const myName = new Map();
+  for (const [i, n] of listed) if (!myName.has(i)) myName.set(i, n);
+  const order = [...myName.keys()], listedSet = new Set(order);
+  const { info, state } = await fetchMany(order, fresh, true, progress);
+  if (state.down && !state.ok) {
+    msgs.push(["error", `Workshop lookups do not work here: ${state.down}`]);
+    return { output: null, msgs };
+  }
+
+  const deps = (i) => (info[i]?.deps || []).map((d) => d.id);
+  const name = (i) => myName.get(i) || info[i]?.name || "?";
+  const descendants = (i) => {
+    const seen = new Set(), stack = deps(i);
+    while (stack.length) {
+      const d = stack.pop();
+      if (!seen.has(d)) { seen.add(d); stack.push(...deps(d)); }
+    }
+    return seen;
+  };
+  const desc = {}, neededBy = {};
+  for (const i of order) desc[i] = descendants(i);
+  for (const i of order) neededBy[i] = order.filter((r) => r !== i && desc[r].has(i));
+  const roots = order.filter((i) => !neededBy[i].length);
+  const reached = new Set();
+  for (const r of roots) { reached.add(r); for (const d of desc[r]) reached.add(d); }
+  for (const i of order) if (!reached.has(i)) roots.push(i);           // dependency cycles between listed mods
+
+  const rows = [];
+  const walk = (i, prefix, last, depth, path) => {
+    const d = info[i] || {};
+    const conn = depth === 0 ? "" : last ? "└── " : "├── ";
+    const notes = [];
+    if (depth && listedSet.has(i)) notes.push("[in list - can remove]");
+    if (!d.found) notes.push("! NOT FOUND on Workshop" + (d.error ? ` (${d.error})` : ""));
+    else for (const f of ["blocked", "obsolete", "private"]) if (d[f]) notes.push("! " + f);
+    if (path.has(i)) { rows.push([prefix + conn + name(i), i, "! circular dependency"]); return; }
+    rows.push([prefix + conn + name(i), i, notes.join("  ")]);
+    const kids = deps(i), pre = prefix + (depth === 0 ? "" : last ? "    " : "│   "), sub = new Set(path).add(i);
+    kids.forEach((c, k) => walk(c, pre, k === kids.length - 1, depth + 1, sub));
+  };
+  const blocks = [];
+  for (const r of roots) { const start = rows.length; walk(r, "", true, 0, new Set()); blocks.push([start, rows.length]); }
+
+  const width = Math.min(Math.max(...rows.map((r) => r[0].length)), 64) + 2;
+  const body = [];
+  for (const [s, e] of blocks) {
+    const multi = e - s > 1;
+    if (multi && body.length && body[body.length - 1] !== "") body.push("");
+    for (const [t, i, note] of rows.slice(s, e)) body.push((t.padEnd(width) + i + (note ? "   " + note : "")).trimEnd());
+    if (multi) body.push("");
+  }
+
+  const allIds = new Set(order);
+  for (const i of order) for (const d of desc[i]) allIds.add(d);
+  const byName = (a, b) => { const x = name(a).toLowerCase(), y = name(b).toLowerCase(); return x < y ? -1 : x > y ? 1 : 0; };
+  const extra = [...allIds].filter((i) => !listedSet.has(i)).sort(byName);
+  const total = [...allIds].reduce((sum, i) => sum + (info[i]?.size || 0), 0);
+  const removable = order.filter((i) => neededBy[i].length);
+  const head = [
+    "DEPENDENCY TREE",
+    `${listed.length} entries in your list = ${order.length} unique mods, + ${extra.length} dependencies the server adds ` +
+    `itself = ${allIds.size} mods loaded (about ${fmtSize(total)}).`,
+    "Listed mods use your name, dependencies the Workshop name. [in list - can remove] = that dependency is also in your list.",
+    "",
+  ];
+  const tail = (body.length && body[body.length - 1] === "" ? [] : [""]).concat(["-".repeat(72)]);
+  if (removable.length) {
+    tail.push("CAN BE REMOVED FROM YOUR LIST (installed anyway as a dependency):");
+    for (const i of removable) tail.push(`  ${name(i)}  ${i}   <- needed by ` + neededBy[i].map(name).join(", "));
+  } else {
+    tail.push("No listed mod is a dependency of another listed mod.");
+  }
+  const counts = countBy(listed.map(([i]) => i));
+  const dup = [...counts].filter(([, c]) => c > 1).map(([i]) => i);
+  for (const i of dup) tail.push(`DUPLICATE: ${name(i)}  ${i} is listed ${counts.get(i)} times.`);
+  const flags = (d) => ["blocked", "obsolete", "private"].filter((f) => d[f]);
+  const problems = [...allIds].sort().filter((i) => !info[i]?.found || flags(info[i]).length);
+  if (problems.length) {
+    tail.push("PROBLEMS:");
+    for (const i of problems) {
+      const d = info[i] || {};
+      const why = !d.found ? (d.error ? `lookup failed: ${d.error}` : "not found (wrong ID, deleted or private)") : flags(d).join(", ");
+      tail.push(`  ${name(i)}  ${i}   ${why}`);
+    }
+  }
+  if (extra.length) {
+    tail.push(`DEPENDENCIES NOT IN YOUR LIST (${extra.length}, added automatically - no action needed):`);
+    for (const i of extra) tail.push(`  ${name(i)}  ${i}`);
+  }
+
+  if (removable.length) msgs.push(["warn", `${removable.length} listed mod(s) are already dependencies of other listed mods - see the end of the output.`]);
+  if (dup.length) msgs.push(["warn", `${dup.length} mod(s) are listed twice.`]);
+  if (problems.length) msgs.push(["error", `${problems.length} mod(s) are missing, blocked, obsolete or private on the Workshop, or could not be looked up.`]);
+  msgs.unshift(["ok", `Looked up ${allIds.size} mods on the Workshop.`]);
+  return { output: head.concat(body, tail).join("\n").trimEnd() + "\n", msgs, filename: "dependency_tree.txt" };
+}
+
+const FUNCTIONS = { validate: fnValidate, toCsv: fnToCsv, toJson: fnToJson, tree: fnTree };
+
+/* ============================================================== page */
+
+const $ = (id) => document.getElementById(id);
+const input = $("input"), output = $("output"), report = $("report");
+let saveName = "output.txt";
+
+function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
+function recall(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
+input.value = recall("modtool.input") || "";
+input.addEventListener("input", () => store("modtool.input", input.value));
+
+function showReport(msgs) {
+  report.innerHTML = "";
+  for (const [level, text] of msgs) {
+    const div = document.createElement("div");
+    div.className = "l-" + level;
+    const tag = document.createElement("span");
+    tag.className = "tag";
+    tag.textContent = level;
+    div.append(tag, document.createTextNode(text));
+    report.append(div);
+  }
+}
+
+function loadFile(f) {
+  const r = new FileReader();
+  r.onload = () => { input.value = r.result; store("modtool.input", input.value); $("inName").textContent = f.name; };
+  r.readAsText(f);
+}
+$("open").onclick = () => $("file").click();
+$("file").onchange = (e) => { if (e.target.files[0]) loadFile(e.target.files[0]); e.target.value = ""; };
+$("clear").onclick = () => { input.value = ""; store("modtool.input", ""); $("inName").textContent = ""; };
+input.addEventListener("dragover", (e) => { e.preventDefault(); input.classList.add("drop"); });
+input.addEventListener("dragleave", () => input.classList.remove("drop"));
+input.addEventListener("drop", (e) => {
+  e.preventDefault(); input.classList.remove("drop");
+  if (e.dataTransfer.files[0]) loadFile(e.dataTransfer.files[0]);
+});
+
+const buttons = document.querySelectorAll(".actions button");
+for (const b of buttons) {
+  b.onclick = async () => {
+    buttons.forEach((x) => (x.disabled = true));
+    const progress = (n) => showReport([["info", `Looking up mods on the Workshop… ${n} done`]]);
+    try {
+      const res = await FUNCTIONS[b.dataset.fn](input.value, $("fresh").checked, progress);
+      if (res.output != null) { output.value = res.output; saveName = res.filename || "output.txt"; }
+      showReport(res.msgs);
+    } catch (e) {
+      showReport([["error", `Tool error: ${e.message}`]]);
+    } finally {
+      buttons.forEach((x) => (x.disabled = false));
+    }
+  };
+}
+
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText(output.value); }
+  catch (e) { output.select(); document.execCommand("copy"); }
+  $("copy").textContent = "Copied"; setTimeout(() => ($("copy").textContent = "Copy"), 1200);
+};
+$("save").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([output.value], { type: "text/plain" }));
+  a.download = saveName; a.click(); URL.revokeObjectURL(a.href);
+};
+$("toInput").onclick = () => { input.value = output.value; store("modtool.input", input.value); $("inName").textContent = ""; };
+</script>
+</body>
+</html>

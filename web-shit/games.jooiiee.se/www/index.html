@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>games.jooiiee.se</title>
+	<link rel="icon" type="image/png" href="bunkern.png">
+
+	<style>
+	body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    transition: background-color 1s ease;
+	}
+
+	.container {
+		position: fixed; /* Pins the button row to the bottom of the page */
+		left: 0;
+		right: 0;
+		bottom: 50px;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center; /* Centers horizontally */
+		gap: 20px;
+		padding: 0 20px;
+	}
+
+	.button-text {
+		display: block;
+		padding: 20px 20px;
+		background: #F04A0C;
+		color: white;
+		border-radius: 10px;
+		box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+		font-size: 25px;
+		text-align: center;
+		white-space: nowrap;
+		text-decoration: none;
+		transition: filter 0.2s ease;
+	}
+
+	.button-text:hover {
+		filter: brightness(1.15);
+	}
+	
+	a:link {
+	text-decoration: none;
+	}
+	
+	
+
+
+@keyframes colorchange
+{
+  0%   {color: red;}
+  20%  {color: orange;}
+  35%  {color: yellow;}
+  50%  {color: green;}
+  65% {color: blue;}
+  80% {color: violet;}
+  100% {color: red;}
+}
+
+@-webkit-keyframes colorchange 
+{
+  0%   {color: red;}
+  20%  {color: orange;}
+  35%  {color: yellow;}
+  50%  {color: green;}
+  65% {color: blue;}
+  80% {color: violet;}
+  100% {color: red;}
+}
+
+@keyframes marquee {
+  from { transform: translateX(100vw); }
+  to { transform: translateX(-100%); }
+}
+
+
+.marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.marquee__track {
+  display: inline-block;
+  white-space: nowrap;
+  will-change: transform;
+  animation: marquee 14s linear infinite;
+}
+
+.marquee__track > span {
+  white-space: nowrap;
+}
+
+.text {
+    position: relative;
+    font: 68px 'Segoe UI', Tahoma, Helvetica, Sans-Serif;
+    letter-spacing: 3px
+}
+
+.text a {
+    color: red;
+    animation: colorchange 25s infinite; 
+    -webkit-animation: colorchange 25s infinite; 
+    position: relative;
+    font: 68px 'Segoe UI', Tahoma, Helvetica, Sans-Serif;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.text:after, .text::after {
+    z-index: 1;
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 1em; height: 2em;
+}
+
+.text:before, .text::before {
+    z-index: 1;
+    content: '';
+    position: absolute;
+    top: 0; right: 0;
+    width: 1em; height: 2em;
+}
+
+.text a:hover {
+    color: white;
+}
+
+.vertical-center {
+  top: 30%;
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+}
+
+	
+</style>
+
+</head>
+
+<body>
+
+
+  <div class="marquee vertical-center">
+    <div class="marquee__track text">
+      <span>Hello, World! This is where I keep the games!</span>
+    </div>
+  </div>
+  
+
+	<div class="container">
+		<a href="https://status.games.jooiiee.se" class="button-text">Systemstatus</a>
+		<a href="armasearch/" class="button-text">Arma Workshop Search</a>
+		<a href="armaserverconftool/" class="button-text">Arma Server Config Tool</a>
+	</div>
+	
+	<script>let hue = 0;
+
+function changeBackgroundColor() {
+    document.body.style.backgroundColor = `hsl(${hue}, 100%, 50%)`;
+    hue = (hue + 1) % 360; // Increment hue and wrap around at 360
+}
+
+// Change color every 100 milliseconds
+setInterval(changeBackgroundColor, 100);</script>
+
+</body>
+</html>

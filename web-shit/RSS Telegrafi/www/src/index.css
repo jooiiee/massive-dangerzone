@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rs-purple: #621388;
+  --color-rs-purple-dark: #4d0d6d;
+  --color-rs-purple-light: #7b1aa8;
+  --color-rs-red: #882813;
+  --color-rs-green: #398813;
+  --color-rs-teal: #137388;
+  --color-rs-teal-dark: #0f5a6b;
+  --font-heading: 'Raleway', sans-serif;
+  --font-roboto: 'Roboto', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-roboto);
+  }
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+    font-weight: 800;
+  }
+}
+
+@keyframes progress2s {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}

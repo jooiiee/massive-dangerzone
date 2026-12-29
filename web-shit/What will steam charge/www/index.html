@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vad drar Steam? – EUR till SEK</title>
+  <meta name="description" content="Räkna om ett pris i euro till kronor med Nordeas aktuella säljkurs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #132232;
+      --panel: rgba(14, 26, 38, 0.72);
+      --line: rgba(255, 255, 255, 0.09);
+      --text: #e6eef5;
+      --muted: #8fa3b6;
+      --green: #3ee67a;
+      --gold: #f6c548;
+      --red: #ff7a7a;
+    }
+
+    * { box-sizing: border-box; }
+
+    /* No rubber-band bounce: the page is exactly one screen tall. */
+    html, body { margin: 0; min-height: 100%; overscroll-behavior: none; }
+
+    /* Spacing lives on body as padding: a margin on <main> would collapse through body,
+       push it down and make the page taller than the window. */
+    body {
+      min-height: 100dvh;
+      padding: clamp(16px, 5vw, 56px);
+      background: var(--bg);
+      color: var(--text);
+      font: 400 16px/1.5 Inter, system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* The artwork is shown at its natural size, pinned to the bottom-right corner.
+       A bigger window simply uncovers more of it; the faded left and top edges
+       blend into the page colour once the window is larger than the image. */
+    .scene {
+      position: fixed;
+      right: 0;
+      bottom: 0;
+      width: 2000px;
+      height: 1116px;
+      background: url(bg.jpg) no-repeat right bottom / 100% 100%;
+      -webkit-mask-image: linear-gradient(to right, transparent, #000 12%), linear-gradient(to bottom, transparent, #000 12%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to right, transparent, #000 12%), linear-gradient(to bottom, transparent, #000 12%);
+      mask-composite: intersect;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* On phones, show the art at half size so the goblin fits in view. */
+    @media (max-width: 700px) {
+      .scene { width: 1000px; height: 558px; }
+    }
+
+    main {
+      position: relative;
+      z-index: 1;
+      width: min(440px, 100%);
+      padding: 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    @media (max-width: 700px) {
+      body { padding: 16px; }
+      main { width: auto; padding: 22px; }
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font: 700 clamp(28px, 6vw, 38px)/1.1 "Space Grotesk", sans-serif;
+      letter-spacing: -0.02em;
+    }
+
+    h1 span { color: var(--green); }
+
+    .lead { margin: 0 0 24px; color: var(--muted); }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .field { position: relative; }
+
+    .field input {
+      width: 100%;
+      padding: 14px 52px 14px 16px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      color: var(--text);
+      font: 500 28px/1.2 "Space Grotesk", sans-serif;
+      font-variant-numeric: tabular-nums;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .field input:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(62, 230, 122, 0.2);
+    }
+
+    .field .unit {
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      font: 500 24px "Space Grotesk", sans-serif;
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .result {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .result .amount {
+      display: block;
+      font: 700 clamp(40px, 10vw, 52px)/1.1 "Space Grotesk", sans-serif;
+      font-variant-numeric: tabular-nums;
+      color: var(--gold);
+      text-shadow: 0 0 24px rgba(246, 197, 72, 0.35);
+    }
+
+    .meta {
+      margin: 16px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .meta strong { color: var(--text); font-weight: 500; }
+
+    .meta.error { color: var(--red); }
+
+    .nowrap { white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <div class="scene" aria-hidden="true"></div>
+
+  <main>
+    <h1>Vad drar <span>Steam</span>?</h1>
+    <p class="lead">Skriv in priset i euro och se vad det blir i kronor med Nordeas aktuella säljkurs.</p>
+
+    <label for="eur">Pris i euro</label>
+    <div class="field">
+      <input id="eur" type="text" inputmode="decimal" autocomplete="off" value="59,99">
+      <span class="unit">€</span>
+    </div>
+
+    <div class="result">
+      <label>Du debiteras ungefär</label>
+      <output class="amount" id="sek" for="eur">–</output>
+    </div>
+
+    <p class="meta" id="info">Hämtar kurs…</p>
+  </main>
+
+  <script>
+    const input = document.getElementById('eur');
+    const out = document.getElementById('sek');
+    const info = document.getElementById('info');
+    const sek = new Intl.NumberFormat('sv-SE', { style: 'currency', currency: 'SEK' });
+    const rateFmt = new Intl.NumberFormat('sv-SE', { minimumFractionDigits: 4, maximumFractionDigits: 4 });
+    let rate = null;
+
+    function update() {
+      if (rate === null) return;
+      // Accept both "59,99" and "59.99".
+      const eur = parseFloat(input.value.replace(/\s/g, '').replace(',', '.'));
+      out.textContent = Number.isFinite(eur) ? sek.format(eur * rate.sell) : '–';
+    }
+
+    fetch('rate.php')
+      .then(r => r.json())
+      .then(data => {
+        if (data.error) throw new Error(data.error);
+        rate = data;
+        // Shown in the visitor's time zone, labelled e.g. "CET"/"CEST" (dateStyle can't be combined with timeZoneName).
+        const when = new Date(data.timestamp).toLocaleString('sv-SE', {
+          year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', timeZoneName: 'short'
+        });
+        info.innerHTML = `Säljkurs <strong>${rateFmt.format(data.sell)}</strong> kr/€ · mittkurs ${rateFmt.format(data.mid)} · <span class="nowrap">uppdaterad ${when}</span>`;
+        update();
+      })
+      .catch(e => {
+        info.textContent = 'Kunde inte hämta kursen: ' + e.message;
+        info.classList.add('error');
+      });
+
+    input.addEventListener('input', update);
+  </script>
+</body>
+</html>

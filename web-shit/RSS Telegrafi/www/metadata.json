@@ -1,0 +1,6 @@
+{
+  "name": "RadioScouter CW Trainer",
+  "description": "CW and Telegraphy training app with Morse keyer, client-side decoder, audio sidetone, and reference table for RadioScouter i Stockholm - SCØUT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

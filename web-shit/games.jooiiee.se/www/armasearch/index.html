@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>games.jooiiee.se - Search</title>
+    <style>
+        /* Force dark color scheme for native elements */
+        :root {
+            color-scheme: dark;
+        }
+
+        /* Base Body Styles - Orange Glow */
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            /* Orange Glow Background */
+            background: radial-gradient(circle at 50% 30%, #3a1a0f 0%, #121418 70%); 
+        }
+
+        /* =========================================
+           LAYOUT & RESPONSIVENESS
+           ========================================= */
+        .container {
+            width: 90%;
+            max-width: 750px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        /* Logo links back to the start page */
+        .logo-link {
+            display: block;
+            width: 100%;
+            max-width: 450px;
+            line-height: 0;
+            border-radius: 12px;
+        }
+
+        .logo {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            transition: filter 0.2s ease;
+        }
+
+        .logo-link:hover .logo {
+            filter: brightness(1.15);
+        }
+
+        .search-wrapper {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.25);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            /* Ensures minimum height while script is loading */
+            min-height: 50px; 
+        }
+
+        /* Enforce transparency on the Search Engine Wrapper */
+        .gsc-control-cse {
+            background-color: transparent !important;
+            border: none !important;
+            padding: 0 !important;
+        }
+		
+		/* =========================================
+		   ROUNDED GOOGLE PSE ELEMENTS
+		   ========================================= */
+
+		/* Search box + button */
+		.gsc-input-box {
+			border-radius: 10px !important;
+			overflow: hidden;
+		}
+		.gsc-search-button-v2 {
+			border-radius: 10px !important;
+			padding: 10px 16px !important;
+			margin-left: 6px !important;
+		}
+
+		/* Autocomplete dropdown (Google attaches this to <body>) */
+		.gsc-completion-container {
+			border-radius: 10px !important;
+			overflow: hidden;
+		}
+
+		/* Result cards (the grey boxes) */
+		.gsc-webResult.gsc-result,
+		.gsc-results .gsc-imageResult,
+		.gsc-webResult.gsc-result.gsc-promotion {
+			border-radius: 10px !important;
+			padding: 12px 14px !important;
+			margin-bottom: 10px !important;
+		}
+
+		/* Thumbnails inside results */
+		.gs-web-image-box img,
+		.gs-image-box img,
+		.gs-promotion-image-box img {
+			border-radius: 6px;
+		}
+
+		/* Tabs / refinements and the "Sort by" menu */
+		.gsc-tabHeader,
+		.gsc-refinementHeader {
+			border-radius: 8px !important;
+		}
+		.gsc-option-menu {
+			border-radius: 8px !important;
+			overflow: hidden;
+		}
+
+		/* Overlay layout, in case you switch to it */
+		.gsc-results-wrapper-overlay {
+			border-radius: 12px !important;
+		}
+
+		/* Pagination: 1 2 3 ... 10 */
+		.gsc-results .gsc-cursor-box .gsc-cursor-page {
+			background-color: transparent !important;
+			border: none !important;
+			color: #ffffff !important;
+			border-radius: 8px !important;
+			padding: 4px 10px !important;
+			margin: 0 3px !important;
+			text-decoration: none !important;
+			transition: background-color .15s;
+		}
+		.gsc-results .gsc-cursor-box .gsc-cursor-page:hover {
+			background-color: rgba(255, 255, 255, 0.1) !important;
+		}
+
+		/* Selected page: logo orange with bold white text */
+		.gsc-results .gsc-cursor-box .gsc-cursor-current-page,
+		.gsc-results .gsc-cursor-box .gsc-cursor-current-page:hover {
+			background-color: #F04A0C !important;
+			color: #ffffff !important;
+			font-weight: bold;
+		}
+		
+		.site-title {
+			/* Match .search-wrapper's outer width: 100% + 2x25px padding + 2x1px border */
+			width: calc(100% + 52px);
+			box-sizing: border-box;
+			margin: 0;
+			padding: 16px 12px;
+			text-align: center;
+
+			/* Same box as the search bar */
+			background: rgba(0, 0, 0, 0.25);
+			border-radius: 12px;
+			box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+			border: 1px solid rgba(255, 255, 255, 0.05);
+
+			/* Text */
+			font-weight: 700;
+			font-size: clamp(1.2rem, 4.5vw, 1.8rem);
+			line-height: 1.15;
+			letter-spacing: 0.02em;
+			color: #F04A0C;
+		}
+			</style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Logo Image -->
+        <a href="https://games.jooiiee.se/" class="logo-link" title="Back to games.jooiiee.se">
+            <img src="logo.png" alt="games.jooiiee.se" class="logo">
+        </a>
+        
+		<h1 class="site-title">Arma Reforger Workshop Search</h1>
+		
+        <!-- Google Programmable Search Engine -->
+        <div class="search-wrapper">
+            <script async src="https://cse.google.com/cse.js?cx=f310b9c89ea1740f5"></script>
+            <div class="gcse-search" data-linkTarget="_blank"></div>
+        </div>
+    </div>
+
+</body>
+</html>

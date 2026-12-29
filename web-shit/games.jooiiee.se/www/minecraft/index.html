@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>BUNKERN minecraft addons</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            background-image: url("background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+        }
+		
+		H1 {
+        background: rgba(255, 255, 255, 0.85);
+		border-radius: 20px;
+		padding: 6px 14px;
+		}
+		
+		H2 {
+        background: rgba(255, 255, 255, 0.85);
+		border-radius: 20px;
+		padding: 4px 10px;
+		}
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* Gemensam kvadrat */
+        .square {
+            width: 180px;
+            aspect-ratio: 1 / 1;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .square img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Nederdel */
+        .bottom-row {
+            display: flex;
+            gap: 40px;
+        }
+
+        /* En knapp (text + bild) */
+        .button-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .button-text {
+            padding: 6px 14px;
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 10px;
+            font-size: 14px;
+            text-align: center;
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+	
+	<h1> Nedladdning av Bunkerns modpack för FTB Evolution </h1>
+	
+
+	<h2> Version 0.2.0.0 - 2025-05-25 </h2>
+       
+	   <!-- Övre bild -->
+        <div class="square">
+            <img src="bunkern-logo-white.png" alt="Logo">
+        </div>
+
+       <!-- Nedre knappar -->
+	   <div class="bottom-row">
+
+            <a href="BUNKERN-Minecraft-installer-0.2.0.0.exe" class="button-card">
+                <div class="button-text">Automatisk installation</div>
+                <div class="square">
+                    <img src="installer.png" alt="Automatisk installation">
+                </div>
+            </a>
+
+            <a href="bunkernpack-2026-05-25.zip" class="button-card">
+                <div class="button-text">Manuell installation</div>
+                <div class="square">
+                    <img src="zip.png" alt="Manuell installation">
+                </div>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
