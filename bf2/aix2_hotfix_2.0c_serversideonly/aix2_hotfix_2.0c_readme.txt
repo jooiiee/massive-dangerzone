@@ -1,0 +1,82 @@
+HOTFIX AIX2.0b CHANGELOG
+========================
+
+NOTE: This hotfix is only needed by serveradmins who run servers online in gpm_cq/gpm_coop
+      to stop servercrashes!
+      For support and discussion, please visit the official forums for 
+          Public serveradmins at  http://www.battlefieldsingleplayer.com/forum/index.php?showforum=42
+          AIXS serveradmins at    http://www.aixtended.com/forums
+      This hotfix is more a workaround then a proper fix to simply and quickly stop the servercrashes
+      introduced with BF2Server v1.50 (1.5.3153-802.0).
+
+TABLE OF CONTENTS
+=================
+I.    CREDITS AND THANKS
+II.   INSTALLATION
+III.  LIST OF BUG FIXES / TEMPORARY WORKAROUNDS
+IV.   LICENCE INFORMATION
+V.    CONTACT INFORMATION
+
+I.    CREDITS AND THANKS
+========================
+I especially have to thank Clivewil and Trollo for supporting me.
+          
+II.   INSTALLATION
+==================
+1.) Unzip aix2_hotfix_2.0a_serversideonly.zip
+2.)	Once you unzipped you get two files in a folder-structure like below:
+    mods/aix2/python/game/__init__.py
+    mods/aix2/python/game/objtweaker.pyc
+3.) Stop your BF2Server
+4.) Upload __init__.py and objtweaker.pyc to <BF2Server>/mods/aix2/python/game
+    (or upload the complete folder-structure to <BF2Server> )
+5.) AIXS serveradmins ONLY - please temporarily disable AIXS-Ranking and use python/bf2 from BF2Server v1.5 .
+6.) Start your BF2Server
+
+III.  LIST OF BUG FIXES / TEMPORARY WORKAROUNDS
+===============================================
+*** VEHICLES ***
+- UPDATE Fixed Blizzard, AIX_Yak38
+- UPDATE Fixed second gun in AIX_AH64gunship
+- Fixed servercrash by tweaking serverside ObjectTemplate.ammo.magSize of ahe_ah1x, AIX_A10, AIX_A10b
+  AIX_AH64, AIX_AH64gunship, AIX_Rooivalk, AIX_Yak38, Blizzard.
+*** WEAPONS ***
+- Temporary Fixed client- and servercrash by disabling mortar_deployable, m224_mortar.
+
+IV.   LICENCE INFORMATION
+=========================
+A.  Copyrights and Warranty
+* BF2 game content and materials copyright Electronic Arts Inc. and its licensors.
+* All non-EA and non-DICE media, including but not limited to logos, web content and references,
+  image files, models, skins, audio, video, and other media files are copyright Allied Intent Xtended and Allied Intent 2005-
+  2007 and its development team.
+* AIX MOD IS PROVIDED "AS IS" WITHOUT ANY WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED.
+  ANY USE YOU CHOOSE TO MAKE OF THESE TOOLS & MATERIALS IS UNDERTAKEN BY YOU ENTIRELY AT YOUR OWN
+  RISK. NEITHER EA NOR AIX WARRANT THAT THESE TOOLS & MATERIALS WILL NOT CAUSE DAMAGE TO
+  YOUR COMPUTER SYSTEM, NETWORK, SOFTWARE OR OTHER TECHNOLOGY.
+
+B.  Usage and Distribution
+* AIX client may be used and distributed by any entity, public or private, WITHOUT modification to the installer executable or files contained within the installer executable.
+* No entity may extract AIX content for any other use or re-distribute AIX content without express written permission from the Dev team!
+* No entity may extract any content from AIX and distribute it separately including all in-game content, maps, music, sounds, textures, models and effects.
+* No entity may make monetary charges for the distribution or usage of the AIX client, except   MINOR COSTS for distribution medium.
+* AIX client may be included in game sampler distributions.  Per EA requirements, it  must be stated that a licensed installation of Battlefield 2 is required for usage of the mod.
+
+
+V.  CONTACT INFORMATION
+=========================
+A.  For support and discussion, please visit the official website and forums at http://www.aixtended.com
+* Public technical support requests must be directed to the official website forums -> http://www.battlefieldsingleplayer.com/forum/index.php?showforum=42
+* AIXS technical support requests must be directed to the official AIXS forums -> http://www.aixtended.com/forums
+* Frequently asked questions about AIX located at -> http://aixtended.com/faqV3.html
+* To get frequent updates you can follow us on Twitter http://twitter.com/AIX2_AIXS
+
+B.  For business and official correspondence, please contact the AIX mod devs at 
+    devteam@aixtended.com or 
+    reach kysterama at kysterama@hotmail.com or 
+    reach arn354 at arn354@tigercage.de
+
+Greetz
+AIXDEV Ti_GER arn354
+
+http://www.aixtended.com - http://aixstatistics.com - http://twitter.com/AIX2_AIXS
