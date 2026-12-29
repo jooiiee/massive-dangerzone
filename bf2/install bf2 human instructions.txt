@@ -1,0 +1,9 @@
+Download Battlefield 2 complete collection from archive.org. https://archive.org/details/battlefield-2_202509
+
+Download open bf2 from the latest release https://github.com/kr4uzi/OpenBF2/releases 
+
+Install both in the default locations C:\Games\Battlefield 2 & C:\OpenBF2\openbf2-windows\x64\BF2.exe
+
+Download and install AIX2 https://www.moddb.com/mods/allied-intent-xtended/downloads/allied-intent-xtended-20-core-mod-files & https://www.moddb.com/mods/allied-intent-xtended/downloads/aix-2-core-map-files
+
+Download the launcher script https://github.com/jooiiee/massive-dangerzone/blob/master/bf2/Launch-BF2.cmd and put in C:\Games. If you want to, create a start menu shortcut. For the BF2 logo, change the shortcut to look for a logo in C:\Games\Battlefield 2\BF2.exe (the exe contains the ico file embedded)
