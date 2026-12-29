@@ -7,7 +7,7 @@ HetrixTools  --GET-->  games.jooiiee.se/HetrixWispStatusProxy/?key=...
                          |  adds Authorization: Bearer <token>
                          |       Accept: application/vnd.wisp.v1+json
                          v
-                       jooiiee.panel.gg/api/client/servers/<id>/resources
+                       <your-panel-address>/api/client/servers/<id>/resources
                          |  reads "status"
                          v
              200 "SERVER_UP"  /  503 "SERVER_DOWN"  /  502 "PROXY_ERROR"
@@ -37,7 +37,7 @@ The body also shows the status number and players (`players: 3/20`) when WISP re
 ## Options (`config.php`)
 
 - `servers`: several servers by name, picked with `&server=<name>`.
-- `servers`: use the 8-character short id from the panel URL (`/server/9a33c509`); the API answers 404 for the full UUID.
+- `servers`: use the 8-character short id from the panel URL (`/server/<server-id>`); the API answers 404 for the full UUID.
 - `up_statuses`: e.g. `['running', 'starting']` to also count "starting" as up.
 - Note: the live API answers `"status": "running"` (a word), not the number shown in the WISP docs. Both are handled.
 - `access_key`: set to `''` to drop the `?key=` requirement.
